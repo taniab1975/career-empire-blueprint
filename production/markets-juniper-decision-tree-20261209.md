@@ -1,42 +1,322 @@
-# Night Markets · Juniper’s Kitchen
-Year 12 Careers and Employability | Markets phase | 9 December 2026
+# Juniper’s Kitchen · First shift decision tree
+**Year 12 Careers and Employability · Night Markets · Teacher view**
 
-**Teaching judgement.** The compulsory shift practises problem solving within an assigned task. Its closest initiative behaviour is **identifying ways to improve current work practices**. The practice is how phone customers find collection before joining the ordering queue. Moving a sign is one possible intervention. A successful layout alone tells us little about who noticed the opportunity or chose to act.
+Mara asks for napkins on three tables and a check-in. A student can do that well, collect full pay and leave. The question for the debrief is **“Which useful step did you choose before anyone asked you?”**
 
-This map follows the first shift in the current source. The extra “Not much” response is staged locally. The final section proposes changes for review. Neither this document nor the practice wage records an assessment result.
+**Build status.** The local preview uses dialogue for three tables. The design calls for three physical tables with refillable holders and customer speech bubbles that play as the student walks past. Those 3D additions are pending. The live game is unchanged. Choices marked ★ extend the preview.
 
-## Local redesign · first shift preview
+| Colour | Purpose |
+|---|---|
+| 🟦 Blue | Gameplay, navigation or a practical test |
+| ⬜ Slate | Competent work, appropriate boundaries or an agreed break |
+| 🟨 Amber | A clue, investigation or prompt. Look for what the student does next. |
+| 🟩 Green | Opportunity to demonstrate a specific initiative behaviour |
+| 🟥 Rose | Red herring or premature action. Allow recovery. |
+| 🟪 Purple | Consequence, reflection or feedback |
 
-This draft supersedes the opening below for local testing. The live game remains unchanged. Sections 1–4 describe the earlier version for comparison.
+**Green labels** use the five CEM behaviours. I1 = being proactive · I2 = identifying ways to improve current work practices · I3 = vocalising your opinions · I4 = helping fellow workers · I5 = seeking more responsibilities. These are teaching intentions, not points awarded automatically. Keep the colours and codes out of the student choices.
+
+**How to read the branches.** Return to the same table count after any detour. Students can investigate in any order. At three tables, return to check-in or the agreed trial. A clue is optional. Record whether action came before or after a prompt.
+
+## 1 · Enter the markets and start work
 
 ```mermaid
 flowchart TD
- A["Mara asks for napkins and a check-in"] --> B["Fill table one"]
- B --> C{"Keep working or look around?"}
- C --> D["Fill table two · two bags left"]
- D --> E["Fill table three"]
- C --> F["Ask customer, help Sam or watch queue"]
- D --> G["Alert Mara about bags"]
- G --> E
- F --> H["Report queue or request a clue"]
- H --> I["Suggest directions or a greeter"]
- I --> J["Finish remaining tables"]
- J --> E
- F --> D
- E --> K["Phone or band before check-in"]
- K --> L["Crew looks for you · return"]
- L --> M["Check in with Mara"]
- E --> M
- E --> N["Run agreed trial if proposed"]
- M --> N
- M --> O["Agreed break or ask for training"]
- O --> M
- M --> P["Hand over · reflect · collect pay"]
- N --> Q["Workbench, trial and review"]
- Q --> P
+ N0["Enter the waterfront"]:::game
+ N1["★ Hear a customer in the queue"]:::clue
+ N2["Walk to Mara"]:::game
+ N3["Accept the napkin job"]:::job
+ N4["Maybe later · explore"]:::game
+ N5["Fill table one"]:::job
+ N6["A paid customer joins the line"]:::clue
+ N7["Keep working · fill table two"]:::job
+ N8["Look around · see 2"]:::game
+ N9["Two bags left for six orders"]:::clue
+ N10["Fill table three"]:::job
+ N11["Check-in choices · see 8"]:::game
+ N0 --> N1 --> N2
+ N2 --> N3 --> N5 --> N6
+ N2 --> N4 --> N2
+ N6 --> N7 --> N9 --> N10 --> N11
+ N6 --> N8
+ N9 --> N8
+ N11 --> N8
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
 ```
 
-Students can revisit the stall after each table. Doing the assigned work reliably earns the same $18 and crew pass. A break with agreed cover is appropriate. An unannounced departure prompts a conversation about who needed an update. The standalone preview uses dialogue for observation and stops at the workbench. It does not save progress across reloads.
+## 2 · Look around the stall
+
+```mermaid
+flowchart TD
+ N0["Choose where to look"]:::game
+ N1["Ask a customer · 3"]:::clue
+ N2["Check in with Sam · 4"]:::clue
+ N3["Watch the queue · 5"]:::clue
+ N4["Talk to Mara · 6"]:::game
+ N5["I1 Flag low bags · 7"]:::init
+ N6["Resume current task"]:::job
+ N0 --> N1
+ N0 --> N2
+ N0 --> N3
+ N0 --> N4
+ N0 --> N5
+ N0 --> N6
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef init fill:#D1FAE5,stroke:#047857,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+```
+The stock choice appears after table two. Keep working is always valid. Only show unfinished actions when returning.
+
+## 3 · Ask a customer
+
+```mermaid
+flowchart TD
+ N0["Ask what they are waiting for"]:::clue
+ N1["Paid online · cannot see pickup"]:::review
+ N2["Watch another arrival · 5"]:::clue
+ N3["I3 Tell Mara what you heard · 6"]:::init
+ N4["Return to the tables"]:::job
+ N5["★ Guess where to send them"]:::red
+ N6["Customer asks for confirmation"]:::review
+ N7["★ Check with crew before directing"]:::job
+ N0 --> N1
+ N1 --> N2
+ N1 --> N3
+ N1 --> N4
+ N1 --> N5 --> N6 --> N7 --> N4
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef init fill:#D1FAE5,stroke:#047857,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+ classDef red fill:#FFE4E6,stroke:#BE123C,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+In the preview, the customer returns you to the stall menu. Asking establishes one person’s experience. Watching a second arrival checks whether it is a pattern.
+
+## 4 · Help Sam
+
+```mermaid
+flowchart TD
+ N0["Ask Sam how packing is going"]:::clue
+ N1["Sam needs empty bags sorted"]:::review
+ N2["I4 Offer to sort with Sam"]:::init
+ N3["Finish the tables first"]:::job
+ N4["Sam can keep packing"]:::review
+ N5["Resume current task"]:::job
+ N6["★ Take over packing unasked"]:::red
+ N7["Sam pauses to clarify roles"]:::review
+ N8["★ Agree who does what"]:::job
+ N0 --> N1
+ N1 --> N2 --> N4 --> N5
+ N1 --> N3 --> N5
+ N1 --> N6 --> N7 --> N8 --> N2
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef init fill:#D1FAE5,stroke:#047857,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+ classDef red fill:#FFE4E6,stroke:#BE123C,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+Distinguish approaching Sam independently from carrying out the sorting he requested. Deferring help can be sensible if customers still need napkins.
+
+## 5 · Watch the queue
+
+```mermaid
+flowchart TD
+ N0["Follow a phone order"]:::clue
+ N1["Paid customer waits to order"]:::clue
+ N2["Ready bags sit at the side"]:::clue
+ N3["Talk to Mara · 6"]:::game
+ N4["Keep working"]:::job
+ N5["Ask a customer · 3"]:::clue
+ N0 --> N1 --> N2
+ N2 --> N3
+ N2 --> N4
+ N2 --> N5
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+```
+The walk-by complaint is incidental. Choosing to watch is deliberate investigation. In the 3D draft the observation ends at Mara’s question. The preview also offers a direct return to the tables.
+
+## 6 · Speak to Mara and propose an improvement
+
+```mermaid
+flowchart TD
+ N0["What did you notice?"]:::game
+ N1["Paid customers are queuing"]:::clue
+ N2["Pickup is hard to find"]:::clue
+ N3["Looks like a normal queue"]:::clue
+ N4["Keep working"]:::job
+ N5["Mara suggests following a phone order"]:::review
+ N6["Watch again · 5"]:::clue
+ N7["What would you try?"]:::game
+ N8["I2 + I3 Suggest earlier directions"]:::init
+ N9["I2 + I3 Propose a greeter"]:::init
+ N10["Find out more · 2"]:::clue
+ N11["Mara agrees to a trial"]:::review
+ N12["Finish remaining tables"]:::job
+ N13["Test the idea · 9"]:::game
+ N0 --> N1 --> N7
+ N0 --> N2 --> N7
+ N0 --> N3 --> N5 --> N6
+ N5 --> N4
+ N0 --> N4
+ N7 --> N8 --> N11
+ N7 --> N9 --> N11
+ N7 --> N10
+ N11 --> N12 --> N13
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef init fill:#D1FAE5,stroke:#047857,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+Both observations are reasonable. Ask what the student saw and what they inferred. The normal-queue answer opens a hint without a penalty. The draft remembers an agreement but does not yet distinguish which idea was proposed.
+
+## 7 · Anticipate a shortage
+
+```mermaid
+flowchart TD
+ N0["Two bags left · six orders coming"]:::clue
+ N1["I1 Alert Mara before the rush"]:::init
+ N2["★ Check if more are coming"]:::clue
+ N3["Keep filling holders"]:::job
+ N4["Mara brings another bundle"]:::review
+ N5["★ Already arranged · avoid duplication"]:::review
+ N6["I1 ★ No delivery · request stock"]:::init
+ N7["★ Stock runs out if unresolved"]:::review
+ N8["Return to current task"]:::job
+ N0 --> N1 --> N4 --> N8
+ N0 --> N2 --> N5 --> N8
+ N2 --> N6 --> N4
+ N0 --> N3 --> N8
+ N3 --> N7 --> N8
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef init fill:#D1FAE5,stroke:#047857,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+Sorting bags changes their organisation. Replenishing bags changes the quantity. Treat these as different opportunities.
+
+## 8 · Three tables complete
+
+```mermaid
+flowchart TD
+ N0["Holders full · check-in still due"]:::job
+ N1["Tell Mara the tables are ready"]:::job
+ N2["Check phone without checking in"]:::red
+ N3["Go straight to the band"]:::red
+ N4["Look around · 2"]:::game
+ N5["Agreed trial · 9"]:::game
+ N6["Mara rechecks the tables"]:::review
+ N7["Sam leaves the stall to find you"]:::review
+ N8["Return to check in"]:::job
+ N9["Back to tables"]:::game
+ N10["Handover options · 8A"]:::game
+ N0 --> N1 --> N10
+ N0 --> N2 --> N6 --> N8 --> N1
+ N0 --> N3 --> N7 --> N8
+ N6 --> N9 --> N0
+ N7 --> N9
+ N0 --> N4
+ N0 --> N5
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef red fill:#FFE4E6,stroke:#BE123C,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+
+## 8A · After checking in
+
+```mermaid
+flowchart TD
+ N0["Mara confirms the work"]:::job
+ N1["Finish shift · 10"]:::job
+ N2["Ask for a break"]:::job
+ N3["I5 Ask to learn another duty"]:::init
+ N4["Look around · 2"]:::game
+ N5["Run agreed trial · 9"]:::game
+ N6["Check phone with cover"]:::job
+ N7["Watch band with cover"]:::job
+ N8["Stay at the stall"]:::job
+ N9["Mara offers supervised number checks"]:::review
+ N10["Return to Mara"]:::job
+ N0 --> N1
+ N0 --> N2
+ N0 --> N3 --> N9 --> N10
+ N0 --> N4
+ N0 --> N5
+ N2 --> N6 --> N10
+ N2 --> N7 --> N10
+ N2 --> N8 --> N10
+ N10 --> N0
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef init fill:#D1FAE5,stroke:#047857,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+The phone and band are deliberate red herrings only before check-in. Once cover is agreed, taking a break is responsible. Asking for training is evidence of interest in responsibility, not proof of competence.
+
+## 9 · Optional workbench trial
+
+```mermaid
+flowchart TD
+ N0["Choose wording and position"]:::game
+ N1["Choose collection point and Sam’s job"]:::game
+ N2["Investigate first"]:::clue
+ N3["Test with six customers"]:::game
+ N4["Compare pickup, ordering and packing"]:::review
+ N5["Change setup and retry"]:::game
+ N6["Report results to Mara"]:::job
+ N7["Debrief · 10"]:::review
+ N0 --> N1
+ N1 --> N2 --> N0
+ N1 --> N3 --> N4
+ N4 --> N5 --> N0
+ N4 --> N6 --> N7
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef clue fill:#FEF3C7,stroke:#B45309,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+The standalone preview ends at the workbench. In the game, compare up to 12 trials. A greeter can direct everyone while leaving two bags unpacked. Ask who benefited and who waited longer. A perfect score alone measures the setup.
+
+## 10 · Debrief and payday
+
+```mermaid
+flowchart TD
+ N0["Hand over completed work"]:::job
+ N1["What did Mara ask you to do?"]:::review
+ N2["What did you choose for yourself?"]:::review
+ N3["Who was affected?"]:::review
+ N4["Collect $18 and crew pass once"]:::game
+ N5["Explore the market"]:::game
+ N6["Visit Reception"]:::game
+ N0 --> N1 --> N2 --> N3 --> N4
+ N4 --> N5
+ N4 --> N6
+ classDef game fill:#DBEAFE,stroke:#2563EB,color:#102135,stroke-width:2px
+ classDef job fill:#E2E8F0,stroke:#475569,color:#102135,stroke-width:2px
+ classDef review fill:#EDE9FE,stroke:#7C3AED,color:#102135,stroke-width:2px
+```
+
+| Path taken | Suggested teacher question |
+|---|---|
+| Routine only | What made your work reliable? Was there a reason to stay on task? |
+| Asked or watched | What did you learn that you could not see at first? |
+| Helped Sam | Who noticed the need and who decided how to help? |
+| Raised a shortage | What did you expect would happen next? |
+| Proposed a change | What did you tell Mara and what evidence supported it? |
+| Asked for training | What could you do under supervision? |
+| Left before checking in | Who had to stop working to find out what happened? |
+| Agreed break | How did the team know the tables were covered? |
+
+All completed routes earn the same practice pay. The questions above are teaching prompts. The preview gives a short personalised summary.
+
+<details>
+<summary>Earlier game reference · trial rules and original walkthrough</summary>
 
 ## 1 · Arrival and observation
 
@@ -140,39 +420,5 @@ flowchart TD
 
 The workshop asks students to consider training, safe support and their own priorities. The case note covers what they noticed, information used, what they tried, results, who was involved and transfer to another workplace. The $20 gross wage less $2 community tax rewards completing the practice shift. A perfect queue, unaided discovery and graded reflection are not required.
 
-## 5 · Proposed redesign for review
 
-**Keep the trial. Move the initiative decision earlier.** Give the student a routine job and let them notice a second need. Keep the workbench closed until they decide what they want to change.
-
-```mermaid
-flowchart TD
- A["Mara asks you to put out napkins"] --> B["A customer with a paid order joins the line"]
- B --> C{"What do you do next?"}
- C --> D["Continue with napkins"]
- C --> E["Ask the customer"]
- C --> F["Ask Sam what usually happens"]
- C --> G["Tell Mara what you saw"]
- D --> H["A second paid customer joins"]
- H --> I["Reconsider or ask for a hint"]
- I --> C
- E --> J["Customer cannot see pickup"]
- F --> K["Sam explains the packing trade-off"]
- J --> G
- K --> G
- G --> L{"What would you suggest and why?"}
- L --> M["Change directions or collection"]
- L --> N["Offer to guide customers"]
- L --> O["Check more evidence first"]
- O --> C
- M --> P["Agree a trial with Mara"]
- N --> P
- P --> Q["Run existing six-customer simulation"]
- Q --> R["Report who benefited and what got worse"]
- R --> S["Revise or hand over"]
-```
-
-In the next rush, let the bag supply visibly run low without announcing a challenge. Give students a chance to act before any prompt. Record whether the first useful step was independent, followed a hint or followed a direct instruction. Keep pay unchanged. Ask **“What did you do that Mara hadn’t asked you to do, and why?”** Accept a reasoned decision to check priorities or seek permission.
-
-### Source and limits
-
-Source walkthrough of playable-3d/night-market.js, market-welcome.mjs, night-market-agency.js, market-initiative.mjs and market-teaching.mjs in Emmanuel-ICT-Support/GTCEM-Career-Empire. Covers the current first-shift decisions and outcomes, grouping repeated navigation, help and recall controls. Browser playthrough pending.
+</details>
