@@ -18,6 +18,639 @@ Mara asks for napkins on three tables and a check-in. A student can do that well
 
 **How to read the branches.** Return to the same table count after any detour. Students can investigate in any order. At three tables, return to check-in or the agreed trial. A clue is optional. Record whether action came before or after a prompt.
 
+## Expandable shift map
+
+Select a triangle to reveal the next decision. Open several paths to compare them. ↩ marks a return to a step already shown. Numbers after choices refer to the matching section below.
+
+<details><summary>1 · Enter the markets and start work</summary>
+
+<details><summary>🟦 Enter the waterfront</summary>
+
+<details><summary>🟨 ★ Hear a customer in the queue</summary>
+
+<details><summary>🟦 Walk to Mara</summary>
+
+<details><summary>⬜ Accept the napkin job</summary>
+
+<details><summary>⬜ Fill table one</summary>
+
+<details><summary>🟨 A paid customer joins the line</summary>
+
+<details><summary>⬜ Keep working · fill table two</summary>
+
+<details><summary>🟨 Two bags left for six orders</summary>
+
+<details><summary>⬜ Fill table three</summary>
+
+<details><summary>🟦 Check-in choices · see 8</summary>
+
+
+🟦 Look around · see 2
+
+
+</details>
+
+
+</details>
+
+
+
+🟦 Look around · see 2 ↩
+
+
+</details>
+
+
+</details>
+
+
+
+🟦 Look around · see 2 ↩
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>🟦 Maybe later · explore</summary>
+
+
+🟦 Walk to Mara ↩
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>2 · Look around the stall</summary>
+
+<details><summary>🟦 Choose where to look</summary>
+
+
+🟨 Ask a customer · 3
+
+
+
+🟨 Check in with Sam · 4
+
+
+
+🟨 Watch the queue · 5
+
+
+
+🟦 Talk to Mara · 6
+
+
+
+🟩 I1 Flag low bags · 7
+
+
+
+⬜ Resume current task
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>3 · Ask a customer</summary>
+
+<details><summary>🟨 Ask what they are waiting for</summary>
+
+<details><summary>🟪 Paid online · cannot see pickup</summary>
+
+
+🟨 Watch another arrival · 5
+
+
+
+🟩 I3 Tell Mara what you heard · 6
+
+
+
+⬜ Return to the tables
+
+
+<details><summary>🟥 ★ Guess where to send them</summary>
+
+<details><summary>🟪 Customer asks for confirmation</summary>
+
+<details><summary>⬜ ★ Check with crew before directing</summary>
+
+
+⬜ Return to the tables ↩
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>4 · Help Sam</summary>
+
+<details><summary>🟨 Ask Sam how packing is going</summary>
+
+<details><summary>🟪 Sam needs empty bags sorted</summary>
+
+<details><summary>🟩 I4 Offer to sort with Sam</summary>
+
+<details><summary>🟪 Sam can keep packing</summary>
+
+
+⬜ Resume current task
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>⬜ Finish the tables first</summary>
+
+
+⬜ Resume current task ↩
+
+
+</details>
+
+
+<details><summary>🟥 ★ Take over packing unasked</summary>
+
+<details><summary>🟪 Sam pauses to clarify roles</summary>
+
+<details><summary>⬜ ★ Agree who does what</summary>
+
+
+🟩 I4 Offer to sort with Sam ↩
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>5 · Watch the queue</summary>
+
+<details><summary>🟨 Follow a phone order</summary>
+
+<details><summary>🟨 Paid customer waits to order</summary>
+
+<details><summary>🟨 Ready bags sit at the side</summary>
+
+
+🟦 Talk to Mara · 6
+
+
+
+⬜ Keep working
+
+
+
+🟨 Ask a customer · 3
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>6 · Speak to Mara and propose an improvement</summary>
+
+<details><summary>🟦 What did you notice?</summary>
+
+<details><summary>🟨 Paid customers are queuing</summary>
+
+<details><summary>🟦 What would you try?</summary>
+
+<details><summary>🟩 I2 + I3 Suggest earlier directions</summary>
+
+<details><summary>🟪 Mara agrees to a trial</summary>
+
+<details><summary>⬜ Finish remaining tables</summary>
+
+
+🟦 Test the idea · 9
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>🟩 I2 + I3 Propose a greeter</summary>
+
+
+🟪 Mara agrees to a trial ↩
+
+
+</details>
+
+
+
+🟨 Find out more · 2
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>🟨 Pickup is hard to find</summary>
+
+
+🟦 What would you try? ↩
+
+
+</details>
+
+
+<details><summary>🟨 Looks like a normal queue</summary>
+
+<details><summary>🟪 Mara suggests following a phone order</summary>
+
+
+🟨 Watch again · 5
+
+
+
+⬜ Keep working
+
+
+</details>
+
+
+</details>
+
+
+
+⬜ Keep working ↩
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>7 · Anticipate a shortage</summary>
+
+<details><summary>🟨 Two bags left · six orders coming</summary>
+
+<details><summary>🟩 I1 Alert Mara before the rush</summary>
+
+<details><summary>🟪 Mara brings another bundle</summary>
+
+
+⬜ Return to current task
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>🟨 ★ Check if more are coming</summary>
+
+<details><summary>🟪 ★ Already arranged · avoid duplication</summary>
+
+
+⬜ Return to current task ↩
+
+
+</details>
+
+
+<details><summary>🟩 I1 ★ No delivery · request stock</summary>
+
+
+🟪 Mara brings another bundle ↩
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>⬜ Keep filling holders</summary>
+
+
+⬜ Return to current task ↩
+
+
+<details><summary>🟪 ★ Stock runs out if unresolved</summary>
+
+
+⬜ Return to current task ↩
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>8 · Three tables complete</summary>
+
+<details><summary>⬜ Holders full · check-in still due</summary>
+
+<details><summary>⬜ Tell Mara the tables are ready</summary>
+
+
+🟦 Handover options · 8A
+
+
+</details>
+
+
+<details><summary>🟥 Check phone without checking in</summary>
+
+<details><summary>🟪 Mara rechecks the tables</summary>
+
+<details><summary>⬜ Return to check in</summary>
+
+
+⬜ Tell Mara the tables are ready ↩
+
+
+</details>
+
+
+<details><summary>🟦 Back to tables</summary>
+
+
+⬜ Holders full · check-in still due ↩
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>🟥 Go straight to the band</summary>
+
+<details><summary>🟪 Sam leaves the stall to find you</summary>
+
+
+⬜ Return to check in ↩
+
+
+
+🟦 Back to tables ↩
+
+
+</details>
+
+
+</details>
+
+
+
+🟦 Look around · 2
+
+
+
+🟦 Agreed trial · 9
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>8A · After checking in</summary>
+
+<details><summary>⬜ Mara confirms the work</summary>
+
+
+⬜ Finish shift · 10
+
+
+<details><summary>⬜ Ask for a break</summary>
+
+<details><summary>⬜ Check phone with cover</summary>
+
+<details><summary>⬜ Return to Mara</summary>
+
+
+⬜ Mara confirms the work ↩
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>⬜ Watch band with cover</summary>
+
+
+⬜ Return to Mara ↩
+
+
+</details>
+
+
+<details><summary>⬜ Stay at the stall</summary>
+
+
+⬜ Return to Mara ↩
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>🟩 I5 Ask to learn another duty</summary>
+
+<details><summary>🟪 Mara offers supervised number checks</summary>
+
+
+⬜ Return to Mara ↩
+
+
+</details>
+
+
+</details>
+
+
+
+🟦 Look around · 2
+
+
+
+🟦 Run agreed trial · 9
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>9 · Optional workbench trial</summary>
+
+<details><summary>🟦 Choose wording and position</summary>
+
+<details><summary>🟦 Choose collection point and Sam’s job</summary>
+
+<details><summary>🟨 Investigate first</summary>
+
+
+🟦 Choose wording and position ↩
+
+
+</details>
+
+
+<details><summary>🟦 Test with six customers</summary>
+
+<details><summary>🟪 Compare pickup, ordering and packing</summary>
+
+<details><summary>🟦 Change setup and retry</summary>
+
+
+🟦 Choose wording and position ↩
+
+
+</details>
+
+
+<details><summary>⬜ Report results to Mara</summary>
+
+
+🟪 Debrief · 10
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+<details><summary>10 · Debrief and payday</summary>
+
+<details><summary>⬜ Hand over completed work</summary>
+
+<details><summary>🟪 What did Mara ask you to do?</summary>
+
+<details><summary>🟪 What did you choose for yourself?</summary>
+
+<details><summary>🟪 Who was affected?</summary>
+
+<details><summary>🟦 Collect $18 and crew pass once</summary>
+
+
+🟦 Explore the market
+
+
+
+🟦 Visit Reception
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
 ## 1 · Enter the markets and start work
 
 ```mermaid
