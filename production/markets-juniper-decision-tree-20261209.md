@@ -5,6 +5,39 @@ Year 12 Careers and Employability | Markets phase | 9 December 2026
 
 This map follows the first shift in the current source. The extra “Not much” response is staged locally. The final section proposes changes for review. Neither this document nor the practice wage records an assessment result.
 
+## Local redesign · first shift preview
+
+This draft supersedes the opening below for local testing. The live game remains unchanged. Sections 1–4 describe the earlier version for comparison.
+
+```mermaid
+flowchart TD
+ A["Mara asks for napkins and a check-in"] --> B["Fill table one"]
+ B --> C{"Keep working or look around?"}
+ C --> D["Fill table two · two bags left"]
+ D --> E["Fill table three"]
+ C --> F["Ask customer, help Sam or watch queue"]
+ D --> G["Alert Mara about bags"]
+ G --> E
+ F --> H["Report queue or request a clue"]
+ H --> I["Suggest directions or a greeter"]
+ I --> J["Finish remaining tables"]
+ J --> E
+ F --> D
+ E --> K["Phone or band before check-in"]
+ K --> L["Crew looks for you · return"]
+ L --> M["Check in with Mara"]
+ E --> M
+ E --> N["Run agreed trial if proposed"]
+ M --> N
+ M --> O["Agreed break or ask for training"]
+ O --> M
+ M --> P["Hand over · reflect · collect pay"]
+ N --> Q["Workbench, trial and review"]
+ Q --> P
+```
+
+Students can revisit the stall after each table. Doing the assigned work reliably earns the same $18 and crew pass. A break with agreed cover is appropriate. An unannounced departure prompts a conversation about who needed an update. The standalone preview uses dialogue for observation and stops at the workbench. It does not save progress across reloads.
+
 ## 1 · Arrival and observation
 
 ```mermaid
