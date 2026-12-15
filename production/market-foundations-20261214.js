@@ -1,5 +1,67 @@
 // Authored Phase 01 teaching purposes. Keep this module when rebuilding the public reader.
 (() => {
+ const source=new URL('./markets-design.md', document.currentScript.src);
+ const design=fetch(source,{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch(()=>'');
+ function buildPlan(box){
+  const plan=document.createElement('section');
+  plan.id='market-design';
+  plan.innerHTML=`<style>
+#market-design{margin:18px 0 12px;scroll-margin-top:120px;color:#173e3b}
+#market-design .mp-lead{background:#133e40;color:#fff;border-radius:14px;padding:16px}
+#market-design .mp-lead strong{color:#ffdf98;font-size:1.1rem}
+#market-design .mp-lead p{color:#fff}
+#market-design details{border:1px solid #cadbd6;border-radius:10px;padding:0 14px;margin-top:7px;background:#fff;color:#173e3b}
+#market-design details[open]{padding-bottom:12px}
+#market-design summary{font-size:1rem;color:#154e49;cursor:pointer;line-height:1.35;padding:13px 0}
+#market-design .mp-row{border-left:3px solid #5ea292;padding:5px 10px;margin-top:6px;background:#f4f9f8;line-height:1.5}
+#market-design .mp-row b{display:block;color:#164c44}
+#market-design .mp-next{background:#fff4da;border-color:#bc8127}
+#market-design .mp-done{background:#e1f6e8}
+#market-design a{color:#075c58;text-decoration:underline;font-weight:bold}
+#market-design .mp-links{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0;font-size:.92rem}
+#market-design details:last-of-type{border:2px solid #207568}
+#market-design summary:focus-visible{outline:3px solid #d08a22}
+@media print{#market-design details>*{display:block!important}}
+</style>
+<div class="mp-lead"><strong>Experience → Reflect → Name the learning → Try again</strong>
+<p>Start with a safe decision. After the consequence, ask what changed. Then connect the action to the curriculum and test it in a different context.</p></div>
+<div class="mp-body"></div><div class="mp-links"><a href="${source.href}">Read the full plan</a><a href="https://senior-secondary.scsa.wa.edu.au/__data/assets/pdf_file/0008/1126385/Careers-and-Employability-General-Year-12_Syllabus-for-teaching-from-January-2026.PDF">SCSA syllabus and glossary</a></div>`;
+  box.querySelector('.mf-grid').before(plan);
+  const body=plan.querySelector('.mp-body');
+  design.then(raw=>{
+   const make=(tag,parent,label,cls='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=label;parent.append(el);return el};
+   if(!raw){make('p',body,'Open the full plan below to see the checklist.');return}
+   const link=new URLSearchParams(location.search).get('marketPlan');
+   let target;
+   for(const block of raw.trim().split(/^## /m).slice(1)){
+    const [heading,...lines]=block.trim().split('\n');
+    const section=make('details',body,'');
+    const tasks=lines.filter(l=>l.startsWith('- ['));
+    const done=tasks.filter(l=>l.startsWith('- [x]')).length;
+    const summary=make('summary',section,heading+(tasks.length?' · '+done+' of '+tasks.length+' checks complete':''));
+    let next=true;
+    for(const line of lines){
+     if(!line.trim())continue;
+     if(!line.startsWith('- ')){make('p',section,line);continue}
+     const tick=line.startsWith('- [x]'),open=line.startsWith('- [ ]');
+     const [name,detail]=line.slice(tick||open?6:2).split(' | ');
+     const row=make('p',section,'','mp-row'+(tick?' mp-done':open&&next?' mp-next':''));
+     make('b',row,(tick?'✓ Done · ':open?(next?'Next · ':'Open · '):'')+name);
+     if(open)next=false;
+     row.append(document.createTextNode(detail||''));
+    }
+    if(tasks.length){
+     make('p',section,'Seven stages, with four separate game reviews. Update the shared record after each check has evidence. Public readers can view progress.');
+     const edit=make('a',section,'Update checklist on GitHub');
+     edit.href='https://github.com/taniab1975/career-empire-blueprint/edit/main/production/markets-design.md';
+     const view=make('a',plan.querySelector('.mp-links'),'Checklist link');
+     view.href='?view=blueprint&topic=year&marketPlan=checklist#year';
+     if(link==='checklist')target=section;
+    }
+   }
+   if(target){target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'center'}))}
+  });
+ }
  const areas = [
   [
     "Notes",
@@ -47,14 +109,14 @@
 #market-foundations .mf-card b{font-size:.89rem}
 #market-foundations summary{cursor:pointer;font-weight:650;padding:10px 0}
 </style>
-<h3 id="mf-heading">Night Markets · Four ways to learn initiative</h3>
-<div class="mf-grid">${areas.map(([name,goal,activity]) => `<div class="mf-card"><strong>${name}</strong><b>${goal}</b><p>${activity}</p></div>`).join('')}</div>
+<h3 id="mf-heading">Night Markets · Design principles and delivery</h3>
+<div class="mf-grid" aria-label="Four ways to learn initiative">${areas.map(([name,goal,activity]) => `<div class="mf-card"><strong>${name}</strong><b>${goal}</b><p>${activity}</p></div>`).join('')}</div>
 <p><b>Evidence rule</b> · A virtual shift counts as practice. Portfolio evidence comes from real life.</p>
 <details><summary>What students should keep and how the world could grow</summary>
 ${areas.map(([name,,,evidence])=>`<p><b>${name}</b> · ${evidence}</p>`).join('')}
-<p><b>Future world links</b> · Students could spend wages on avatar upgrades and see how simulated taxes fund shared improvements.</p>
+<p><b>Class world</b> · Personal spending stays separate from class improvements funded by simulated tax under V2-D04.</p>
 <p>These are design goals. Export and saving options may vary across activities.</p></details>`;
-  overview.after(box);
+  buildPlan(box);overview.after(box);
  }
  new MutationObserver(mount).observe(document.getElementById('root'),{childList:true,subtree:true});
  mount();

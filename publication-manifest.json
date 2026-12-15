@@ -2,7 +2,7 @@
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
   "generatedAt": "2026-11-20T03:45:38.133612+00:00",
   "revision": "V2.42 / 13 November 2026",
-  "recordSha256": "944b7dffcf71cb237639a72a2b88d84a205a3022d0d68f8e44ef1d50d461aacd",
+  "recordSha256": "7a651a129edf9f7a1f0895ec3c0c94eaa1047a7c5e86a139ac2095dd775ed525",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -86,7 +86,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "944b7dffcf71cb237639a72a2b88d84a205a3022d0d68f8e44ef1d50d461aacd"
+      "sha256": "7a651a129edf9f7a1f0895ec3c0c94eaa1047a7c5e86a139ac2095dd775ed525"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2114,7 +2114,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "efef10263505eb5dc157cde97b96a739f0bca1e08168b71ce07df44a123d8477"
+      "sha256": "1a7e59e5ac97128569f3bfeef62e9810278836b37a2052a56ad96df8771c08c4"
     },
     {
       "path": "playable-3d/app.js",
@@ -3494,7 +3494,11 @@
     },
     {
       "path": "production/market-foundations-20261214.js",
-      "sha256": "0b85d0b8c49eb9fe7f5d0e973ca214f399ffbf761162f1021a8d2d65ccd520ae"
+      "sha256": "92244a76aea876a696ec460af3c14ba2d955512296b362572b01c94aa4b7f119"
+    },
+    {
+      "path": "production/markets-design.md",
+      "sha256": "9572fa49a79dd6ba7908a7f896d024abbefa4fe9055d2c6773f8579803259138"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",
