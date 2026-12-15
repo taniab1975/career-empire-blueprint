@@ -1,7 +1,8 @@
 // Authored Phase 01 teaching purposes. Keep this module when rebuilding the public reader.
 (() => {
  const source=new URL('./markets-design.md', document.currentScript.src);
- const design=fetch(source,{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch(()=>'');
+ const design=window.ceMarketPlan=fetch(source,{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch(()=>'');
+ window.cePurposes=raw=>raw.split('## Four ways to train,')[1].split('\n## ')[0].split('\n').filter(l=>l.startsWith('- ')).map(l=>l.slice(2).split(' | '));
  function example(section,make){
   const panel=make('div',section,'','mp-example');
   make('strong',panel,'My Life → My Progress · fictional example');
@@ -69,9 +70,14 @@
    const make=(tag,parent,label,cls='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=label;parent.append(el);return el};
    if(!raw){make('p',body,'Open the full plan below to see the checklist.');return}
    const link=new URLSearchParams(location.search).get('marketPlan');
+   for(const [title,words] of window.cePurposes(raw)){
+    const tile=make('div',box.querySelector('.mf-grid'),'','mf-card');
+    make('strong',tile,title);make('p',tile,words);
+   }
    let target;
    for(const block of raw.trim().split(/^## /m).slice(1)){
     const [heading,...lines]=block.trim().split('\n');
+    if(heading.startsWith('Four ways to train'))continue;
     const section=make('details',body,'');
     const tasks=lines.filter(l=>l.startsWith('- ['));
     const done=tasks.filter(l=>l.startsWith('- [x]')).length;
@@ -113,32 +119,6 @@
    if(target){target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}))}
   });
  }
- const areas = [
-  [
-    "Notes",
-    "Remember and understand",
-    "Learn the terms and benefits of initiative. Complete worksheets and multiple-choice questions with feedback.",
-    "File your notes as a PDF for revision before assessment."
-  ],
-  [
-    "Arcade",
-    "Recall through play",
-    "Practise recognising behaviours and recalling benefits. Return to missed ideas through games.",
-    "Keep a practice record showing what to revisit. Scores and rewards alone cannot establish mastery."
-  ],
-  [
-    "Juniper’s Kitchen",
-    "Practise decisions",
-    "Make choices on a simulated shift with Mara. See the consequences, recover and try another approach.",
-    "Keep a shift summary as evidence of simulated practice."
-  ],
-  [
-    "Portfolio",
-    "Reflect on real life",
-    "Describe something you actually did at work, at school or in the community. What worked? What didn’t? What would you change?",
-    "Keep a real example in your portfolio. A simulated shift cannot stand in for it."
-  ]
-];
  function mount(){
   const phase = document.querySelector('#year #phase-1');
   if(!phase || phase.querySelector('#market-foundations')) return;
@@ -171,12 +151,12 @@
 #market-design details{scroll-margin-top:115px}
 </style>
 <h3 id="mf-heading">Night Markets · Design reference</h3>
-<div class="mf-grid" aria-label="Four ways to learn initiative">${areas.map(([name,goal,activity]) => `<div class="mf-card"><strong>${name}</strong><b>${goal}</b><p>${activity}</p></div>`).join('')}</div>
+<div class="mf-grid" aria-label="Four ways to learn initiative"></div>
 <p><b>Evidence rule</b> · A virtual shift counts as practice. Portfolio evidence comes from real life.</p>
 <details><summary>What students should keep and how the world could grow</summary>
-${areas.map(([name,,,evidence])=>`<p><b>${name}</b> · ${evidence}</p>`).join('')}
+<p><b>Notes</b> · File your notes as a PDF for revision before assessment.</p><p><b>Arcade</b> · Keep a practice record showing what to revisit. Scores and rewards alone cannot establish mastery.</p><p><b>Juniper’s Kitchen</b> · Keep a shift summary as evidence of simulated practice.</p><p><b>Portfolio</b> · Keep a real example in your portfolio. A simulated shift cannot stand in for it.</p>
 <p><b>Class world</b> · Personal spending stays separate from class improvements funded by simulated tax under V2-D04.</p>
-<p>These are design goals. Export and saving options may vary across activities.</p></details>`;
+<p>Assessment requires an independent response. Scores and PDFs alone cannot establish authorship. These are design goals. Export and saving options may vary across activities.</p></details>`;
   buildPlan(box);overview.after(box);
  }
  new MutationObserver(mount).observe(document.getElementById('root'),{childList:true,subtree:true});

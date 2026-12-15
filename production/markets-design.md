@@ -103,17 +103,19 @@ Counter Rush earns a place only if students can construct a better response afte
 Use the market’s established Perth waterfront art, distinct stall identities, music and expressive characters. Make the next move clear, keep the play area visible and test keyboard, touch, mute, reduced motion and school laptop performance.
 
 ## Delivery checklist
+These are development checks. A working link confirms availability only. Classroom evidence is still required for learning claims.
 - [x] 1 · Record the design principles | Four entry purposes, the discovery sequence, contextual training, five game roles and the existing class economy are documented in Phase 01.
 - [x] 1a · Specify a repeatable topic template | The teacher launch, student glossary, VTCS checks and mirrored tracking rules are documented. The tracker preview uses fictional evidence.
 - [ ] 1b · Build the teacher launch | Verify staff-only access from the four-choice screen, direct-link protection and a neutral projection with no early reveal.
 - [ ] 1c · Extend My Life → My Progress | Map all nine items to meaningful actions and next hints. Test duplicate events, independent transfer and clearing on exit.
 - [ ] 1d · Extend the existing teacher dashboard after IT approval | Match student and teacher item histories, check class isolation and distinguish missing evidence from low performance.
+- [x] 1e · Check the Market entrance and five arcade links | All six pages responded on 15 December 2026. This checks access only.
 - [ ] 2 · Build the shared feedback and reward system | Demonstrate question, game and world feedback in one playable round. Verify correct, missed, recovered and replayed responses, privacy, sound, motion and single-count rewards.
-- [ ] 3 · Prototype Counter Rush | Test a visual concept and playable order with two contexts. Compare a fresh unaided explanation with the old multiple-choice exercise.
-- [ ] 4a · Review Concentration | Check that students can supply a missing phrase after the cards disappear.
-- [ ] 4b · Review Wok Stack | Test benefit categorisation without colour cues or a timer.
-- [ ] 4c · Review Defend the Quay | Verify that selective restraint beats indiscriminate tapping.
-- [ ] 4d · Review Careers Archon | Check that critics judge reasons and context, and verify moderation before peer display.
-- [ ] 5 · Rework Juniper’s Kitchen | Play through competent-only work, unprompted action, a permission boundary, missed opportunity and recovery. Verify wages and the debrief for each.
-- [ ] 6 · Refine Notes and Portfolio | Test VTCS, glossary support, changes of person, constraint, stimulus and context, independent writing and real-life-only Portfolio evidence.
+- [ ] 3 · Redesign Counter Rush · existing round available | Test a visual concept and playable order with two contexts. Compare a fresh unaided explanation with the old multiple-choice exercise.
+- [ ] 4a · Review Concentration · available | Check that students can supply a missing phrase after the cards disappear.
+- [ ] 4b · Review Wok Stack · available | Test benefit categorisation without colour cues or a timer.
+- [ ] 4c · Review Defend the Quay · available | Verify that selective restraint beats indiscriminate tapping.
+- [ ] 4d · Review Careers Archon · available | Check that critics judge reasons and context, and verify moderation before peer display.
+- [ ] 5 · Review Juniper’s Kitchen · shift available | Play through competent-only work, unprompted action, a permission boundary, missed opportunity and recovery. Verify wages and the debrief for each. The current ending suggests a simulated Portfolio entry. Keep the shift in practice notes and invite a real-life example instead.
+- [ ] 6 · Refine Notes and Portfolio | Check guest storage and clearing across Arcade and Notes, including persistent arcade scores. Test VTCS, glossary support, changes of person, constraint, stimulus and context, independent writing and real-life-only Portfolio evidence.
 - [ ] 7 · Playtest enjoyment and learning | Observe unprompted replay, confusion and guessing. Compare independent explanations before, immediately after and later in an unfamiliar setting. Separate engagement from learning outcomes.

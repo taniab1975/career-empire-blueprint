@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Career Empire living Blueprint: current decisions, learning map, visual direction and delivery evidence." />
     <title>Career Empire — Living Blueprint</title>
-    <link rel="stylesheet" href="./production/blueprint-entry.css">
+    <link rel="stylesheet" href="./production/blueprint-entry.css?v=review-25">
     <script>const bpView=new URLSearchParams(location.search);if((!bpView.get('view')&&!location.hash&&!bpView.has('topic'))||['teacher','designer'].includes(bpView.get('view')))document.documentElement.classList.add('ce-path');</script>
     <link id="bp-old-style" rel="stylesheet" crossorigin href="/career-empire-blueprint/assets/index-Bi7wvU5m.css">
     <script>if(document.documentElement.classList.contains('ce-path'))document.getElementById('bp-old-style').remove();</script>
@@ -32,5 +32,5 @@ function draw(){const [title,quote,action,why,[x,y],count]=scenes[step];frame.in
 bar.children[0].disabled=!step;bar.children[1].textContent=(step+1)+' of 7';bar.children[2].textContent=step===6?'Start again':'Next'}
 bar.children[0].onclick=()=>{step=Math.max(0,step-1);draw()};bar.children[2].onclick=()=>{step=(step+1)%7;draw()};draw();panel.before(story);
 };new MutationObserver(mount).observe(document.getElementById('root'),{childList:true,subtree:true});mount();
-})();</script><script src="./production/market-foundations-20261214.js?v=paths-24"></script><script src="./production/blueprint-entry.js"></script></body>
+})();</script><script src="./production/market-foundations-20261214.js?v=review-25"></script><script src="./production/blueprint-entry.js?v=review-25"></script></body>
 </html>

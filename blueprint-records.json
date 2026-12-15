@@ -27585,7 +27585,7 @@
         "purpose": "Understand the course and world, explore with agency, and see why the learning may matter before accepting a paid task.",
         "decision": "What is this world, what can I explore, and how might the course connect with my life?",
         "teaching": "Planned explicit teaching: introduce the course purpose and the six employability skill families. The existing opening activities do not by themselves establish that those skills have been taught or assessed.",
-        "application": "Follow the existing opening video, picture-clue exploration and teachers photo finish. The companion overview and guided handover are built in draft PR57 pending release, before the separate Initiative/Mara phase.",
+        "application": "Explore the world using picture clues, meet staff and discuss the course before moving to the Markets.",
         "product": "A low-stakes recognition or question about the world/course; no paid activity, assessed performance or curriculum mastery is claimed.",
         "later": "Phase 1 introduces supported initiative at Mara’s noodle stall. Return to the wider world when relevant.",
         "limit": "Orientation participation and run-local discoveries are not curriculum mastery or authenticated learner storage. Explicit skill teaching remains planned. Assisted location capture is disclosed.",
@@ -27594,7 +27594,7 @@
         "launch": {
           "url": "https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/playable-3d/",
           "location": "Public ECC game start; the ordinary start route is the orientation entry.",
-          "status": "Public opening and skip branch checked12November2026; guided Start exploring stalled in this audit. Older24October core captures remain historical."
+          "status": "Earlier evidence only. Recheck the guided route and skip option before delivery."
         },
         "implementation": {
           "liveCore": [
@@ -27661,11 +27661,11 @@
         "unit": "Unit 3",
         "title": "Markets · Choose how to learn Initiative",
         "decision": "At the Market entrance, how would I like to learn about initiative?",
-        "teaching": "Local Phase1 resources now mount the pinned shared foundation lesson:concept,model/non-example,ten terms,seven checks and teacher-review transfer rubric. Supporting videos and PDF export remain separate design provision;benefit assessment is partial.",
-        "application": "Choose resources and written answers; talk to Mara at Juniper Kitchen and observe and try an authorised response; or enter Arcade Games, choose Archon Engine and reserve or join a game by ID.",
-        "product": "Resources:local notes draft and practice/transfer events with content revision and run/profile context. Mara retains original introduction and begun-shift resume. Actual teacher submission,remote visibility and PDF export are not established by this integration.",
+        "teaching": "Start away from the screen. Reflect on what students did, then name initiative, teach the five behaviours and three benefits, and check transfer in a fresh context.",
+        "application": "Choose Juniper’s Kitchen, Arcade, Notes or Portfolio. Use the teaching guide for the purpose of each route and the designer view for availability and testing.",
+        "product": "Keep simulated practice in My Work or revision notes. Use a real experience for the Portfolio. Check independent understanding separately.",
         "later": "Phase 6 returns to Mara with more independent thinking, team roles and changed constraints.",
-        "limit": "Local Phase 1 integration: 414 unit tests and isolated fixtures at 1280/390 px pass. The Archon frame test uses a fictional endpoint; real service configuration and teacher backend are absent. Broader module isolation, answer/model/arcade hydration, the full Mara shift, physical campus and school-device checks remain open. Official 2026 v6 and 2027 v7 Initiative requirements match for EB-01/02/03; the retained 2027 baseline is unchanged. Assessment breadth and teaching quality still require review. No deployment or mastery claim.",
+        "limit": "The guest pilot provides no authenticated class record. The nine-item tracker is a demonstration. See the design checklist for open checks.",
         "skills": [
           {
             "id": "CEM12-U3-ES-COM-01",
@@ -27823,9 +27823,9 @@
           }
         ],
         "launch": {
-          "url": "https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/playable-3d/?experience=night-market&market-review=1",
-          "location": "Outside the market entrance, facing inward toward Juniper Kitchen",
-          "status": "Four Market routes checked13November2026: hosted Archon test release, live Notes worksheet, Mara and existing anonymous portfolio. Pending portfolio repair and teacher saving are not verified."
+          "url": "https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/playable-3d/?experience=night-market&marketReturn=1",
+          "location": "Night Markets entrance",
+          "status": "Entrance link checked 15 December 2026. See Phase 01 in Game designer for test coverage."
         },
         "calendar": null,
         "phase": 1,
@@ -30992,7 +30992,7 @@
     "id": "CE-MARKETS-REVIEW-20261015",
     "title": "Sunday Markets · implementation review",
     "date": "2026-10-15",
-    "state": "Local Blueprint candidate · not published",
+    "state": "Historical review · October 2026. See Game designer for current checks.",
     "phaseId": "J0",
     "retainedExperienceId": "CE-EXP-V2-04",
     "sourceCommit": "48a0fdba95316d5dbedc589757ed4fcd973450d5",
@@ -34809,7 +34809,7 @@
       }
     ]
   },
-  "revision": "V2.42 / 13 November 2026",
+  "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
   "publicReview": {
     "launchHref": "https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/playable-3d/",
     "launchLabel": "Launch 3D Career Empire",
@@ -52565,6 +52565,14 @@
     }
   ],
   "decisions": [
+    {
+      "id": "V2-D23",
+      "status": "Confirmed",
+      "title": "One programme with teacher and designer entry points",
+      "detail": "Use the same phase IDs for both views. Keep release checks separate from My Life and teacher reporting. Dated reviews describe earlier builds. Current Markets tasks and teaching purposes are maintained in production/markets-design.md.",
+      "source": "15 December 2026 · Blueprint housekeeping",
+      "replaces": "Clarifies how to read V2-D22 and older reviews."
+    },
     {
       "id": "V2-D22",
       "status": "Confirmed",
@@ -115163,5 +115171,11 @@
       "url": "https://create.roblox.com/docs/production/game-design/prototyping",
       "note": "Retained V2 production reference, not a platform commitment."
     }
-  ]
+  ],
+  "programmeReview": {
+    "gameCommit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+    "date": "15 December 2026",
+    "scope": "Market routes and source review only",
+    "plan": "production/markets-design.md"
+  }
 }

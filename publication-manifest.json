@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
   "generatedAt": "2026-11-20T03:45:38.133612+00:00",
-  "revision": "V2.42 / 13 November 2026",
-  "recordSha256": "3d5c79befbe147c2d9f517ca7db12598e6998084d628a5bc3d90c98a7e2a2789",
+  "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
+  "recordSha256": "fd186902ca48226adcb0cdc0841bd082106e9c80c6e3ddfe37be19422931d5ab",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -86,7 +86,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "3d5c79befbe147c2d9f517ca7db12598e6998084d628a5bc3d90c98a7e2a2789"
+      "sha256": "fd186902ca48226adcb0cdc0841bd082106e9c80c6e3ddfe37be19422931d5ab"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2114,7 +2114,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "aa2b698df5651c2aa97d3fbdcafe965ff7a690b21c9e56b9b1df240c04fa59f7"
+      "sha256": "863d4f4486c95e2b07640d693afc40551302b1a367fa6c4dcdae660d76a9c285"
     },
     {
       "path": "playable-3d/app.js",
@@ -3494,19 +3494,23 @@
     },
     {
       "path": "production/market-foundations-20261214.js",
-      "sha256": "6fb1241c16c3daabe0783ee587bbba9520e31dc9d762ec771f9b99c6a2ef719d"
+      "sha256": "e3e6a5abc62e18d80a84a9b15405d7e718c8170be26c8798cad639aa2c307d4a"
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "3c122f0a2b81fc61da06ccebc178b66cf992664e76ad1249b8d553be3c03344e"
+      "sha256": "0fb1ca03309aa95926095bf169a228f78692b4713b731f5fad4b79a83166c538"
     },
     {
       "path": "production/blueprint-entry.js",
-      "sha256": "9db14e00c3bf10fa9ebd0b7c2cb91738ad69bc357d8015dd2e2fbdaa29b3b7a1"
+      "sha256": "8415b2ef528f41deb4c2a693bb6ad7ca9433c313825ed3adbbae6289832ee2db"
     },
     {
       "path": "production/blueprint-entry.css",
-      "sha256": "3ee10a56b99c0e0b212bbf3659c5f464ec5a58b6c2fac0849455dea648860032"
+      "sha256": "597183c8dd6b30444e3d981fbb1b1f6ed5e3c3157962be47e4f2c80463b47ae9"
+    },
+    {
+      "path": "production/check-programme.mjs",
+      "sha256": "43c2a3b9923e00b038000dd22c5be0f9626f08582ffe1e5f814a2fafae2970bf"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",
@@ -3588,5 +3592,16 @@
     "sourceBase": "97c8ac00cb8eb6dafe9a0454a89eedb83004e9d0",
     "reader": "production/careers-archon-free-look-source-review-20261120.html",
     "runtimePublishedByThisChange": false
+  },
+  "previousGeneration": {
+    "generatedAt": "2026-11-20T03:45:38.133612+00:00",
+    "revision": "V2.42 / 13 November 2026",
+    "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced"
+  },
+  "readerReview": {
+    "gameCommit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+    "date": "15 December 2026",
+    "scope": "Market routes and source review only",
+    "plan": "production/markets-design.md"
   }
 }

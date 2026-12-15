@@ -47,3 +47,5 @@
 .ce-columns>div>h2{margin-top:26px}
 @media(max-width:750px){.ce-doors,.ce-columns{grid-template-columns:minmax(0,1fr)}.ce-path header,.ce-path footer{padding:15px 0}.ce-intro{margin-top:18px}.ce-path nav{gap:4px}.ce-columns section{padding:16px}.ce-path nav a{padding:8px 11px}}
 @media print{.ce-path header,.ce-path footer,.ce-picker,.ce-primary{display:none!important}.ce-columns{display:block}.ce-columns section{break-inside:avoid}}
+
+.ce-warning{border-left:4px solid #bb610b;padding:10px;background:#fff2ce;color:#573008}.ce-path section a{color:#14574b;font-weight:650}.ce-path section{overflow-wrap:anywhere}
