@@ -4,8 +4,8 @@
  const design=fetch(source,{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch(()=>'');
  function example(section,make){
   const panel=make('div',section,'','mp-example');
-  make('strong',panel,'Try the tracker · fictional student');
-  make('p',panel,'Choose an evidence stage to compare the two views. This preview records nothing.');
+  make('strong',panel,'My Life → My Progress · fictional example');
+  make('p',panel,'Student learning preview only. Choose a stage to compare it with the existing teacher dashboard design. This preview records nothing.');
   const choices=make('div',panel,'','mp-choices');
   const out=make('div',panel,'');out.setAttribute('aria-live','polite');
   const stages=['○ Not attempted','◐ Practised','✓ Independent','★ Transferred'];
@@ -60,7 +60,7 @@
 #market-design .mp-step.level3{background:#124c46;color:white;border:3px solid #eab444}
 #market-design details{scroll-margin-top:115px}
 </style>
-<div class="mp-lead"><strong>Experience → Reflect → Name the learning → Try again</strong>
+<div class="mp-links"><a href="?view=teacher&phase=1">Teacher · Plan the lesson</a><a href="?view=designer">Designer · Track the build</a></div><div class="mp-lead"><strong>Experience → Reflect → Name the learning → Try again</strong>
 <p>Start with a real challenge away from the screen. Ask what changed before revealing the topic. Then connect the action to the curriculum and test it in a different context.</p></div>
 <div class="mp-nav"></div><div class="mp-body"></div><div class="mp-links"><a href="${source.href}">Read the full plan</a><a href="https://senior-secondary.scsa.wa.edu.au/__data/assets/pdf_file/0008/1126385/Careers-and-Employability-General-Year-12_Syllabus-for-teaching-from-January-2026.PDF">SCSA syllabus and glossary</a></div>`;
   box.querySelector('.mf-grid').before(plan);
@@ -75,7 +75,7 @@
     const section=make('details',body,'');
     const tasks=lines.filter(l=>l.startsWith('- ['));
     const done=tasks.filter(l=>l.startsWith('- [x]')).length;
-    const summary=make('summary',section,heading+(tasks.length?' · '+done+' of '+tasks.length+' checks complete':''));
+    const summary=make('summary',section,heading+(tasks.length?' · '+done+' of '+tasks.length+' build checks complete':''));
     const jump=({'Teacher instructions':'teacher','EST Prep':'vtcs','Progress tracker':'tracker','Reusable release template':'template','Delivery checklist':'checklist'})[heading.split(' · ')[0]];
     if(jump){
      const a=make('a',plan.querySelector('.mp-nav'),({teacher:'Teacher launch',vtcs:'EST · VTCS',tracker:'Tracker demo',template:'Topic template',checklist:'Checklist'})[jump]);
@@ -105,7 +105,7 @@
      make('p',section,'Design and delivery are checked separately. Update the shared record after each check has evidence. Public readers can view progress.');
      const edit=make('a',section,'Update checklist on GitHub');
      edit.href='https://github.com/taniab1975/career-empire-blueprint/edit/main/production/markets-design.md';
-     const view=make('a',plan.querySelector('.mp-links'),'Checklist link');
+     const view=make('a',plan.querySelector('.mp-links'),'Development checklist');
      view.href='?view=blueprint&topic=year&marketPlan=checklist#year';
      if(link==='checklist')target=section;
     }
@@ -170,7 +170,7 @@
 #market-design .mp-step.level3{background:#124c46;color:white;border:3px solid #eab444}
 #market-design details{scroll-margin-top:115px}
 </style>
-<h3 id="mf-heading">Night Markets · Design principles and delivery</h3>
+<h3 id="mf-heading">Night Markets · Design reference</h3>
 <div class="mf-grid" aria-label="Four ways to learn initiative">${areas.map(([name,goal,activity]) => `<div class="mf-card"><strong>${name}</strong><b>${goal}</b><p>${activity}</p></div>`).join('')}</div>
 <p><b>Evidence rule</b> · A virtual shift counts as practice. Portfolio evidence comes from real life.</p>
 <details><summary>What students should keep and how the world could grow</summary>

@@ -2114,7 +2114,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "b0e52c4125d1badb28fd870160178b4ced9d940e6023133bb8ac801db6a59de5"
+      "sha256": "aa2b698df5651c2aa97d3fbdcafe965ff7a690b21c9e56b9b1df240c04fa59f7"
     },
     {
       "path": "playable-3d/app.js",
@@ -3494,11 +3494,19 @@
     },
     {
       "path": "production/market-foundations-20261214.js",
-      "sha256": "ce1e5a4faaa912677d9d1864a0943e4c539853269c84290f82dd80cb6bb23a79"
+      "sha256": "6fb1241c16c3daabe0783ee587bbba9520e31dc9d762ec771f9b99c6a2ef719d"
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "c2423927e0e0c876ea979e24477e0e1feb796733eda2dd817a2ba811fbd737e2"
+      "sha256": "3c122f0a2b81fc61da06ccebc178b66cf992664e76ad1249b8d553be3c03344e"
+    },
+    {
+      "path": "production/blueprint-entry.js",
+      "sha256": "9db14e00c3bf10fa9ebd0b7c2cb91738ad69bc357d8015dd2e2fbdaa29b3b7a1"
+    },
+    {
+      "path": "production/blueprint-entry.css",
+      "sha256": "3ee10a56b99c0e0b212bbf3659c5f464ec5a58b6c2fac0849455dea648860032"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",
