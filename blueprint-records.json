@@ -52566,6 +52566,14 @@
   ],
   "decisions": [
     {
+      "id": "V2-D22",
+      "status": "Confirmed",
+      "title": "Start off-screen and reuse VTCS and curriculum tracking across topics",
+      "detail": "Teacher-only launch beside four student choices. Begin with a neutral real-world goal, observe, reflect, then reveal the curriculum. Use EST Prep Verb, Topic, Context and Structure with open-ended glossary and scenario cues. Map activity and independent evidence separately to shared student and teacher item IDs. See production/markets-design.md for the repeatable template. Teacher access and reporting are planned, not deployed.",
+      "source": "Year 12 design direction, 15 December 2026. The Unclaimed Challenge, 2 December discussion. GTCEM EST Question Decoder and SCSA sample materials.",
+      "replaces": "Extends V2-D21. The two benefit contexts are illustrative only. The first experience precedes the Market menu."
+    },
+    {
       "id": "V2-D21",
       "status": "Confirmed",
       "title": "Train for independent performance across contexts",
