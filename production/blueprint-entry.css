@@ -49,3 +49,11 @@
 @media print{.ce-path header,.ce-path footer,.ce-picker,.ce-primary{display:none!important}.ce-columns{display:block}.ce-columns section{break-inside:avoid}}
 
 .ce-warning{border-left:4px solid #bb610b;padding:10px;background:#fff2ce;color:#573008}.ce-path section a{color:#14574b;font-weight:650}.ce-path section{overflow-wrap:anywhere}
+
+.ce-doors a:nth-child(2){background:#c2ece4;color:#123c39}
+.ce-doors small{margin:0 0 16px}
+.ce-doors h2{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.15}
+.ce-columns details p{margin:0 0 14px}
+.ce-columns details[open]>summary{color:#126351}
+@media(min-width:901px){.ce-doors{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.ce-doors{grid-template-columns:1fr}.ce-path nav a{font-size:14px}}

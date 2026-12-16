@@ -2114,7 +2114,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "863d4f4486c95e2b07640d693afc40551302b1a367fa6c4dcdae660d76a9c285"
+      "sha256": "ff1fe5299de8ad825a0836703d924b710b1a4bc25532e4a7620e156bb877f0f2"
     },
     {
       "path": "playable-3d/app.js",
@@ -3502,11 +3502,11 @@
     },
     {
       "path": "production/blueprint-entry.js",
-      "sha256": "8415b2ef528f41deb4c2a693bb6ad7ca9433c313825ed3adbbae6289832ee2db"
+      "sha256": "545aaf1feb89b3ed5e7ecedc46870480682634655c79961db3c6155dc801abac"
     },
     {
       "path": "production/blueprint-entry.css",
-      "sha256": "597183c8dd6b30444e3d981fbb1b1f6ed5e3c3157962be47e4f2c80463b47ae9"
+      "sha256": "d1e1db265e085534b6ce13b2686da29b6d90d94c04bbd5ec80a67137b87f3d38"
     },
     {
       "path": "production/check-programme.mjs",
@@ -3603,5 +3603,14 @@
     "date": "15 December 2026",
     "scope": "Market routes and source review only",
     "plan": "production/markets-design.md"
+  },
+  "readerNavigation": {
+    "date": "16 December 2026",
+    "sections": [
+      "The Big Picture",
+      "Teach the Program",
+      "Design the Games"
+    ],
+    "scope": "Authored reader navigation, Initiative classroom sequence and projector brief. Retain alongside programme review when regenerating. No gameplay, student records or review statuses changed."
   }
 }
