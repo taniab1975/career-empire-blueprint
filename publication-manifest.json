@@ -2114,7 +2114,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "ff1fe5299de8ad825a0836703d924b710b1a4bc25532e4a7620e156bb877f0f2"
+      "sha256": "b7d5cf3ae51dadd66f425fb91099e8440f766d2cd784cac17d79815edecb413b"
     },
     {
       "path": "playable-3d/app.js",
@@ -3502,7 +3502,7 @@
     },
     {
       "path": "production/blueprint-entry.js",
-      "sha256": "545aaf1feb89b3ed5e7ecedc46870480682634655c79961db3c6155dc801abac"
+      "sha256": "aad2abf89ee5c0c43384d6711d2ff0fa302d14395e14b5e572c0c5f71930a094"
     },
     {
       "path": "production/blueprint-entry.css",
@@ -3511,6 +3511,22 @@
     {
       "path": "production/check-programme.mjs",
       "sha256": "43c2a3b9923e00b038000dd22c5be0f9626f08582ffe1e5f814a2fafae2970bf"
+    },
+    {
+      "path": "production/present.mjs",
+      "sha256": "ae5fa42a5d96ce4cf849cef144dcd8ba39f8c4030fad03d78e868bd2e8bfaf02"
+    },
+    {
+      "path": "production/present.css",
+      "sha256": "198d2ba0a04e2162447bb7b072777b6bafc288c296ca748b66f950515824efbf"
+    },
+    {
+      "path": "production/day.jpg",
+      "sha256": "b9b20268b03c43bb70ffad7c6ac7e456cf233de08dbee72404810a9eebe129ec"
+    },
+    {
+      "path": "production/night.jpg",
+      "sha256": "5a7550f9b82f8703cb66b3dd8eea467df01e32bc55170109fc538803402b5722"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",
@@ -3611,6 +3627,7 @@
       "Teach the Program",
       "Design the Games"
     ],
-    "scope": "Authored reader navigation, Initiative classroom sequence and projector brief. Retain alongside programme review when regenerating. No gameplay, student records or review statuses changed."
+    "scope": "Authored reader navigation, Initiative classroom sequence and projector brief. Retain alongside programme review when regenerating. No gameplay, student records or review statuses changed.",
+    "presentation": "Six public projector slides with a 25-minute countdown. No private staff or learner data."
   }
 }
