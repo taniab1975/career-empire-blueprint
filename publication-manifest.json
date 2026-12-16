@@ -2114,7 +2114,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "b7d5cf3ae51dadd66f425fb91099e8440f766d2cd784cac17d79815edecb413b"
+      "sha256": "691e17877f6d9734a30ec56d39c159c9ab4fe888f2807ec6885a4a89122beb0c"
     },
     {
       "path": "playable-3d/app.js",
@@ -3502,7 +3502,7 @@
     },
     {
       "path": "production/blueprint-entry.js",
-      "sha256": "aad2abf89ee5c0c43384d6711d2ff0fa302d14395e14b5e572c0c5f71930a094"
+      "sha256": "d18a21699578503ece36ebc67b9461257023a174f034ed5fffa378f64d079413"
     },
     {
       "path": "production/blueprint-entry.css",
@@ -3514,7 +3514,7 @@
     },
     {
       "path": "production/present.mjs",
-      "sha256": "ae5fa42a5d96ce4cf849cef144dcd8ba39f8c4030fad03d78e868bd2e8bfaf02"
+      "sha256": "16e1ba6b25ab2d43f9abbaade3893e33ad037de844b45970f1b1a7de58b80e55"
     },
     {
       "path": "production/present.css",
@@ -3628,6 +3628,6 @@
       "Design the Games"
     ],
     "scope": "Authored reader navigation, Initiative classroom sequence and projector brief. Retain alongside programme review when regenerating. No gameplay, student records or review statuses changed.",
-    "presentation": "Six public projector slides with a 25-minute countdown. No private staff or learner data."
+    "presentation": "Students reflect on their classroom challenge and explore five examples before meeting Mara and entering the Night Markets on slide five."
   }
 }

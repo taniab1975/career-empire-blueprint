@@ -24,7 +24,7 @@ const render=(title,body)=>{
 };
 const heading=(tag,title,desc)=>'<div class="ce-intro"><small>'+tag+'</small><h1>'+title+'</h1><p>'+desc+'</p></div>';
 if(view==='challenge'){
- import('./present.mjs?v=1').then(m=>m.present(main,market)).catch(()=>main.innerHTML='<p>Unable to open the slides. <a href="">Reload</a></p>');return;
+ import('./present.mjs?v=2').then(m=>m.present(main,market)).catch(()=>main.innerHTML='<p>Unable to open the slides. <a href="">Reload</a></p>');return;
 }
 if(!view){
  const cards=[
