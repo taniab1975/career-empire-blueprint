@@ -9,8 +9,8 @@
 .show .note{background:#d8f4ea;border-left:7px solid #008777;padding:.55em .8em;font-weight:650;margin-bottom:0}
 .show .collage{width:39%;position:relative;height:min(40vw,72vh)}
 .show .photo,.show .kit{position:absolute;background-image:url(day.jpg);background-repeat:no-repeat;outline:9px solid white;box-shadow:12px 14px 0 #18214b}
-.show .photo{width:99%;aspect-ratio:2;top:3%;left:0;background-size:250% auto;background-position:0 22%;transform:rotate(-4deg)}
-.show .kit{width:48%;aspect-ratio:1.4;bottom:3%;right:0;background-size:490% auto;background-position:3% 78%;transform:rotate(6deg)}
+.show .photo{width:99%;aspect-ratio:2;top:3%;left:0;background-size:250% auto;background-position:0 25%;transform:rotate(-4deg)}
+.show .kit{width:48%;aspect-ratio:1.52;bottom:3%;right:0;background-size:490% auto;background-position:3% 80.8%;transform:rotate(6deg)}
 .show .clock{position:absolute;bottom:1%;left:-3%;background:#14214b;color:#ffda39;padding:.65em 1em 1em;border-radius:18px;box-shadow:5px 6px 0 #e580b7;text-align:center}
 .show time{display:block;font:bold clamp(50px,6.6vw,120px)/1.2 ui-monospace,monospace;letter-spacing:-.07em}
 .show button,.show a{cursor:pointer;display:inline-block;padding:.65em 1em;border:none;border-radius:10px;color:#12224b;background:#ffcf33;font:bold clamp(16px,2.4vh,25px) system-ui;text-decoration:none}
