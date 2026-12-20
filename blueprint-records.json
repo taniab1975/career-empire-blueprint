@@ -40134,11 +40134,11 @@
           "title": "Repair unsupported hosted browser runner while retaining every CI safeguard",
           "source": "Current authorized Avatar Studio release; actual CI50580454745 fails installation on Ubuntu26.04. Integrate the owner existing two-line Ubuntu24.04 pin exactly; preserve its staged copy and all requirements. Discussion CE-DISCUSSION-cede097f-e1f2-49f0-a584-7c7544c13fed.",
           "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-          "status": "CI-only repair ready for publication",
+          "status": "Complete independently published CI-only source review",
           "rationale": "Let the existing two software-browser jobs execute on a supported runner without weakening checks.",
           "implementation": "Only software-fixture and software-compatibility runner labels pinned to supportedubuntu-24.04; every test command/assertion and unrelated development retained.",
           "testing": "docs/production/avatar-studio-ci-runner-20261220.md — exact two-line stage equality and14unchanged workflow/shard policy checks; hosted execution follows publication.",
-          "deployment": "Live Studio78c40b5verified; CI-only successor not yet committed/pushed.",
+          "deployment": "Published exact CI-only runner source review 19f30b1a0e054014971b02c5fcea349f4bbf8d3b and independently verified source/current reader.",
           "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
           "evidence": [
             "docs/production/avatar-studio-ci-runner-20261220.md"
@@ -54455,7 +54455,7 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "f098608ea00ae613a95662ff966560f18914e0731a2b63431f01551da4bd60b1",
+          "sha256": "9ae716f089dfbaf6e25acf69c2233b0eba368a403d4f146b8465d0387cb5afb1",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
@@ -54707,7 +54707,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Parsed current structured source; review bounded changes against dated reader/evidence, preserving original IDs/data and pending states. No source availability treated as product acceptance."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/project-guard.mjs",
@@ -55083,7 +55083,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/project-work-contract.md",
@@ -55091,7 +55091,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/current-state.md",
@@ -55099,7 +55099,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/studio-technical-implementation-20261220.md",
@@ -55107,7 +55107,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/studio-delta-applicability-20261220.md",
@@ -55115,7 +55115,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         }
       ]
     },
@@ -117728,7 +117728,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Let the existing two software-browser jobs execute on a supported runner without weakening checks.",
         "before": "Both jobs fail browser installation on unsupportedubuntu26.04 before actual tests; game itself is live and scoped checks pass.",
         "after": "Only software-fixture and software-compatibility runner labels pinned to supportedubuntu-24.04; every test command/assertion and unrelated development retained.",
@@ -117920,20 +117920,21 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Review publication for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "disposition": "updated",
+            "action": "Published exact CI-only runner source review 19f30b1a0e054014971b02c5fcea349f4bbf8d3b and independently verified source/current reader.",
             "records": [
               "CE-CHANGE-20261220-186"
             ],
             "owner": "Codex actual source, technical applicability and current-reader reviewer",
             "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
             "evidence": [
-              "docs/production/avatar-studio-ci-runner-20261220.md"
+              "https://taniab1975.github.io/career-empire-blueprint/production/avatar-studio-ci-runner-20261220.html",
+              "https://github.com/taniab1975/career-empire-blueprint/commit/19f30b1a0e054014971b02c5fcea349f4bbf8d3b"
             ],
             "verification": {
-              "result": "pending",
-              "date": "",
-              "method": "Actual served CI report/current reader verification pending."
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Four actual served hashes and six actual current/archive/document reader cases at1280/390match this exact review. Both-sector approvals remain unverified; no runtime/test requirement changed."
             },
             "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
           },
