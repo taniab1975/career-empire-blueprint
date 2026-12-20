@@ -1,0 +1,129 @@
+{
+  "changeId": "CE-CHANGE-20261220-185",
+  "date": "2026-12-20",
+  "scope": "Release-relevant check definitions/applicability and technical successor; no whole-product school or efficacy approval",
+  "authority": "Current authored markets-design.md D01-D05/A01-A14; DET published procedures3.5; CEWA Information Stewardship v2(October2024), linked Privacy Policy1.7 and supplied AI Framework1.1(December2024)",
+  "criteria": [
+    {
+      "criterion": "D01",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Studio is optional digital identity/presentation; existing safe repeatable practice retains its role. No new compulsory screen time or syllabus claim.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "D02",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Appearance choice is cosmetic. Distinct recorded practice counts; repeated clicks/pay/recall claims cannot advance tiers. Independent thinking remains a separate teaching check.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "D03",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "No syllabus item, glossary/stem or teaching content is changed by Studio. Existing main arcade learning changes are retained byte-for-byte.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "D04",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Cosmetic unlocks never certify independent application. Preserve existing real-event Portfolio, oral/paper/new-context checks; delivery remains separately unverified.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "D05",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "No claim of endurance or efficacy. Preserve baseline/immediate/spaced checks and their unresolved delivery evidence; completion/reward is not proof.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A01",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Preserve exact curriculum/source definitions and latest December plan; do not replace it with older canonical output. Source/ID parity checked separately.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A02",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Four entry purposes and safe experience→teaching→authentic application retained; Studio adds no forced instructional sequence.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A03",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Editable identity/attainable cosmetic progress gives feedback without claiming career self-efficacy measured or proven.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A04",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Keep body/style choice, undo/retry and existing saved profiles. No public ranking, shaming, compulsory competition or streak penalty introduced.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A05",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Current main recall/construction/feedback mechanics retained; Studio adds no cue-as-independent evidence or automatic assessment.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A06",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Existing role/permission boundaries, ordinary competent pay and recovery remain. Cosmetic tier does not alter wages or require a perfect shift.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A07",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Keep latest arcade roles and construction implementation. All delivery/independent-performance checkboxes remain pending rather than passing from source/link availability.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A08",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Identity/outfit progression is optional. Bank distinct practices across completed shifts before replay; no repeated-action farming or random monetary reward.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A09",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Reuse existing approved assets; native Studio1280/1366/390 and actual camera1280/390 controls tested. No new source art or blanket fit/physical-device approval.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A10",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Cosmetic rewards remain separate from20gross/2tax/18net and class pooling. Existing accounting rules/single-count tests retained; no reward=mastery or real class treasury.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A11",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Existing safe entry/save/undo/return plus keyboard/touch/HEX controls tested on scoped native routes. Physical school devices and real teacher pickup remain separately unverified.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A12",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "No new teacher submission, raw reflection capture or authority. Guest/run/account namespaces retained; hints/practice are not independent evidence. DET/CEWA school permissions remain separate.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A13",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Exact staged manifest and full units, legacy round trips, focused/native regression and current-camera checks qualify only their stated scope. Preserve current main security/learning source.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    },
+    {
+      "criterion": "A14",
+      "disposition": "reviewed-for-scoped-change",
+      "review": "Keep independent new-context/rubric/spaced review as delivery requirements. No generated testing result is presented as student learning or classroom acceptance.",
+      "evidence": "docs/production/blueprint-reconciliation-studio-20261220.md"
+    }
+  ],
+  "unacceptedConditions": [
+    "DET/CEWA assessment/list/consent/classroom permission",
+    "Actual backend/RLS/institutional controls outside this delta",
+    "Physical devices, Safari, exhaustiveGPUfit and measured independent/spaced learning"
+  ],
+  "sourceSha256": "0cf6ab778c3dcbf1588c7d73fc8daa1f955959fbc447630a8b7b786221ea43b8",
+  "sourceGameCommit": "864ccc83b29316c683f65b2221c3b9cf41533264"
+}

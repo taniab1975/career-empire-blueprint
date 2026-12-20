@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T03:41:44.910Z",
+  "generatedAt": "2026-12-20T04:16:20.945Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "0d9a7ce61a1a85855ad8d18f69daf10e2ee623966f613ac7728fcf0d5c086996",
+  "recordSha256": "29da400a624b3bb3daec6f18f2d9aae7ea1dfed015bb0d66af96ed6dcb0d42be",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -11,6 +11,10 @@
     {
       "path": "assets/curriculum-planner-BmcShUhY.js",
       "sha256": "62773d53285d662fa66a5851e496b777270f50516d9e4c828d8ae7d34d551243"
+    },
+    {
+      "path": "assets/curriculum-planner-BPXoP7R3.js",
+      "sha256": "e596eef2ad16023e3d403a8edd641d8bf0d485102ab05ed946d48f171d99e6b5"
     },
     {
       "path": "assets/curriculum-planner-CaXpHcay.js",
@@ -47,6 +51,10 @@
     {
       "path": "assets/index-Bzw99sjV.js",
       "sha256": "594961c0247dca5e95f43a964e38394c4e9c65873f60cb225f6537d18c69332a"
+    },
+    {
+      "path": "assets/index-CodXmw5P.js",
+      "sha256": "dfe603222c5eb03e389fedd457d32668a3b0025d16561d17fb475a8ebef0d12b"
     },
     {
       "path": "assets/index-DC3aymK3.js",
@@ -86,7 +94,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "0d9a7ce61a1a85855ad8d18f69daf10e2ee623966f613ac7728fcf0d5c086996"
+      "sha256": "29da400a624b3bb3daec6f18f2d9aae7ea1dfed015bb0d66af96ed6dcb0d42be"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2146,7 +2154,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "691e17877f6d9734a30ec56d39c159c9ab4fe888f2807ec6885a4a89122beb0c"
+      "sha256": "9f6afa280884b672260b6815ad0b32b122a2dc9a68461c068a23bc9fbad660b4"
     },
     {
       "path": "playable-3d/app.js",
@@ -2386,19 +2394,19 @@
     },
     {
       "path": "production/avatar-quality-20260929.html",
-      "sha256": "88c1377a2b690aefe69421ba47d4a7683e564fd41274f0173488f46faee3aa62"
+      "sha256": "f490495daae405950ab53d0bc3e7afc2fa6154f9a2051af14e1f1b3431b8ffec"
     },
     {
       "path": "production/avatar-quality-20260929.md",
-      "sha256": "1f9c1d58458c9660cb0343fad65a71d95ece462859e115095a37c20d9455218f"
+      "sha256": "435403285bfb65ba7996f1b4322a74be75f694eafc1cf79d2e25ca7761b7f17b"
     },
     {
       "path": "production/avatar-release-reconciliation-20261220.html",
-      "sha256": "01c98b0cdeff0ff31c638d2fc4c4f1d5e61d462dbf2c95ffe04826602b150162"
+      "sha256": "4e1c1292ec192e42eccfa23c211958fef462a655a77bf52f51fe952d9c729382"
     },
     {
       "path": "production/avatar-release-reconciliation-20261220.md",
-      "sha256": "9b9cc4be08a3ec8437e09ee4e208cbf17ca1ef98a2e5cfddd7db99b5f6f7a2fa"
+      "sha256": "ea040fe4e3d3ffb79f40fdd73852c1294fb747b88cba24d064f26021b9a87495"
     },
     {
       "path": "production/avatar-studio-source-review-20261220.html",
@@ -2418,11 +2426,11 @@
     },
     {
       "path": "production/blueprint-check-currency-20261220.html",
-      "sha256": "26908a46c1e932ce232147a774dcd3b53b8c982d27a7443b3d3560ff35f26b40"
+      "sha256": "4f17db9347e4a75f121b5345bedde354d264d60ea0e824bea3d990b66d9e42ef"
     },
     {
       "path": "production/blueprint-check-currency-20261220.md",
-      "sha256": "9235452eabbcb29dbe32071a0c48c223f5f5898525aa4ff95e69734b8d4ce918"
+      "sha256": "c51066c749888dbca53ea73171894d85e5cbbf09e14b48f6e98e3aa1be077961"
     },
     {
       "path": "production/blueprint-connections-audit-20260924.html",
@@ -2438,7 +2446,7 @@
     },
     {
       "path": "production/blueprint-entry.js",
-      "sha256": "d18a21699578503ece36ebc67b9461257023a174f034ed5fffa378f64d079413"
+      "sha256": "930323234c9c32533cf2b3b55b9b5036447a48ec1e2ca039aeab293f8ca7e2fa"
     },
     {
       "path": "production/blueprint-publication-20261012.html",
@@ -2447,6 +2455,14 @@
     {
       "path": "production/blueprint-publication-20261012.md",
       "sha256": "b6ea16439ea302b61c01e9dfa8d3537dd3eb6279eed36f9212722d44d62b9556"
+    },
+    {
+      "path": "production/blueprint-reconciliation-studio-20261220.html",
+      "sha256": "a58cb9c4d246210b8928eb2b18b642e2e9d4a0e934f355082a28e687515369ae"
+    },
+    {
+      "path": "production/blueprint-reconciliation-studio-20261220.md",
+      "sha256": "71a61919560a7013401058028506d2bc045c8cbe39feaba0812ec3f9ba0618b4"
     },
     {
       "path": "production/blueprint-redesign-review-20261014.html",
@@ -2526,7 +2542,7 @@
     },
     {
       "path": "production/check-programme.mjs",
-      "sha256": "43c2a3b9923e00b038000dd22c5be0f9626f08582ffe1e5f814a2fafae2970bf"
+      "sha256": "2da7c194eafc8d7737c7a3b29d13cf67c88368c7b385ab704ab683e7d659d0c8"
     },
     {
       "path": "production/checkpoint-20260912.md",
@@ -2555,6 +2571,10 @@
     {
       "path": "production/current-assets.md",
       "sha256": "b57ee1864789858cd07ed6ba9c7cde31b32f7f1ffc877bb7734d87c0654412e3"
+    },
+    {
+      "path": "production/current-check-map-20261220.json",
+      "sha256": "635b48e6d4e5708dce0f067bd5c7538b0f041ba1c0af8e671dfc734a250eb661"
     },
     {
       "path": "production/current-state.html",
@@ -2842,7 +2862,7 @@
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "0fb1ca03309aa95926095bf169a228f78692b4713b731f5fad4b79a83166c538"
+      "sha256": "0cf6ab778c3dcbf1588c7d73fc8daa1f955959fbc447630a8b7b786221ea43b8"
     },
     {
       "path": "production/markets-entrance-initiative-20261111.html",
@@ -3042,15 +3062,31 @@
     },
     {
       "path": "production/st4s-readiness.html",
-      "sha256": "f131cbfc44c6daf306fa425a261ee4c5b1f8910f04e8592c440d640010b639f4"
+      "sha256": "8298e27808f9583f64cc6dc0cb0bc2254c56ef9a5480162d9f81e8998076423d"
     },
     {
       "path": "production/st4s-readiness.md",
-      "sha256": "f969f7de222309eeee4b5b90cd8727ff3f29b12d286e641657b80aeb0a09ccc9"
+      "sha256": "93f21a1ff38ef359eef997fbb796c09ce7252a227ad5c339bc83101b3a15c68b"
     },
     {
       "path": "production/strategy-audit-2026-09-09.md",
       "sha256": "a75a5818111085de2c9044f89d11e60e990983d6cfbffaa6afa5852c25bab8ec"
+    },
+    {
+      "path": "production/studio-delta-applicability-20261220.html",
+      "sha256": "e97427a2ec816a8f7d5dc3e6cbddc5c8c3ebcd00ec95c557a50b5111bcf1d9bb"
+    },
+    {
+      "path": "production/studio-delta-applicability-20261220.md",
+      "sha256": "12f127a996192226c789997b1017b1e2504520078e22e869b13745c63f40b061"
+    },
+    {
+      "path": "production/studio-technical-implementation-20261220.html",
+      "sha256": "3c8aa59c07d9f4bb5da923875dc58d2b88fc895883ec31426fdb72ba9a3ef227"
+    },
+    {
+      "path": "production/studio-technical-implementation-20261220.md",
+      "sha256": "c487efc21b14a7aa1c0c992f53d3c934c3f822e28878fdf68a8b8976a22fabd6"
     },
     {
       "path": "production/successor-start.html",
@@ -3094,19 +3130,19 @@
     },
     {
       "path": "production/wa-assessment-register.html",
-      "sha256": "73500b35a69f0562ca232a1ef388b428f9bbb6411ecf38caa07b222d9b87ca39"
+      "sha256": "05a92b898a9a1158c4f8c083ad2a3a41a5f44f0ec70c63333f630d444f0132c5"
     },
     {
       "path": "production/wa-assessment-register.md",
-      "sha256": "241a6663c478714bc692fda6952bf9bf9462c5417e4f629a288423417204820e"
+      "sha256": "93cbf3c1454d4c99dc42a6c91e71994b2280a5ebd6ec2530e919030f03a567c0"
     },
     {
       "path": "production/wa-assessment-route.html",
-      "sha256": "ef4e57a5d56bd2e5df62ed69b739201b401481e143bfc13bab4394c8cf79eb61"
+      "sha256": "fe665e0100ff643bed10ceaa39d5ed3406f5c66554b22d0ff16f92d76ba7565a"
     },
     {
       "path": "production/wa-assessment-route.md",
-      "sha256": "365aedac66c2edcecf7cec5c688c4ab22134d22e91c1f36e1a09f53a81f247cf"
+      "sha256": "3671f1c616739a4e251a54144926472ac217cb07d06ed7c9430b1e95e8fbcb54"
     },
     {
       "path": "production/walking-camera-20260911.md",
@@ -3671,10 +3707,11 @@
     "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced"
   },
   "readerReview": {
-    "gameCommit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
-    "date": "15 December 2026",
-    "scope": "Market routes and source review only",
-    "plan": "production/markets-design.md"
+    "gameCommit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+    "date": "20 December 2026",
+    "scope": "Exact source and scoped technical/reader review; independent learning and school deployment remain unverified",
+    "plan": "production/markets-design.md",
+    "alignmentReview": "production/current-check-map-20261220.json"
   },
   "readerNavigation": {
     "date": "16 December 2026",
@@ -3713,5 +3750,13 @@
     "allBlueprintChecksCurrent": false,
     "gamePublished": false,
     "reader": "production/blueprint-check-currency-20261220.html"
+  },
+  "reconciliation185": {
+    "status": "ready",
+    "inheritedBindings": 138,
+    "successorBindings": 21,
+    "cameraRuntimePreserved": true,
+    "sectorPermissionsGranted": false,
+    "learningDeliveryClaimed": false
   }
 }

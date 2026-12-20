@@ -27,6 +27,15 @@ for(const path of ['blueprint-records.json','index.html',review.plan,'production
  assert.equal(digest,manifest.files.find(x=>x.path===path)?.sha256,path);
  if(path==='blueprint-records.json')assert.equal(digest,manifest.recordSha256);
 }
+const requiredCriteria=[...Array.from({length:5},(_,i)=>'D'+String(i+1).padStart(2,'0')),...Array.from({length:14},(_,i)=>'A'+String(i+1).padStart(2,'0'))];
+for(const id of requiredCriteria) assert.equal([...md.matchAll(new RegExp('^.*\\b'+id+'\\b.*$','gm'))].length>=1,true,'Missing current criterion '+id);
+assert.ok(review.alignmentReview,'Scoped current-authority review required');
+const alignment=JSON.parse(read(review.alignmentReview));
+assert.deepEqual(alignment.criteria.map(x=>x.criterion),requiredCriteria);
+assert.equal(alignment.sourceGameCommit,review.gameCommit);
+assert.equal(alignment.sourceSha256,createHash('sha256').update(md).digest('hex'));
+for(const c of alignment.criteria) assert.ok(c.review?.length>30 && c.disposition==='reviewed-for-scoped-change');
+assert.ok(alignment.unacceptedConditions.length>=3,'School and learning acceptance remain separate');
 console.log('Programme checks passed.',tasks.filter(x=>x[1]==='x').length,'of',tasks.length,'checks marked complete.');
 if(process.argv.includes('--online')){
  const r=await fetch('https://api.github.com/repos/Emmanuel-ICT-Support/GTCEM-Career-Empire/commits/main');

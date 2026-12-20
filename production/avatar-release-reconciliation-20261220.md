@@ -1,3 +1,7 @@
+## Current successor ·20December2026
+
+The current21file Studio successor preserves the deployed27Novembercamera implementation and all14/16/20Decemberprivacy/auth/arcade work.467units,7current-camera,7nativeStudio/Portfolio,12entry/camera and3post-disclosure wardrobe cases pass within their stated scope. Current DET/CEWA and19learning/design criteria are reconciled for this technical delta. Institutional/CIO/list/school acceptance and independent/spaced learning evidence remain separate. Source/product publication and game deployment are independently verified steps. See blueprint-reconciliation-studio-20261220.html, studio-technical-implementation-20261220.html and studio-delta-applicability-20261220.html. Earlier held24file candidate is withdrawn history, not the release source.
+
 ## Current correction — 20 December 2026
 
 Both DET and CEWA requirements are now in scope. Earlier CEWA deferral is historical. Older camera assertions predate the deployed27Novemberdesign, so the local older-default candidate and its release qualification are held for supersession review. The466test passes are historical execution results, not current design acceptance. No game/backend change or rollback occurred. The broad security checklist and32/17mapping remain provisional. Full check currency is not yet established.

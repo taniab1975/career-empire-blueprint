@@ -1,3 +1,7 @@
+## Current successor ·20December2026
+
+The current21file Studio successor preserves the deployed27Novembercamera implementation and all14/16/20Decemberprivacy/auth/arcade work.467units,7current-camera,7nativeStudio/Portfolio,12entry/camera and3post-disclosure wardrobe cases pass within their stated scope. Current DET/CEWA and19learning/design criteria are reconciled for this technical delta. Institutional/CIO/list/school acceptance and independent/spaced learning evidence remain separate. Source/product publication and game deployment are independently verified steps. See blueprint-reconciliation-studio-20261220.html, studio-technical-implementation-20261220.html and studio-delta-applicability-20261220.html. Earlier held24file candidate is withdrawn history, not the release source.
+
 # Blueprint check currency and supersession audit
 
 20 December 2026 · CE-CHANGE-20261220-184 · Audit in progress; no game/backend publication.
