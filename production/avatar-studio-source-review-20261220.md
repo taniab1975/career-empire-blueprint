@@ -2,6 +2,8 @@
 
 20 December 2026 · Reviewed candidate; game publication follows the guarded release.
 
+Game publication is blocked: the correct release repository has 138 pre-existing current-main versions without matching completed public reviews, including authentication, dashboards, Archon and Market code. The Studio changes are tested; no game push or blanket receipt has been made. Reconcile those owning source/security/reader reviews first.
+
 Fresh profiles start with Antonio. Bank the final oval exploration photo to choose among all eight ECC characters. Existing saved profiles stay intact. Dress ups switches to the customisable modular body through the same Studio editor.
 
 Complete a revised Market shift and practise distinct initiative behaviours: one opens custom hair and body, three open four occupational kits, and all five open the full 16 looks. Guided actions count. Repeated actions, pay alone and self-reported recall do not add a tier. Rewards bank before immediate replay. These are cosmetic rewards, not proof of independent competence or assessment.
