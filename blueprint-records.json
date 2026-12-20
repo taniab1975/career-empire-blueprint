@@ -40029,7 +40029,11 @@
           "evidence": [
             "production/avatar-studio-source-review-20261220.html"
           ],
-          "taniaAcceptance": "Tania authorises repair then guarded release. No blanket visual, institutional or classroom acceptance."
+          "taniaAcceptance": "Tania authorises repair then guarded release. No blanket visual, institutional or classroom acceptance.",
+          "domain": "Avatar Studio cosmetic progression and release verification",
+          "dependencies": [],
+          "supersededRecord": null,
+          "designApproval": "Tania explicitly authorises the20DecemberStudio continuation, repairs and guarded release; no broader curriculum or institutional approval inferred."
         }
       ],
       "sessionStart": [
@@ -113861,7 +113865,7 @@
           "progression",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Publish the exact reviewed Studio and verification bindings before the separate guarded game release.",
         "before": "The deployed game has the prior fixed-character Studio. The approved earned wardrobe candidate and existing manifest/test drift are not yet released.",
         "after": "Reviewed candidate starts fresh profiles with Antonio, unlocks eight ECC choices after the final oval photo and cosmetic wardrobe through distinct completed-shift practice. Existing profiles, wages, curriculum and account/run storage boundaries are retained. Eighteen exact source/test versions are bound; game publication is separate.",
@@ -114078,7 +114082,7 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
+            "disposition": "updated",
             "action": "Publish the reviewed additive projection and independently verify record/manifest hashes and desktop/phone documents before completion.",
             "records": [
               "CE-CHANGE-20261220-181"
@@ -114089,9 +114093,9 @@
               "production/avatar-studio-source-review-20261220.html"
             ],
             "verification": {
-              "result": "pending",
-              "method": "Independent public record/manifest and actual desktop/phone reader verification is required.",
-              "date": ""
+              "result": "passed",
+              "method": "Independent live source-review document at1280/390and every published artifact hash verified at 61fb127c915e047510e1dd0975db063ebcdc0a1f",
+              "date": "2026-12-20"
             },
             "nextAction": "Verify this source review publicly, create the genuine exact18receipt through the unchanged guard, then commit/push the game and independently verify live. Real sign-in, physical devices and classroom acceptance remain separate."
           },
