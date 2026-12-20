@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T11:15:00.883Z",
+  "generatedAt": "2026-12-20T15:52:15.910Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "ba038c8f54a97ed30f96c49052a0feb24affc0ca614f8d5f74dcca63445bef85",
+  "recordSha256": "c72a17906233ba94e201aa847e0db26e01f0184c05433b8e200f0f27d1751ab5",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "ba038c8f54a97ed30f96c49052a0feb24affc0ca614f8d5f74dcca63445bef85"
+      "sha256": "c72a17906233ba94e201aa847e0db26e01f0184c05433b8e200f0f27d1751ab5"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -3683,6 +3683,14 @@
     {
       "path": "st4s-readiness.json",
       "sha256": "df5bb43a92dc8238effc4707e18603b3b12619ef8e01496dc2aef2cba36be317"
+    },
+    {
+      "path": "production/festival-193.md",
+      "sha256": "51fd3934178b1aefa2c9583ce8b67e39411ce8334a1b21c4624aa67b6ff80b12"
+    },
+    {
+      "path": "production/festival-193.html",
+      "sha256": "8360eada64d4f6a234b72d9f99655bfee50155dfae3c872c078a6bbcb1112d64"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",

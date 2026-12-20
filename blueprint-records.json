@@ -40295,6 +40295,29 @@
           ],
           "supersededRecord": null,
           "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
+        },
+        {
+          "id": "CE-CHANGE-20261220-193",
+          "title": "Night Markets Passport and six arcade games",
+          "date": "2026-12-20",
+          "owner": "Codex Festival technical reviewer",
+          "source": "Tania requested publication of the 21 Festival versions and verification of the live arcade.",
+          "status": "ready-for-publication",
+          "rationale": "Existing Studio and Juniper practice without the shared Passport.",
+          "implementation": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+          "testing": "475 unit tests, six simulated game journeys, 459 asset hashes and 119 modules passed. Chrome passed 13 Market and Studio cases and 12 entry and camera checks. Keyboard and touch opened five solo routes at 1280, 1366 and 390 pixels. Repeated stamps survived reload without duplication. Separate synthetic profiles and clearing browser storage were checked at each width.",
+          "deployment": "Publish the scoped review and compare served bytes.",
+          "nextAction": "Use guarded release receipts, run hosted checks and verify the live game.",
+          "evidence": [
+            "docs/production/festival-193.md"
+          ],
+          "domain": "Night Markets",
+          "dependencies": [
+            "CE-CHANGE-20261220-192"
+          ],
+          "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
+          "supersededRecord": null,
+          "designApproval": "Existing Festival candidate"
         }
       ],
       "sessionStart": [
@@ -51143,6 +51166,37 @@
         "approvedBy": "Codex technical scope only. No institutional acceptance.",
         "naRationale": "Two browser checks of first-entry Chapel rendering. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
         "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
+      },
+      {
+        "id": "WA-EV-FESTIVAL-IMPL-20261220",
+        "title": "Night Markets Passport and six arcade games IMPL",
+        "purpose": "implementation",
+        "status": "PASS—VERIFIED",
+        "applicability": "applicable",
+        "owner": "Codex exact-source technical reviewer",
+        "location": "docs/production/festival-193.md",
+        "sha256": "51fd3934178b1aefa2c9583ce8b67e39411ce8334a1b21c4624aa67b6ff80b12",
+        "validationDate": "2026-12-20",
+        "validatedBy": "Codex actual source and fictional/native technical reviewer",
+        "validUntil": "2027-01-20",
+        "approvedBy": "Codex bounded technical implementation approval only; no institutional or external-assessor acceptance",
+        "remediation": "Invalidate on changed bound source, data flow or scope; keep actual DET/CEWA school and backend controls separately unverified."
+      },
+      {
+        "id": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+        "title": "Night Markets Passport and six arcade games APPLICABILITY",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex current-source applicability reviewer",
+        "location": "docs/production/festival-193.md",
+        "sha256": "51fd3934178b1aefa2c9583ce8b67e39411ce8334a1b21c4624aa67b6ff80b12",
+        "validationDate": "2026-12-20",
+        "validatedBy": "Codex scoped technical applicability reviewer",
+        "validUntil": "2027-01-20",
+        "approvedBy": "Codex scoped applicability approval; no institutional policy/legal attestation",
+        "naRationale": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable. No transfer of ownership or licence of student work occurs through these local counters. The change adds no provider-held copy or central retrieval service. No account closure endpoint is added or modified. Local clearing is separate from server deletion. The patch creates no provider archive or backup job. There is no new hosted dataset for bulk handover on service closure. No new provider deletion attestation or remote control over browser storage is introduced. No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review. No new registration or age gate. Existing account rules remain in force. No change to parental or account authorisation mechanisms.",
+        "remediation": "Reassess each affected item on data/server/policy/deployment changes or expiry."
       }
     ],
     "packApproval": null,
@@ -121175,6 +121229,711 @@
           }
         ],
         "projectChanges": {}
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-193",
+        "title": "Night Markets Passport and six arcade games",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+        "before": "Existing Studio and Juniper practice without the shared Passport.",
+        "after": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+        "source": "Tania requested publication of the 21 Festival versions and verification of the live arcade.",
+        "owner": "Codex Festival technical reviewer",
+        "nextAction": "Use guarded release receipts, run hosted checks and verify the live game.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [
+            "DSE1",
+            "DSE13",
+            "DSE14",
+            "DAT5",
+            "COM16",
+            "DSE11",
+            "ACC11",
+            "DSE2",
+            "DAT1",
+            "DAT2",
+            "DAT3",
+            "DAT4",
+            "DAT7",
+            "DAT8",
+            "COM17",
+            "ACC9",
+            "ACC10"
+          ],
+          "waControlChecks": [
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DSE1",
+              "scope": "The three allowed records hold game counters, stamps, dates and preferences under an encoded profile key. The host caps each write at 65536 characters.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DSE13",
+              "scope": "Awards use completion flags and outcomes. The Passport adds no name, typed explanation, microphone, contact or roster field.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DSE14",
+              "scope": "Synthetic profiles read distinct values. Guest storage follows the existing session. The Juniper pin derives from the existing account or run practice mask shared across characters. Same-origin frames retain browser privileges.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT5",
+              "scope": "Persistent browser records survive until site storage is cleared. Clearing removed the synthetic record. Account deactivation does not establish device deletion. Standalone Passport state uses tab storage and existing standalone scores can persist.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "COM16",
+              "scope": "The six activities address Year 12 Careers and Employability students practising initiative with teacher guidance.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DSE11",
+              "scope": "The new activities use authored workplace scenarios and local rewards. No advertising, public feed or new chat facility appears in the change.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "ACC11",
+              "scope": "The Passport creates no account or browsable user directory. Rewards are read locally for the active profile.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DSE2",
+              "scope": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT1",
+              "scope": "No transfer of ownership or licence of student work occurs through these local counters.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No transfer of ownership or licence of student work occurs through these local counters.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT2",
+              "scope": "The change adds no provider-held copy or central retrieval service.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "The change adds no provider-held copy or central retrieval service.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT3",
+              "scope": "No account closure endpoint is added or modified. Local clearing is separate from server deletion.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No account closure endpoint is added or modified. Local clearing is separate from server deletion.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT4",
+              "scope": "The patch creates no provider archive or backup job.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "The patch creates no provider archive or backup job.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT7",
+              "scope": "There is no new hosted dataset for bulk handover on service closure.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "There is no new hosted dataset for bulk handover on service closure.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "DAT8",
+              "scope": "No new provider deletion attestation or remote control over browser storage is introduced.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No new provider deletion attestation or remote control over browser storage is introduced.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "COM17",
+              "scope": "No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "ACC9",
+              "scope": "No new registration or age gate. Existing account rules remain in force.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No new registration or age gate. Existing account rules remain in force.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "questionId": "ACC10",
+              "scope": "No change to parental or account authorisation mechanisms.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-FESTIVAL-APPLICABILITY-20261220",
+              "naRationale": "No change to parental or account authorisation mechanisms.",
+              "naApprovedBy": "Codex Festival technical reviewer"
+            }
+          ],
+          "waEvidenceIds": [
+            "WA-EV-FESTIVAL-IMPL-20261220",
+            "WA-EV-FESTIVAL-APPLICABILITY-20261220"
+          ],
+          "owner": "Codex Festival technical reviewer",
+          "scope": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+          "rationale": "New device progress and optional visual rewards require data lifecycle and student safety review.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "yes",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "yes",
+            "logging": "no",
+            "student-safety": "yes"
+          },
+          "answers": {
+            "data": "The three allowed records hold game counters, stamps, dates and preferences under an encoded profile key. The host caps each write at 65536 characters.",
+            "locations": "Persistent browser records survive until site storage is cleared. Clearing removed the synthetic record. Account deactivation does not establish device deletion. Standalone Passport state uses tab storage and existing standalone scores can persist.",
+            "accessCountries": "No new cross-border transfer or remote access route in the reviewed code.",
+            "providers": "No provider added. Existing static hosting and Archon services retained.",
+            "lifecycle": "Persistent browser records survive until site storage is cleared. Clearing removed the synthetic record. Account deactivation does not establish device deletion. Standalone Passport state uses tab storage and existing standalone scores can persist.",
+            "encryption": "Existing browser storage and transport unchanged. No device encryption claim.",
+            "logging": "No new production logs or analytics service. Game scores stay in browser storage.",
+            "identity": "No new registration or age gate. Existing account rules remain in force.",
+            "isolation": "Synthetic profiles read distinct values. Guest storage follows the existing session. The Juniper pin derives from the existing account or run practice mask shared across characters. Same-origin frames retain browser privileges.",
+            "privacySafety": "Awards use completion flags and outcomes. The Passport adds no name, typed explanation, microphone, contact or roster field.",
+            "applicability": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+            "verification": "475 unit tests, six simulated game journeys, 459 asset hashes and 119 modules passed. Chrome passed 13 Market and Studio cases and 12 entry and camera checks. Keyboard and touch opened five solo routes at 1280, 1366 and 390 pixels. Repeated stamps survived reload without duplication. Separate synthetic profiles and clearing browser storage were checked at each width."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/festival-193.md 475 unit tests, six simulated game journeys, 459 asset hashes and 119 modules passed. Chrome passed 13 Market and Studio cases and 12 entry and camera checks. Keyboard and touch opened five solo routes at 1280, 1366 and 390 pixels. Repeated stamps survived reload without duplication. Separate synthetic profiles and clearing browser storage were checked at each width."
+            }
+          ],
+          "reviewedBy": "Codex Festival technical reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex scoped implementation review of the local Festival changes only. School and backend approval remain separate.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "sector": "WA public schools",
+              "scope": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+              "status": "reviewed",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220",
+              "sources": [
+                "DET Students Online procedures 3.5"
+              ],
+              "conclusion": "WA public schools retains existing school approvals and consent obligations for device progress. No new provider.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Festival technical reviewer",
+              "sector": "CEWA Catholic schools",
+              "scope": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
+              "status": "reviewed",
+              "evidenceId": "WA-EV-FESTIVAL-IMPL-20261220",
+              "sources": [
+                "CEWA Information Stewardship v2 and Privacy 1.7"
+              ],
+              "conclusion": "CEWA Catholic schools retains existing school approvals and consent obligations for device progress. No new provider.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "economy-lab/app.mjs": "100644:a46e76d843812fec82053a79fd2993e49d764fe7",
+            "economy-lab/index.html": "100644:c96a2b00c816644723b34523f54a7baed565b230",
+            "economy-lab/scene.mjs": "100644:e9c9836b2ffe99c376dc37a1e8519673f6c9dfbb",
+            "modules/archon-careers/hosted/index.html": "100644:28569a4088eacb6c77cdf61d72749c74863ee2cd",
+            "playable-3d/app.js": "100644:50bc025c3c1cbf14e4b6d1ee72c94c31602a0520",
+            "playable-3d/festival-host.mjs": "100644:28a0d27b9e2f7abc5248460aefc19c593f77ed71",
+            "playable-3d/guest-shell.mjs": "100644:16edadc65e72df58dc71e24c234cf7fc6e0b5af3",
+            "playable-3d/index.html": "100644:e0304613487bd0accf1d0ea2dc05ae5835dd776a",
+            "playable-3d/night-market.js": "100644:c81bdea8a19ec1c495220a278853f4c10140281e",
+            "playable-3d/noodle-arcade/defend-the-quay/game.js": "100644:a921a2b89f491fefd95e36e023d2637e8aab2eab",
+            "playable-3d/noodle-arcade/defend-the-quay/index.html": "100644:497048e079da434e6abdd9ccd866014945ce425e",
+            "playable-3d/noodle-arcade/games.mjs": "100644:d4b2ba2024dcc0129ba931262a0cd263df99a92d",
+            "playable-3d/noodle-arcade/index.html": "100644:60c4dc35a9c7f3409f269449daf52d58824e8a91",
+            "playable-3d/noodle-arcade/passport.css": "100644:35156db1c74e411a48eb7d018df540c4735f6ac0",
+            "playable-3d/noodle-arcade/passport.html": "100644:f7344bc8e1466e75f23ddc921964442cf06b1c29",
+            "playable-3d/noodle-arcade/passport.js": "100644:d720832826d8f1c8c1444ac0d2b798a5cf61f111",
+            "playable-3d/release-manifest.json": "100644:b0c490986ef5aedfd815839983b6777f330e4ec0",
+            "playable-3d/studio-progress.mjs": "100644:9dadf87a7b737f2c4e3a0b39c2de98d6319f9568",
+            "playable-3d/wardrobe.js": "100644:87b5e94faff69a18104dac674c74a50c2bcaf041",
+            "tests/e2e/market-entry-flow.spec.js": "100644:d1cab8b93201b182d4785d9feff41794ab507d65",
+            "tests/unit/festival-passport.test.mjs": "100644:75fb8745a698166a04f95a34272ee14c2605a719"
+          }
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "checked-unchanged",
+            "action": "Existing start remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to start."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "checked-unchanged",
+            "action": "Existing roadmap remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to roadmap."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Tania requested publication of the 21 Festival versions and verification of the live arcade.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Tania requested publication of the 21 Festival versions and verification of the live arcade."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "checked-unchanged",
+            "action": "Existing protocol remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to protocol."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Add the review and evidence to the published record.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Add the review and evidence to the published record."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Publish the scoped review and compare served bytes.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-20",
+              "method": "Publish the scoped review and compare served bytes."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Existing decisions remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to decisions."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Bound 21 reviewed paths to their staged Git versions.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Bound 21 reviewed paths to their staged Git versions."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "475 unit tests, six simulated game journeys, 459 asset hashes and 119 modules passed. Chrome passed 13 Market and Studio cases and 12 entry and camera checks. Keyboard and touch opened five solo routes at 1280, 1366 and 390 pixels. Repeated stamps survived reload without duplication. Separate synthetic profiles and clearing browser storage were checked at each width.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "475 unit tests, six simulated game journeys, 459 asset hashes and 119 modules passed. Chrome passed 13 Market and Studio cases and 12 entry and camera checks. Keyboard and touch opened five solo routes at 1280, 1366 and 390 pixels. Repeated stamps survived reload without duplication. Separate synthetic profiles and clearing browser storage were checked at each width."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Restore the reviewed game base through a separate change if required.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Restore the reviewed game base through a separate change if required."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "security",
+            "disposition": "updated",
+            "action": "Synthetic profiles read distinct values. Guest storage follows the existing session. The Juniper pin derives from the existing account or run practice mask shared across characters. Same-origin frames retain browser privileges.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Synthetic profiles read distinct values. Guest storage follows the existing session. The Juniper pin derives from the existing account or run practice mask shared across characters. Same-origin frames retain browser privileges."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Existing teacher remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to teacher."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "The Passport opens from Markets, offers six choices and returns via the existing menu.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "The Passport opens from Markets, offers six choices and returns via the existing menu."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "Existing media remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to media."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "assets",
+            "disposition": "updated",
+            "action": "Reuses five posters and the existing dragon image.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Reuses five posters and the existing dragon image."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Adds a six-card Passport with reduced motion and optional rewards.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Adds a six-card Passport with reduced motion and optional rewards."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Existing buildings remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked all 21 paths for changes to buildings."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "updated",
+            "action": "Gold frames and Sunset colours follow existing Studio access.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Gold frames and Sunset colours follow existing Studio access."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "world",
+            "disposition": "updated",
+            "action": "A removable dragon print appears at Home Base.",
+            "records": [
+              "CE-CHANGE-20261220-193"
+            ],
+            "owner": "Codex Festival technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/festival-193.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "A removable dragon print appears at Home Base."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          }
+        ]
       }
     ],
     "releaseHistory": [
