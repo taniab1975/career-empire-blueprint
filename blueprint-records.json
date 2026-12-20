@@ -35015,11 +35015,11 @@
     "productionPlan": {
       "id": "CE-PLAN-01",
       "changeId": "CE-CHANGE-20260925-91",
-      "phase": "Reconcile current Blueprint checks and release Avatar Studio",
+      "phase": "Finish live Studio CI compatibility and release closeout",
       "activeMilestoneId": "CE-CONTINUITY-01",
       "objective": "Make the purpose, current design, implementation limits and next decisions understandable to a new colleague.",
       "now": "Current185check reconciliation followed by the bounded earned Studio successor. Preserve deployed864ccc83privacy, arcade learning and camera design; no whole-school or efficacy acceptance.",
-      "next": "Finish the current185source/reader checks and scoped182/183product evidence, then guarded Studio publication and actual live verification; preserve newer game/design work and separate school acceptance.",
+      "next": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
       "then": "Author and review core learning materials, purposeful application and appropriate evidence across the shared phases; align school pacing and assessment dates before setting lessons.",
       "later": "Implement the agreed connected course and verify classroom, accessibility, school and learner-evidence requirements separately.",
       "sequence": [
@@ -35347,32 +35347,32 @@
     },
     "currentStep": {
       "id": "CE-CONTINUITY-01",
-      "title": "Reconcile current Blueprint checks and release Avatar Studio",
-      "status": "Authorised bounded reconciliation and Studio release in progress",
+      "title": "Finish live Studio CI compatibility and release closeout",
+      "status": "Live Studio verified; exact CI-only pin pending guarded publication",
       "owner": "Codex: reader and checks; Tania: design review; school: assessment decisions",
-      "href": "/production/blueprint-reconciliation-studio-20261220.html",
+      "href": "/production/avatar-studio-ci-runner-20261220.html",
       "actionLabel": "Review current reconciliation and successor",
       "decisionIds": [
         "V2-D02",
         "V2-D03",
         "V2-D18"
       ],
-      "nextAction": "Finish the current185source/reader checks and scoped182/183product evidence, then guarded Studio publication and actual live verification; preserve newer game/design work and separate school acceptance.",
+      "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
       "doneWhen": "Core materials and meaningful application/evidence are authored and reviewed against the exact curriculum and school assessment requirements. Blueprint publication, game integration, school permission and learner mastery have separate evidence.",
       "boundary": "Tania explicitly authorises current-check reconciliation and bounded Avatar Studio repair/publication. No institutional deployment, new backend/provider, real learner records or curriculum/asset expansion. No student trial or real-student use is authorised.",
-      "changeId": "CE-CHANGE-20261220-185"
+      "changeId": "CE-CHANGE-20261220-186"
     },
     "roadmap": [
       {
         "id": "CE-CONTINUITY-01",
         "horizon": "Now",
-        "title": "Reconcile current Blueprint checks and release Avatar Studio",
+        "title": "Finish live Studio CI compatibility and release closeout",
         "owner": "Codex: reader and checks; Tania: design review; school: assessment decisions",
         "status": "Currentpublic69aa78eguest/demo review recorded;Market/Notes/anonymousportfolio published;guidedopening/Careerstransition andteacher/hostedchecksdistinct.",
         "dependency": "Existing year map and 82-point source/teaching chain; all 13 Carolan chapters located; official 2027 baseline retained.; opening-plan-20261001.md and opening-review-evidence-20261001.md (draft review, not approved implementation); CE-CHANGE-20261110-133 preserves the 2027 baseline and separately records the effective-2026 candidate source.; Official2026v6/2027v7 EB-01/02/03 source parity verified10November;approved checkout protection installed and verified; hosted/classroom gates remain open.",
         "href": "/production/live-game-review-20261112.html",
         "doneWhen": "The current authored design and actual game receipt are readable, with draft provision and remaining checks explicitly distinguished; final publication independently verified.",
-        "nextAction": "Finish the current185source/reader checks and scoped182/183product evidence, then guarded Studio publication and actual live verification; preserve newer game/design work and separate school acceptance."
+        "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
       },
       {
         "id": "CE-ECHO-01",
@@ -40124,6 +40124,29 @@
           "domain": "Current Blueprint check authority, source/reader parity and technical release prerequisites",
           "dependencies": [
             "CE-CHANGE-20261220-184"
+          ],
+          "supersededRecord": null,
+          "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
+        },
+        {
+          "id": "CE-CHANGE-20261220-186",
+          "date": "2026-12-20",
+          "title": "Repair unsupported hosted browser runner while retaining every CI safeguard",
+          "source": "Current authorized Avatar Studio release; actual CI50580454745 fails installation on Ubuntu26.04. Integrate the owner existing two-line Ubuntu24.04 pin exactly; preserve its staged copy and all requirements. Discussion CE-DISCUSSION-cede097f-e1f2-49f0-a584-7c7544c13fed.",
+          "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+          "status": "CI-only repair ready for publication",
+          "rationale": "Let the existing two software-browser jobs execute on a supported runner without weakening checks.",
+          "implementation": "Only software-fixture and software-compatibility runner labels pinned to supportedubuntu-24.04; every test command/assertion and unrelated development retained.",
+          "testing": "docs/production/avatar-studio-ci-runner-20261220.md — exact two-line stage equality and14unchanged workflow/shard policy checks; hosted execution follows publication.",
+          "deployment": "Live Studio78c40b5verified; CI-only successor not yet committed/pushed.",
+          "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
+          "evidence": [
+            "docs/production/avatar-studio-ci-runner-20261220.md"
+          ],
+          "taniaAcceptance": "Explicit repair/release authority; no inferred school, provider-list, visual/classroom or efficacy approval.",
+          "domain": "Hosted browser runtime compatibility; exact retained safeguards",
+          "dependencies": [
+            "CE-CHANGE-20261220-185"
           ],
           "supersededRecord": null,
           "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
@@ -50895,6 +50918,22 @@
         "approvedBy": "Codex scoped applicability approval; no institutional policy/legal attestation",
         "naRationale": "The listed policy/contract/backend/age/consent mechanisms are not introduced or changed by this exact technical delta; each listed question has a specific source-based rationale. Full service duties remain unverified.",
         "remediation": "Reassess each affected item on data/server/policy/deployment changes or expiry."
+      },
+      {
+        "id": "WA-EV-CI-RUNNER-20261220",
+        "title": "Current CI-only delta applicability",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex actual CI/source reviewer",
+        "location": "docs/production/avatar-studio-ci-runner-20261220.md",
+        "sha256": "f45949e0532301a6c50c33a6d52887ebd49716d7daefaf1bd80a71f5e72de88d",
+        "validationDate": "2026-12-20",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex exact CI diff and actual failure-log reviewer",
+        "approvedBy": "Codex scoped technical non-applicability reviewer; no institutional or whole-service approval",
+        "naRationale": "Only two CI runner labels change to supported24.04. No runtime/data/identity/authority/provider/processing change; no original test command or assertion is removed or relaxed.",
+        "remediation": "Re-review any changed workflow command, permission, dependency, runtime or school-information scope."
       }
     ],
     "packApproval": null,
@@ -54324,10 +54363,10 @@
     "schemaVersion": 1,
     "release": {
       "changeIds": [
-        "CE-CHANGE-20261113-151"
+        "CE-CHANGE-20261220-186"
       ],
-      "scope": "151 Blueprint-only four-route correction; preserve latest public143–148 records and concurrent game release;141 workflow payload excluded.",
-      "disclosure": "Live Archon remains a labelled test release. The portfolio images show the existing deployed builder, not the separately pending repair. No classroom/teacher/hosted match acceptance inferred.",
+      "scope": "186 CI-only runner compatibility repair; all runtime and school boundaries unchanged. Preserve all frozen182/183/185 records, current authored programme and unrelated development; no new runtime or institutional approval.",
+      "disclosure": "Other historical integrations, actual DET/CEWA school acceptance, physical-device/classroom/efficacy and real-service controls remain explicitly separate. No full learning delivery or institutional approval claimed.",
       "requiredReviewFiles": [
         "data/operations.json",
         "data/blueprint.ts",
@@ -54398,428 +54437,685 @@
         "public/evidence/market-pathways-20261113/notes-reading.jpg",
         "public/evidence/market-pathways-20261113/notes-responses.jpg",
         "public/evidence/market-pathways-20261113/market-choices.jpg",
-        "public/evidence/market-pathways-20261113/portfolio-log.jpg"
+        "public/evidence/market-pathways-20261113/portfolio-log.jpg",
+        "app/continue-work.tsx",
+        "tests/wa-assessment.test.mjs",
+        "docs/production/blueprint-reconciliation-studio-20261220.md",
+        "docs/production/blueprint-check-currency-20261220.md",
+        "docs/production/markets-design.md",
+        "tests/reader-currency.test.mjs",
+        "tests/change-impact.test.mjs",
+        "tests/fixtures/confirmed-december-decisions.json",
+        "docs/production/avatar-studio-ci-runner-20261220.md",
+        "docs/production/project-work-contract.md",
+        "docs/production/current-state.md",
+        "docs/production/studio-technical-implementation-20261220.md",
+        "docs/production/studio-delta-applicability-20261220.md"
       ],
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "03438da7f9c66bca622ce0ff71beb29fdbb1c3d15154870f4c07ad3a8a609a44",
-          "reviewedAt": "2026-11-13",
-          "method": "Reviewed142 current dated reference/assertions; curriculum/phase route, history and production-approval boundaries retained. ST4S source unchanged and still unverified; no school/backend acceptance added. Actual142 served-byte and live UI verification; corrected overview link/status/current places thumbnail; prior history and separate blocked141 preserved.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary.151 readiness and nativeChrome four-dropdown verification; retained concurrent EST qualification appendix without changing or certifying it. Tania clarification:four small keyboard-accessible tabs switch exactly one shared native walkthrough dropdown; prior four independent dropdowns superseded. Added only missing schema fields to concurrent material records; every pre-existing value preserved and no new approval/acceptance inferred. Public projection retains prior public objects unchanged. Source-only readiness:115 tests,20renders and single shared panel; actual Chrome switching approval/check remains pending. Concurrent notes retained without recertification. Actual authorized native Chrome four-tab/single-panel check recorded. Concurrent notes retained; no unrelated release is certified. Newly concurrent in-progress entries retain pending checks; only missing structural material fields added. No prior field, source binding or approval claim changed."
+          "sha256": "f098608ea00ae613a95662ff966560f18914e0731a2b63431f01551da4bd60b1",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Review current-task/route changes, governance schemas and latest user-authorised queue. Preserve historical entries and frozen public record objects in the additive projection; no real records/configuration. Current23decisions/curriculum/experience invariants separately checked."
         },
         {
           "path": "data/blueprint.ts",
-          "sha256": "2085beec41a1b23806963c09b97bbfb6d3007ef0910d92609320e657ef292da1",
-          "reviewedAt": "2026-11-12",
-          "method": "Reviewed142 current dated reference/assertions; curriculum/phase route, history and production-approval boundaries retained. ST4S source unchanged and still unverified; no school/backend acceptance added."
+          "sha256": "66cf84f1de55fbfe252df41b9be2b2ca6c7d8092dbd5528d545c8e1ae861e35b",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/blueprint-surfaces.tsx",
-          "sha256": "5e709472d97547bbc6026f920c1c652b58cd44abbecb72d67846e4594f21ab26",
-          "reviewedAt": "2026-11-12",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification. Actual142 served-byte and live UI verification; corrected overview link/status/current places thumbnail; prior history and separate blocked141 preserved. Current topic capture uses Pages base path, preserving root-hosted image URL correctness. Semantic render confirms capture paths are already rebased by the standard withBasePath projection; do not add a second prefix."
+          "sha256": "929db24b7f34f375bbf650867da1f14538a4840366e171811293e1c6097c020b",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/current-evidence.tsx",
           "sha256": "e5d0464500df4036cfd91784bb51e845dfdecbdb289cad9e64532e81ac34afaf",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/change-integration.tsx",
-          "sha256": "ff1e12d54c7f36d0a7b5b55f299a50ef85018f2866d46deb8fb3463e225399a6",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "sha256": "bfd31cb2fae63e093e23aef84828a612fdbfcd02d50f599a996f2424ae3d664f",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "AGENTS.md",
-          "sha256": "216b38519bb85af65e90d76c48aa08d4c20a86f8afdcee2eadaa83150e7adfec",
-          "reviewedAt": "2026-11-13",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Append-only diff against committedb59a0df reviewed in full, including retained historical third-party/source notes and current135header. Historical reports are not independently recertified as fresh research. No new external action, access grant or production authority inferred. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Exact subsequent documentary delta reviewed: approved local protections and supplied actual-local match/replay provenance; original acceptance criteria, incomplete statuses and publication gates preserved. No behavior or game change. Exact bounded136delta reviewed: isolated Flyover entrance-start defect/candidate provenance and serial release ownership only. Candidate not shared-applied or published;raw footage not live;Safari/Chapel-return/final integration open. Prior records,navigation,Initiative and release gates preserved. Exact136final-candidate acceptance delta reviewed against unchanged five source fingerprints and supplied no-error Chapel/arrival results;retire candidate-only Chapel gap,retain Safari/serial-integration/publication requirements. No acceptance criteria,completion flags or runtime changed. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Actual138documentary coordination delta reviewed:retain explicit publication request but no final39+logo bindings,identity/settings or receipt while owner successor/CIclassification/staging unresolved. Existing guardCI/publicreceipt semantics inspected unchanged;staleAGENTS exact oldprefix recovered and later CEAWA appendix inspected/preserved as historical without recertifying unrelated claims. Reviewed actual ordinary source registration/standardcopy/link and resolved frontendstage successor.45bindingdraft stopped beforeapplication;26hashes/3contractregressions and real sparseguardsnapshot verified. No finalprojectChanges,receipt,corehookactivation or runtime application. Concurrent datedCEAWAappendix recovered from exact priorprefix,inspected and retained without recertifying unrelated claims. Actual32staged1dc6/cfcbGitversions,threeavailabilitydeltaSHAand2actualsourcecases reviewed;cloudfinalavailabilitypass attributed. Exactuseryeshookactivation verified localonly/unchangedcode. Newuserportfolioaesthetic successorholds obsoletefreeze;no projectChanges/receipts. ConcurrentAGENTSdatedCEAWAappendix recovered by exact priorprefix,inspected/preserved without recertifying unrelated release. Finalexact33source/reporting review:staged1a5219native2560image successor,27qualifiedproducts+5unchangedguards+315entrymanifest. Finalcloudacceptance attributed,actualGitversions and public-onlydiff checked. Source-reporting publication alone pending;product/nativehardware/teacher/hostedgaps retained. Verified HDuserappendix and concurrent datedAGENTSnotes preserved without unrelatedpublication. Exact append-only CEAWA opening-still/removal/source-tab note inspected against verified priorprefix;retained as authored historical context without publishing its content or recertifying that unrelated site. Record138integration/sourceMap unchanged. Exact concurrent delta inspected:retained CEAWA/publicgame history appendix or single existing publicclassroomword paragraph only;no unrelatedfeature acceptance inferred. Reviewed retainedCEAWA42b0b51appendix only;no source139objectchange. Exactc2d9f12CEAWAhistoryappendixretained/reviewed;no unrelatedacceptance. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected. Retainednewone-paragraphSkillQuest/CEAWAhistoryverificationappendixinspected;no unrelatedfeaturecertification. Reviewed142 readiness evidence and preserved concurrent dated CEAWA/SkillQuest appendices; no unrelated acceptance inferred. Actual142 served-byte and live UI verification; corrected overview link/status/current places thumbnail; prior history and separate blocked141 preserved. Private final99a785b receipt pointer only; deployed source45fd704 unchanged; no public rebuild for receipt.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary.151 readiness and nativeChrome four-dropdown verification; retained concurrent EST qualification appendix without changing or certifying it. Source-only readiness:115 tests,20renders and single shared panel; actual Chrome switching approval/check remains pending. Concurrent notes retained without recertification. Actual authorized native Chrome four-tab/single-panel check recorded. Concurrent notes retained; no unrelated release is certified."
+          "sha256": "617eb75782e40e08bd9f3fe3711614e9de9e410f98a9cf33c1e3948378060efb",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "README.md",
           "sha256": "b5e251b63eb82c83999efc009d5423e720fcee58c32bc9deb6a316fb9b3412bf",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/operating-protocol.md",
-          "sha256": "138f1aeccb2893db720c02cd8834f56f64c4885729b0b707376da071cbc13816",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "sha256": "64e433b2b8eb0b6b36abeab76d3f55ece4d088cf02d846ff031a2a2b59db34c8",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/change-workflows.md",
-          "sha256": "97bca7dd7034541a36dbe9b8a2375ec31012616d15a9aac25d8c64bf1c737cbb",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "sha256": "10e80bf7ab32efe5e0199ba490f67e0cac4d009d7af200a7d437f06fa8964060",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/change-workflows.json",
-          "sha256": "cd0ffee9de00e690de01a66c449485f118bac1596d313617f34996bc99df9338",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "sha256": "c1d964b0b10a681b07b6104a1c081f89a3171d44c7c30ba8016e360dc0322bc9",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/validate-impact.mjs",
-          "sha256": "f0f70e5021478bc8620f1a11db6f1c946735b04e375ec77e5fb0ed02f729edf7",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "sha256": "227a28db4326cec879ef32ffb9ff7589d3a6a5e4a340aa2b5236c66f1a31018c",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/export-blueprint.mjs",
-          "sha256": "a457663caab73e932223e4527978d4087fb4473f4415dc4e56560cc9d8c4a508",
-          "reviewedAt": "2026-11-10",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Exact diff against previous reviewed committed bytes: existing active October canonical root and one deterministic document export. No guard, validator or publication policy changes. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Exact one-row registration reviewed for136local document HTML/Markdown generation;no exporter logic,validation,publishing or unrelated document changed. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Actual138documentary coordination delta reviewed:retain explicit publication request but no final39+logo bindings,identity/settings or receipt while owner successor/CIclassification/staging unresolved. Existing guardCI/publicreceipt semantics inspected unchanged;staleAGENTS exact oldprefix recovered and later CEAWA appendix inspected/preserved as historical without recertifying unrelated claims. Reviewed142documentgeneratorregistration/currentmilestonecontinuitysync/currentcaptionandteacherboundarylink;no gamechange. Register existing current-state release document outputs; preserve their sources. Current-next-action test checks shared milestone coherence rather than obsolete Blueprint-only wording; EST priority unchanged."
+          "sha256": "444bd514228f6dc31468dbb3fceb38e1c9179eaf49a1f623190bd94eff38440c",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/prepare-pages.mjs",
           "sha256": "4ee9a993c0151a6abe4a8ff35dac9f1c8535b9c17e584ebd699145bd1ee29a04",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "package.json",
           "sha256": "a267bb8c9e14266b25388040c418f60d24ebaa0c3d3809480ced397a28d765de",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "vite.pages.config.ts",
           "sha256": "c253d937f5e17c2ae1d4307844cff0de25cb8aa10509857103e6bfaedfc0d374",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/learning-map.tsx",
           "sha256": "d4a4490f9da70fb6318efd1b9d9e58fbaf331ac48da6117540ab8d5583def0d3",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/curriculum.json",
           "sha256": "deffe191fd780f9374b5c9b813f92bcad2aec94756284949c695cc938fe99e00",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/blueprint-detail.tsx",
-          "sha256": "e1f47fb779a016fad0b6f67794ab07ff1b2a5d44d2bb2225057ea6aa6eccc62f",
-          "reviewedAt": "2026-11-12",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Exact three-line diff: context basePath and factual local Phase1 status/link. No navigation, state, service or backend behavior changed. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected."
+          "sha256": "dfbf9ab86fd7590a36d95431d9ef8b6e0e7eb0e5ea0543b92450af1d756b57c2",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/style-guide.json",
           "sha256": "ad2ddcaa58632074e123824462dfccea3b7625d1afefa536374d0fbbcf57d058",
-          "reviewedAt": "2026-11-12",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/handoff-guide.md",
-          "sha256": "b417963bcfd4fbcc8b612c49ede73bbc3351ef62d86c1c823c4c38d3bc400b13",
-          "reviewedAt": "2026-11-12",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Exact prior reviewed file recovered; added current checkpoint/source-maintenance headers. Retained history unchanged; no release/actual-service acceptance invented. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected."
+          "sha256": "102c8008ebdfa61fc946f4893bb6731043059bddff33db73fcd0e113999708cf",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/visual-register.md",
-          "sha256": "3ea6d04dd5e50622c4b518c7539b9d899f95b854c7d4e18d494496438250bcb8",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "sha256": "f033af36bf2eb913af89483340664a855c43f8ae145426b20465719b241fd309",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/visual-evidence-manifest.json",
           "sha256": "09de612ce0c7f79dec0f339eea4e8b427c9ca096f4c7ab26cbaea499855ef128",
-          "reviewedAt": "2026-11-13",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected. Actual18publicfictionalteacherpromopanelscaptured12November;emptySTARfixtureversusfilled11Novsampledistinguished;oldoriginalsretained.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/phase1-initiative-pathways-20261109.md",
           "sha256": "d368cc716f74666f09811822181009bae5cc4adc5bca497f705d6768dbd173b7",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/phase-walkthrough.tsx",
-          "sha256": "901da56111cdb1280400221967609aff90725e6040320df4fe10adadbc602ec1",
-          "reviewedAt": "2026-11-13",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Exact previous reviewed file recovered; only unconditional data-context/base-path link and two factual status paragraphs added. Existing choices, handlers, storyboard and routes retained. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Exact subsequent documentary delta reviewed: approved local protections and supplied actual-local match/replay provenance; original acceptance criteria, incomplete statuses and publication gates preserved. No behavior or game change. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Exact concurrent delta inspected:retained CEAWA/publicgame history appendix or single existing publicclassroomword paragraph only;no unrelatedfeature acceptance inferred. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "sha256": "0092a56bb98cbb0b8dac9a80c665bfb58ab26373839d5b934207b46360e9ad7a",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/phase-reader-copy.ts",
           "sha256": "21d47cfcbfff73e7a737916ecdb5aea9ef3eaa05d68b040fe384bc3ab4a9ebb2",
-          "reviewedAt": "2026-11-13",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/places-in-game.tsx",
           "sha256": "fd5d6fe5db60ed2baabb9537e763b84ecab634d39a2b8c23182f0ab889af1306",
-          "reviewedAt": "2026-11-13",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/site-guide.tsx",
-          "sha256": "ea8e0d996021467e6469bae08b033bd3e107314fd2c581ba525757f1d34f715e",
-          "reviewedAt": "2026-11-13",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected. Current142renderreview:accuratebanner,launchtooltips,observedguest/demo status;allcurriculumpointsretained.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "sha256": "4825794f9095ec1b401ce70e705a9e006a1282bbef1610f67a52d69d2edae0a0",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/learning-planner.json",
           "sha256": "5c30517a519ffc1b367b4864f1ba3076a3dc6cfa6cd01182365d69cbda1b028c",
-          "reviewedAt": "2026-11-13",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Exact prior reviewed file recovered; only Phase1teaching/product/limit prose changed. All197rows, skills, launch links and Phases2-11 retained. Official11requirement source parity attested without changing baseline. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Current142renderreview:accuratebanner,launchtooltips,observedguest/demo status;allcurriculumpointsretained.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/market-storyboard.json",
           "sha256": "2987a2f025d376c460ae74e4416a11d40eef8b55b34353a9eedb2fdf3ce2e522",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/markets-storyboard-table.tsx",
           "sha256": "d11eb1580b022b73cf0bb961da62ad7db5d09359dc0c14ab19229775d9303ee0",
-          "reviewedAt": "2026-11-09",
-          "method": "Scoped Phase 1 source and reader review; see docs/production/phase1-initiative-pathways-20261109.md and the CE-CHANGE-20261109-132 target verification."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/teacher-guide.json",
           "sha256": "25f620a9e24517efe80c4ebb791e03f83e4e0abc439679a027162c4960ff3d35",
-          "reviewedAt": "2026-11-12",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Only a pending-limit note added/revised: new notes local-only, no teacher service; legacy five-route defects not declared fixed. Screenshots and service authority unchanged. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Consolidated latest137anonymous-portfolio boundary into existing Initiative shared candidate pending item selected by teacher guide,retaining actual teacher gap;no teacher runtime,images or access function changed. Whole-reader142exactdelta reviewedagainstpreservedoriginals;currentcaptureprovenance,historyandcurriculumboundariesinspected. Actual18publicfictionalteacherpromopanelscaptured12November;emptySTARfixtureversusfilled11Novsampledistinguished;oldoriginalsretained. Readability/current42capturecountandunclippedteacheractual-sizeviewreviewed."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/wa-assessment-readiness.json",
-          "sha256": "c445a133b9f79a9bc25057cc892d5348a1771460c2a7918cd36577fbc7d99bab",
-          "reviewedAt": "2026-11-10",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Only one UNVERIFIED candidate-scope evidence entry added; no approvals, verified-control status, provider or access setting changed. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims."
+          "sha256": "9575857c7f8edc39eda3fa575208078cfc686dc74791c266c9cdaec060fd0970",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Parsed current structured source; review bounded changes against dated reader/evidence, preserving original IDs/data and pending states. No source availability treated as product acceptance."
         },
         {
           "path": "scripts/project-guard.mjs",
           "sha256": "0c2bba405cdac0d3864d63d8d564ee980c5e2e2b5c4bbdadf662f0a1f7db5ba8",
-          "reviewedAt": "2026-11-10",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Exact committedHEADbytes SHA0c2bba40; previously approved full inventory restoration. Local Atlas/Megatrends copies match and all protection checks pass. No exclusions or comparator weakening. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/initiative-shared-learning-20261110.md",
           "sha256": "33f54481315837fc9b6935f005e9a9d8c2b443177b03986c674cfdcb3ef84e05",
-          "reviewedAt": "2026-11-11",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Current document reviewed: exact local implementation scope, fictional frame, absent teacher service, source parity and unapplied protection proposal. Existing images labelled isolated/synthetic; annualEST/full-course/assessment/classroom limits retained. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete. Exact subsequent documentary delta reviewed: approved local protections and supplied actual-local match/replay provenance; original acceptance criteria, incomplete statuses and publication gates preserved. No behavior or game change. Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Exactactualsource-publication closure metadata and2historicalembedremovals reviewed;no game/sourceMap/imageasset or privateoriginal changed. Publiccommit/servedfile evidence retained;finalcompletedrecord verification remains required before receipt."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/phase1-local-20261110/phase1-three-options-1280.png",
           "sha256": "ece7fd378c82946ac88b815046788bb4b5de5df9073bba1e00203a41b05e48d0",
-          "reviewedAt": "2026-11-10",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Existing integrator capture inspected and exact-byte matched; synthetic actual-source fixture, not live campus or real service. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/phase1-local-20261110/phase1-three-options-390.png",
           "sha256": "e13a2d260da8a69e7713aa3c66ab88c076be04ebc2fe697cb2af38731175a84f",
-          "reviewedAt": "2026-11-10",
-          "method": "Current byte/diff re-review for unpublished Blueprint reporting135. Existing integrator capture inspected and exact-byte matched; synthetic390pxfixture fits; no physical-device or classroom acceptance claim. This source fingerprint is not publication,product or classroom approval;candidate135 remains incomplete."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/style-guide.tsx",
           "sha256": "ed13634aa46464ee7caa05e8c2a386ee67576a2bcd4b0da8924dc46543952341",
-          "reviewedAt": "2026-11-10",
-          "method": "Required visual-module coverage for maintenance135 reviewed. Actual current bytes match independently verified published source b59a0df exactly; active source rendering/data boundaries inspected and unchanged hash evidence reused. No art,GUI,game,security or publication acceptance added."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/flyover-startup-repair-20261110.md",
           "sha256": "31b40eabc0f5b2d1988c9840d8fe686229e0d3ad1e2809a48377bb67df6e51c2",
-          "reviewedAt": "2026-11-10",
-          "method": "Exact bounded136delta reviewed: isolated Flyover entrance-start defect/candidate provenance and serial release ownership only. Candidate not shared-applied or published;raw footage not live;Safari/Chapel-return/final integration open. Prior records,navigation,Initiative and release gates preserved. Exact136final-candidate acceptance delta reviewed against unchanged five source fingerprints and supplied no-error Chapel/arrival results;retire candidate-only Chapel gap,retain Safari/serial-integration/publication requirements. No acceptance criteria,completion flags or runtime changed."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/flyover-20260917.md",
           "sha256": "c77984000fd0c2061651628560d0141585afc82a75b17923166d0610b6330b46",
-          "reviewedAt": "2026-11-10",
-          "method": "Exact bounded136delta reviewed: isolated Flyover entrance-start defect/candidate provenance and serial release ownership only. Candidate not shared-applied or published;raw footage not live;Safari/Chapel-return/final integration open. Prior records,navigation,Initiative and release gates preserved. Exact136final-candidate acceptance delta reviewed against unchanged five source fingerprints and supplied no-error Chapel/arrival results;retire candidate-only Chapel gap,retain Safari/serial-integration/publication requirements. No acceptance criteria,completion flags or runtime changed."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/markets-entrance-initiative-20261111.md",
-          "sha256": "64636c43686a92351b567637001c4f2a29db0b21dee9ffd184a80ea0a682f358",
-          "reviewedAt": "2026-11-11",
-          "method": "Actual137serial entrance/anonymous portfolio and attributed cloud RPC-shim evidence delta reviewed. Ten entrance/twelve portfolio chain/twenty-eight package hashes independently checked;no genuine Supabase/teacher acceptance or publication inferred. Exact old ops review recovered by removing137;exact AGENTS prior prefix recovered and later137/CEAWAdatedappendices inspected,preserved without recertifying unrelated publication claims. Actual138documentary coordination delta reviewed:retain explicit publication request but no final39+logo bindings,identity/settings or receipt while owner successor/CIclassification/staging unresolved. Existing guardCI/publicreceipt semantics inspected unchanged;staleAGENTS exact oldprefix recovered and later CEAWA appendix inspected/preserved as historical without recertifying unrelated claims. Reviewed actual ordinary source registration/standardcopy/link and resolved frontendstage successor.45bindingdraft stopped beforeapplication;26hashes/3contractregressions and real sparseguardsnapshot verified. No finalprojectChanges,receipt,corehookactivation or runtime application. Concurrent datedCEAWAappendix recovered from exact priorprefix,inspected and retained without recertifying unrelated claims. Actual32staged1dc6/cfcbGitversions,threeavailabilitydeltaSHAand2actualsourcecases reviewed;cloudfinalavailabilitypass attributed. Exactuseryeshookactivation verified localonly/unchangedcode. Newuserportfolioaesthetic successorholds obsoletefreeze;no projectChanges/receipts. ConcurrentAGENTSdatedCEAWAappendix recovered by exact priorprefix,inspected/preserved without recertifying unrelated release. Finalexact33source/reporting review:staged1a5219native2560image successor,27qualifiedproducts+5unchangedguards+315entrymanifest. Finalcloudacceptance attributed,actualGitversions and public-onlydiff checked. Source-reporting publication alone pending;product/nativehardware/teacher/hostedgaps retained. Verified HDuserappendix and concurrent datedAGENTSnotes preserved without unrelatedpublication."
+          "sha256": "5de644eef6888cd13a88cdc17136a066b058a7cd766620437f076a31df31b239",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/entrance-release-coordination-20261111.md",
           "sha256": "f7a23503be8d8599874fdc3b99dfcb4b0c2684e3543924206ccf51600cd41188",
-          "reviewedAt": "2026-11-11",
-          "method": "Actual138documentary coordination delta reviewed:retain explicit publication request but no final39+logo bindings,identity/settings or receipt while owner successor/CIclassification/staging unresolved. Existing guardCI/publicreceipt semantics inspected unchanged;staleAGENTS exact oldprefix recovered and later CEAWA appendix inspected/preserved as historical without recertifying unrelated claims. Reviewed actual ordinary source registration/standardcopy/link and resolved frontendstage successor.45bindingdraft stopped beforeapplication;26hashes/3contractregressions and real sparseguardsnapshot verified. No finalprojectChanges,receipt,corehookactivation or runtime application. Concurrent datedCEAWAappendix recovered from exact priorprefix,inspected and retained without recertifying unrelated claims. Actual32staged1dc6/cfcbGitversions,threeavailabilitydeltaSHAand2actualsourcecases reviewed;cloudfinalavailabilitypass attributed. Exactuseryeshookactivation verified localonly/unchangedcode. Newuserportfolioaesthetic successorholds obsoletefreeze;no projectChanges/receipts. ConcurrentAGENTSdatedCEAWAappendix recovered by exact priorprefix,inspected/preserved without recertifying unrelated release. Finalexact33source/reporting review:staged1a5219native2560image successor,27qualifiedproducts+5unchangedguards+315entrymanifest. Finalcloudacceptance attributed,actualGitversions and public-onlydiff checked. Source-reporting publication alone pending;product/nativehardware/teacher/hostedgaps retained. Verified HDuserappendix and concurrent datedAGENTSnotes preserved without unrelatedpublication. Exactactualsource-publication closure metadata and2historicalembedremovals reviewed;no game/sourceMap/imageasset or privateoriginal changed. Publiccommit/servedfile evidence retained;finalcompletedrecord verification remains required before receipt."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/live-game-review.json",
-          "sha256": "ec296761b8c84b7df77454e7144e6c8bcec87efc2125f04b4f65447f1c6d5cbd",
-          "reviewedAt": "2026-11-13",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved. Actual18publicfictionalteacherpromopanelscaptured12November;emptySTARfixtureversusfilled11Novsampledistinguished;oldoriginalsretained. Readability/current42capturecountandunclippedteacheractual-sizeviewreviewed.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "sha256": "143256a70597e491ae391077576adc809038fd4457ee3fd8dbd4029146c27442",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/markets-review.json",
           "sha256": "6d10e02ca601d033da68f28853c658aac0f00021fe77d0f680c878f72de3aa42",
-          "reviewedAt": "2026-11-13",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved. Actual18publicfictionalteacherpromopanelscaptured12November;emptySTARfixtureversusfilled11Novsampledistinguished;oldoriginalsretained.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/course-tracking.json",
-          "sha256": "ecb28829753f47e565819c7fb6689ffefb1255f9acf0e671bc0a5a882581f9e1",
-          "reviewedAt": "2026-11-12",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved. Current142renderreview:accuratebanner,launchtooltips,observedguest/demo status;allcurriculumpointsretained."
+          "sha256": "087d34c8925468a822af0036ae7c82fc93d5be8db7039c0c2a0bad642c99c4e3",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/course-tracking.tsx",
-          "sha256": "e6611aad33cce5c01b1fadc81bdb88b80ec2e0b2da76b621293d903abedb5129",
-          "reviewedAt": "2026-11-12",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved."
+          "sha256": "069a0efd9511ea4431d712c8e7f792c2c29c16402285777c3fffb363d6a67199",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/teacher-dashboard-guide.tsx",
           "sha256": "7f1b992ad84678c66a377127b0a2c1f3407396e2c4f55a50d5c1602298fa7edf",
-          "reviewedAt": "2026-11-12",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved. Reviewed142documentgeneratorregistration/currentmilestonecontinuitysync/currentcaptionandteacherboundarylink;no gamechange. Actual18publicfictionalteacherpromopanelscaptured12November;emptySTARfixtureversusfilled11Novsampledistinguished;oldoriginalsretained. Readability/current42capturecountandunclippedteacheractual-sizeviewreviewed."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/live-game-guide.tsx",
-          "sha256": "3bea9e462924d77b3a1d28e4d05aa71d6229c6785633e5a3f5de883953a8cdd1",
-          "reviewedAt": "2026-11-13",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary. Tania clarification:four small keyboard-accessible tabs switch exactly one shared native walkthrough dropdown; prior four independent dropdowns superseded."
+          "sha256": "8bb854e46dc68ee92e3c101f18a3e911a087c6084adbeeafabd6187e1e07fb30",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/globals.css",
           "sha256": "0d8fbe18005ec1ad14e47bba2b90773281ce82d6b9cf01c881fc267b9dd07092",
-          "reviewedAt": "2026-11-13",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary. Tania clarification:four small keyboard-accessible tabs switch exactly one shared native walkthrough dropdown; prior four independent dropdowns superseded."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/live-game-review-20261112.md",
-          "sha256": "b6270e35ffe2ae85a535db243eab6e857217734467696ca72d1a4521eb49483a",
-          "reviewedAt": "2026-11-13",
-          "method": "Whole-reader142source inspected:datedcaptureprovenance/publicguest/demo-only/history;source/renderverification distinct;197curriculumpointsandgame sourcepreserved. Actual18publicfictionalteacherpromopanelscaptured12November;emptySTARfixtureversusfilled11Novsampledistinguished;oldoriginalsretained. Actual142 served-byte and live UI verification; corrected overview link/status/current places thumbnail; prior history and separate blocked141 preserved.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary. Clarified small-tab/single-shared-dropdown requirement; four independent local disclosures were not published and are superseded. Actual authorized native Chrome four-tab/single-panel check recorded. Concurrent notes retained; no unrelated release is certified."
+          "sha256": "670456344fe94071f1e79f6ebe7792380388e985e4c07590fc196b18b3a788df",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/blueprint-app.tsx",
           "sha256": "ca47ff0a4a8ce26edcc54b876fda5a0a0f107e29f3437ca6c0298a9836f9a944",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact142banner/launch-boundary/testdelta reviewed;ordinarypublicURL/noorientationcurriculumhomes and197row assertionsretained;currentfailedverificationnotdisguised."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "tests/orientation-entry.test.mjs",
           "sha256": "12aba582f3486215dc4b219b62bb49fac30a92cf111e828ff053ebfb24e354d5",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact142banner/launch-boundary/testdelta reviewed;ordinarypublicURL/noorientationcurriculumhomes and197row assertionsretained;currentfailedverificationnotdisguised."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "tests/course-tracking.test.mjs",
           "sha256": "f5770384e469195889549fabf4fe05954133c5b2c46efffd3ff89fe7dfd3c3d2",
-          "reviewedAt": "2026-11-13",
-          "method": "Reviewed142 current dated reference/assertions; curriculum/phase route, history and production-approval boundaries retained. ST4S source unchanged and still unverified; no school/backend acceptance added.151 exact reader-only delta and retained143–148 metadata reviewed; no unrelated release acceptance or source rewrite. Eight public guest captures, four routes and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "tests/production-plan.test.mjs",
-          "sha256": "7eb5b22c292ac809e76e8944dc3d1433e45416d15be5fd6a1b2f53a53e076e91",
-          "reviewedAt": "2026-11-12",
-          "method": "Reviewed142 current dated reference/assertions; curriculum/phase route, history and production-approval boundaries retained. ST4S source unchanged and still unverified; no school/backend acceptance added. Register existing current-state release document outputs; preserve their sources. Current-next-action test checks shared milestone coherence rather than obsolete Blueprint-only wording; EST priority unchanged."
+          "sha256": "a4976e7bbf7d4affb200e0cc0a33d1f4a3e7da7a2a2756d86ec115b78f3339df",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "tests/blueprint.test.mjs",
-          "sha256": "00b075fe7543faddf17ca13951f76133f941041d61c4d45ebbbac9860218ae88",
-          "reviewedAt": "2026-11-12",
-          "method": "Reviewed142 current dated reference/assertions; curriculum/phase route, history and production-approval boundaries retained. ST4S source unchanged and still unverified; no school/backend acceptance added."
+          "sha256": "e908c8c6ad164724cabb963f5ba1811110d68d46182b0b2815ea0faa9357b9e7",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/st4s-readiness.json",
           "sha256": "f4babfa80a4f633ac3a618e3d9a6d0f2c493dc18d4e68d95cbcbbd861a0f9aca",
-          "reviewedAt": "2026-11-12",
-          "method": "Reviewed142 current dated reference/assertions; curriculum/phase route, history and production-approval boundaries retained. ST4S source unchanged and still unverified; no school/backend acceptance added."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "lib/st4s-readiness.mjs",
           "sha256": "78a44f9a132e81be0ec9a53831406719c6e98ad106d09846bc5a1ff0ecbb0cfb",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/validate-st4s.mjs",
-          "sha256": "480aad686330dedefb323e23abb046adc9a8115327ccda9ae645ff99af490c26",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "sha256": "da3bf8ecb5340473e4a9cdc63db44bababd194a32358d625a0f935f49949a6dc",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "app/st4s-dashboard.tsx",
-          "sha256": "6a328647204ee9b84c7ef19119abef4d959f5af1955feefdf685e0c546e8805e",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "sha256": "1f007e7f9003158f2b9c22edb51414d2f7ba7ca4933b599f2618bd31895ce43a",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/st4s-readiness.md",
-          "sha256": "75f432cbc192af4ec88bff783a8bc354f845582f32a19bc1067d6d45c7b74aa0",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "sha256": "d8afd63229436c1fd8ce55fc305b26556e52eba4abdccc92921500fc5fc0d84e",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "lib/wa-assessment-readiness.mjs",
-          "sha256": "4f9bd37ccfb1da3f9cf0901fdfd77a5b6a168c8c46f215d0869438325b17c81f",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "sha256": "fb2775b3bb89939762349003797ad45a0cae3a7e1e84251732b4db29a015add4",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/validate-wa-assessment.mjs",
-          "sha256": "8b17497b893df71771ff76cc7cfe29d902474e118fd48fcc4b03c3d1efadc584",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "sha256": "244b24e771eb5fb008c14404effa5654f97b633da857f873438ef18015a0c860",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "docs/production/wa-assessment-route.md",
-          "sha256": "855e8f0f36b803124fe0ce44639a45825afddbae920904f9c8b80439b61f04d0",
-          "reviewedAt": "2026-11-12",
-          "method": "Exact byte comparison to source HEAD: unchanged security/readiness logic and source. Existing fail-closed/unverified school status preserved; no game, backend or compliance acceptance."
+          "sha256": "42c3244de881717219165af14b92f43d65e9184a20e064436c592febae01119c",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/archon-lobby.jpg",
           "sha256": "e96a57eecc29af211466f88036a88e36f51cdc15fdc59f977a2fb84d27e8b7c0",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/portfolio-builder.jpg",
           "sha256": "6af2a4771b2ee6430dc428b54250fe7fc8b88a3495fbdb1e1a626a336b9f47c1",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/noodle-bar-route.jpg",
           "sha256": "99205ddd95e230e31d6fc417737f60a10a7358a4401ef61d844b9e2a289fc286",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/noodle-bar-mara.jpg",
           "sha256": "acba4660f3e28ca176927328020e7a71316ba42638056b6674655e07a07907c8",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/notes-reading.jpg",
           "sha256": "f579012c7e96bee5731b1870c7940ce8cec738c3ce945a44abea7b9fd2743436",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/notes-responses.jpg",
           "sha256": "96914adfc94ca91cf6e12eb1783bbf7319e1085ef852f55f5f392d804ed71e7d",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/market-choices.jpg",
           "sha256": "aa355b929b42578c1e12fafe6dfb150a6a27b5f758bd9157b98844079a0bab84",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "public/evidence/market-pathways-20261113/portfolio-log.jpg",
           "sha256": "4357c352d86328596589c9cbe10cb12ea9e57f0223c781d7db58e6d323497b9f",
-          "reviewedAt": "2026-11-13",
-          "method": "151 current guest capture provenance and four native reader branches reviewed; preserves exact curriculum and pending portfolio boundary."
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "app/continue-work.tsx",
+          "sha256": "f76ea53f8b27b99968ac835488efc8bccf89549f8bda6eebcf0eb21fba2e1e67",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "tests/wa-assessment.test.mjs",
+          "sha256": "c40d2e1a13f773d11cbf7f98778925a7e7a0c9b563e4c5ae208b0de6cb3be57c",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "docs/production/blueprint-reconciliation-studio-20261220.md",
+          "sha256": "71a61919560a7013401058028506d2bc045c8cbe39feaba0812ec3f9ba0618b4",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "docs/production/blueprint-check-currency-20261220.md",
+          "sha256": "76a6c19d6a20812192ae2efc8d3531ec77339fd92bcf481dd6ed842b0a22f9b6",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "docs/production/markets-design.md",
+          "sha256": "0cf6ab778c3dcbf1588c7d73fc8daa1f955959fbc447630a8b7b786221ea43b8",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "tests/reader-currency.test.mjs",
+          "sha256": "83eee97366f6813b5e56d6fe605f86e85f37c9a35ea36d8ac1568d367b03d670",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "tests/change-impact.test.mjs",
+          "sha256": "603b13846cbcf4645756b506132f59c599901a9a10153563a82e5ee7308dab8d",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "tests/fixtures/confirmed-december-decisions.json",
+          "sha256": "e98679d6eb97e752c7327211d7c9848ea516dc6370a1aca3c0a96a8874361fdd",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "sha256": "f45949e0532301a6c50c33a6d52887ebd49716d7daefaf1bd80a71f5e72de88d",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+        },
+        {
+          "path": "docs/production/project-work-contract.md",
+          "sha256": "2579775fb8a746bce83e07b0c7eae63d124d8481edda90b32e826cb9358bbd93",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+        },
+        {
+          "path": "docs/production/current-state.md",
+          "sha256": "04662da3dec79821d3eaf426d9153dd7025bb20478c91d0f9a3612ba9a4aa09c",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+        },
+        {
+          "path": "docs/production/studio-technical-implementation-20261220.md",
+          "sha256": "c487efc21b14a7aa1c0c992f53d3c934c3f822e28878fdf68a8b8976a22fabd6",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+        },
+        {
+          "path": "docs/production/studio-delta-applicability-20261220.md",
+          "sha256": "12f127a996192226c789997b1017b1e2504520078e22e869b13745c63f40b061",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
         }
       ]
     },
@@ -117421,6 +117717,479 @@
           }
         ],
         "projectChanges": {}
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-186",
+        "title": "Repair unsupported hosted browser runner while retaining every CI safeguard",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Let the existing two software-browser jobs execute on a supported runner without weakening checks.",
+        "before": "Both jobs fail browser installation on unsupportedubuntu26.04 before actual tests; game itself is live and scoped checks pass.",
+        "after": "Only software-fixture and software-compatibility runner labels pinned to supportedubuntu-24.04; every test command/assertion and unrelated development retained.",
+        "source": "Current authorized Avatar Studio release; actual CI50580454745 fails installation on Ubuntu26.04. Integrate the owner existing two-line Ubuntu24.04 pin exactly; preserve its staged copy and all requirements. Discussion CE-DISCUSSION-cede097f-e1f2-49f0-a584-7c7544c13fed.",
+        "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+        "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex implementation reviewer; no delegated institutional security approval",
+          "scope": "Exact CI-only two-runner-label compatibility repair; no runtime, backend, provider, learner processing or institutional permission change.",
+          "rationale": "Actual unsupported runner installation failures are resolved on the locked browser-supported platform, retaining all commands, assertions and safeguards.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Documentation and release-hold scope only: existing dataimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "locations": "Documentation and release-hold scope only: existing locationsimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "accessCountries": "Documentation and release-hold scope only: existing accessCountriesimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "providers": "Documentation and release-hold scope only: existing providersimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "lifecycle": "Documentation and release-hold scope only: existing lifecycleimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "encryption": "Documentation and release-hold scope only: existing encryptionimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "logging": "Documentation and release-hold scope only: existing loggingimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "identity": "Documentation and release-hold scope only: existing identityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "isolation": "Documentation and release-hold scope only: existing isolationimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "privacySafety": "Documentation and release-hold scope only: existing privacySafetyimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "applicability": "Documentation and release-hold scope only: existing applicabilityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "verification": "Documentation and release-hold scope only: existing verificationimplementation remains unchanged; current authority/applicability is being audited, not certified."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/avatar-studio-ci-runner-20261220.md — exact two-line stage equality and14unchanged workflow/shard policy checks; hosted execution follows publication."
+            }
+          ],
+          "reviewedBy": "Codex actual source/CI and sector applicability reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex CI-only technical approval; no runtime or institutional approval",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Exact CI-only two-runner-label change, no school-information or runtime operation.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-CI-RUNNER-20261220",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "No new runtime/learner/provider/identity processing or school permission. Existing sector and CIO/consent/operational controls remain separate and unverified.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Exact CI-only two-runner-label change, no school-information or runtime operation.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-CI-RUNNER-20261220",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "No new runtime/learner/provider/identity processing or school permission. Existing sector and CIO/consent/operational controls remain separate and unverified.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "updated",
+            "action": "Review start for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "updated",
+            "action": "Review roadmap for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Review history for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "updated",
+            "action": "Review protocol for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Review exports for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Review publication for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "",
+              "method": "Actual served CI report/current reader verification pending."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "updated",
+            "action": "Review decisions for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Review sources for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "Review build for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Review recovery for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "security",
+            "disposition": "updated",
+            "action": "Review security for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "updated",
+            "action": "Review teacher for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "Review flow for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "media",
+            "disposition": "updated",
+            "action": "Review media for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "assets",
+            "disposition": "updated",
+            "action": "Review assets for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Review visuals for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "updated",
+            "action": "Review buildings for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "updated",
+            "action": "Review avatars for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          },
+          {
+            "surface": "world",
+            "disposition": "updated",
+            "action": "Review world for the exact two-line CI-only compatibility pin. Actual source and14existing policy checks verify no runtime, asset, curriculum, workflow command/assertion or school permission change; live Studio/camera retained.",
+            "records": [
+              "CE-CHANGE-20261220-186"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-ci-runner-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual failing hosted job logs, exact owner-stage equality and two-line diff, installed platform support and14existing workflow/shard policy checks. The report distinguishes installation failure from game behavior."
+            },
+            "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+          }
+        ],
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            ".github/workflows/ci.yml": "100644:f156c32fb57519f5bcad8e9521b7c7ed2840b217"
+          }
+        }
       }
     ],
     "releaseHistory": [
