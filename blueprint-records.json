@@ -35015,11 +35015,11 @@
     "productionPlan": {
       "id": "CE-PLAN-01",
       "changeId": "CE-CHANGE-20260925-91",
-      "phase": "Review the live earned Avatar Studio",
+      "phase": "Avatar Studio browser patch live and verified",
       "activeMilestoneId": "CE-CONTINUITY-01",
       "objective": "Make the purpose, current design, implementation limits and next decisions understandable to a new colleague.",
       "now": "Earned Avatar Studio is live at 7c5585127c1ef7a224022cf62055cd166e7a977d; genuine138/21receipts and actual live source/native checks verified. Current DET/CEWA and learning/design safeguards preserved.",
-      "next": "Review the live Studio. Further curriculum/game/asset production follows the retained programme and normal bounded approvals; no new school-use permission is granted.",
+      "next": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements.",
       "then": "Author and review core learning materials, purposeful application and appropriate evidence across the shared phases; align school pacing and assessment dates before setting lessons.",
       "later": "Implement the agreed connected course and verify classroom, accessibility, school and learner-evidence requirements separately.",
       "sequence": [
@@ -35347,32 +35347,32 @@
     },
     "currentStep": {
       "id": "CE-CONTINUITY-01",
-      "title": "Review the live earned Avatar Studio",
-      "status": "Published and technically verified; Tania experience acceptance separate",
+      "title": "Avatar Studio browser patch live and verified",
+      "status": "Live and verified. Further work is separate.",
       "owner": "Codex: reader and checks; Tania: design review; school: assessment decisions",
-      "href": "/production/avatar-studio-live-20261220.html",
-      "actionLabel": "Open live Studio release evidence",
+      "href": "/production/browser-live-192.html",
+      "actionLabel": "Open browser release evidence",
       "decisionIds": [
         "V2-D02",
         "V2-D03",
         "V2-D18"
       ],
-      "nextAction": "Review the live Studio. Further curriculum/game/asset production follows the retained programme and normal bounded approvals; no new school-use permission is granted.",
+      "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements.",
       "doneWhen": "Core materials and meaningful application/evidence are authored and reviewed against the exact curriculum and school assessment requirements. Blueprint publication, game integration, school permission and learner mastery have separate evidence.",
       "boundary": "Tania explicitly authorises current-check reconciliation and bounded Avatar Studio repair/publication. No institutional deployment, new backend/provider, real learner records or curriculum/asset expansion. No student trial or real-student use is authorised.",
-      "changeId": "CE-CHANGE-20261220-188"
+      "changeId": "CE-CHANGE-20261220-192"
     },
     "roadmap": [
       {
         "id": "CE-CONTINUITY-01",
         "horizon": "Now",
-        "title": "Review the live earned Avatar Studio",
+        "title": "Avatar Studio browser patch live and verified",
         "owner": "Codex: reader and checks; Tania: design review; school: assessment decisions",
         "status": "Currentpublic69aa78eguest/demo review recorded;Market/Notes/anonymousportfolio published;guidedopening/Careerstransition andteacher/hostedchecksdistinct.",
         "dependency": "Existing year map and 82-point source/teaching chain; all 13 Carolan chapters located; official 2027 baseline retained.; opening-plan-20261001.md and opening-review-evidence-20261001.md (draft review, not approved implementation); CE-CHANGE-20261110-133 preserves the 2027 baseline and separately records the effective-2026 candidate source.; Official2026v6/2027v7 EB-01/02/03 source parity verified10November;approved checkout protection installed and verified; hosted/classroom gates remain open.",
         "href": "/production/live-game-review-20261112.html",
         "doneWhen": "The current authored design and actual game receipt are readable, with draft provision and remaining checks explicitly distinguished; final publication independently verified.",
-        "nextAction": "Review the live Studio. Further curriculum/game/asset production follows the retained programme and normal bounded approvals; no new school-use permission is granted."
+        "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
       },
       {
         "id": "CE-ECHO-01",
@@ -40270,6 +40270,31 @@
           ],
           "supersededRecord": "None",
           "designApproval": "No new design approval inferred."
+        },
+        {
+          "id": "CE-CHANGE-20261220-192",
+          "date": "2026-12-20",
+          "title": "Avatar Studio browser patch live and verified",
+          "source": "Tania requested full GitHub checks, safeguarded publication and live verification. CE-DISCUSSION-91136970-f037-449f-ad50-83f01703cc90",
+          "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+          "status": "Live game confirmed, reader pending",
+          "rationale": "Record the published game and confirmed verification scope.",
+          "implementation": "The verified PR follows release 188 and three technical reviews.",
+          "testing": "All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live.",
+          "deployment": "Published game 6a737f8ebd2933b96d81cb783a3b2bee92955785",
+          "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements.",
+          "evidence": [
+            "docs/production/browser-live-192.md"
+          ],
+          "taniaAcceptance": "Explicit repair/release authority; no inferred school, provider-list, visual/classroom or efficacy approval.",
+          "domain": "Technical publication and live browser verification",
+          "dependencies": [
+            "CE-CHANGE-20261220-189",
+            "CE-CHANGE-20261220-190",
+            "CE-CHANGE-20261220-191"
+          ],
+          "supersededRecord": null,
+          "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
         }
       ],
       "sessionStart": [
@@ -54547,10 +54572,10 @@
     "schemaVersion": 1,
     "release": {
       "changeIds": [
-        "CE-CHANGE-20261220-191"
+        "CE-CHANGE-20261220-192"
       ],
-      "scope": "Two browser checks of first-entry Chapel rendering. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
-      "disclosure": "Browser and menu review only. Hosted CI, game deployment, school approvals and real-service verification remain separate.",
+      "scope": "Document the deployed game and CI evidence only.",
+      "disclosure": "No new permissions. Retain the separate programme, school and wider workflow obligations.",
       "requiredReviewFiles": [
         "data/operations.json",
         "data/blueprint.ts",
@@ -54641,11 +54666,11 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "1a52fb5e73730c84a31111b73eabbd3b68fd9c39d360a2fff954ae5854505b9c",
+          "sha256": "033d60949e37682a5101cdd6f5cdd4fefab0c0b8324f0175154e0b5fea0a36a2",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/chapel-review-191.md",
-          "method": "Direct comparison with prior source ecaa4402ad90e57d585890fbc340f9c1c61b90601fd1f66bf6599f1af55d10db limited to Chapel review 191 and its scoped evidence."
+          "evidence": "docs/production/browser-live-192.md",
+          "method": "Reviewed current step, production phase, active milestone and closeout. All earlier material records preserved. Prior digest 1a52fb5e73730c84a31111b73eabbd3b68fd9c39d360a2fff954ae5854505b9c."
         },
         {
           "path": "data/blueprint.ts",
@@ -54681,11 +54706,11 @@
         },
         {
           "path": "AGENTS.md",
-          "sha256": "4020a94a7af96e0b266770568b1d689dee728e1912a2245269a4b211dca2438e",
+          "sha256": "d535a96fe4f5c333881374864ff5622a45950c6ca78e6c2af7ccf179562a7014",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/browser-review-189.md",
-          "method": "Checked prior source 97b7242b9a0e3e2b7e0dca9de0b563f0b353a3d59954fb11006e4746b84ded8c and bounded review 189 status delta only. Prior decisions preserved. No release approval."
+          "evidence": "docs/production/browser-live-192.md",
+          "method": "Verified the new game and full-suite checkpoint. Existing content is unchanged below the addition. Prior digest 4020a94a7af96e0b266770568b1d689dee728e1912a2245269a4b211dca2438e."
         },
         {
           "path": "README.md",
@@ -54793,11 +54818,11 @@
         },
         {
           "path": "docs/handoff-guide.md",
-          "sha256": "6608a033f7676470a2006f5fc460eb894743c6d3094658579defadf021396a83",
+          "sha256": "d488182b4ccdbd0164f531064203f3f3f4e4c9915bd6c8d7390b3e68109f646d",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-live-20261220.md",
-          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+          "evidence": "docs/production/browser-live-192.md",
+          "method": "Verified the new game and full-suite checkpoint. Existing content is unchanged below the addition. Prior digest 6608a033f7676470a2006f5fc460eb894743c6d3094658579defadf021396a83."
         },
         {
           "path": "docs/production/visual-register.md",
@@ -55273,19 +55298,19 @@
         },
         {
           "path": "docs/production/project-work-contract.md",
-          "sha256": "807e26615b283397b7785164864761740b79c6858d435d6b2eaa828cbbddef1e",
+          "sha256": "583199e8036efee2b8462ba5e99132b4d30430e01971c90d9a9513b65767af64",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-live-20261220.md",
-          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+          "evidence": "docs/production/browser-live-192.md",
+          "method": "Verified the new game and full-suite checkpoint. Existing content is unchanged below the addition. Prior digest 807e26615b283397b7785164864761740b79c6858d435d6b2eaa828cbbddef1e."
         },
         {
           "path": "docs/production/current-state.md",
-          "sha256": "ec26dd99ebddaac110851cb58dfe7c42dad4490040c77b21d703a7792ba1cd1c",
+          "sha256": "bb09cedc065f01f535a46ce272e1c1e5a38056720bc11bce6697460773ce6a82",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/browser-review-189.md",
-          "method": "Checked prior source c088120726ed27a1706f48febf69b0bda910c182a40fc19d33e766fca662e65e and bounded review 189 status delta only. Prior decisions preserved. No release approval."
+          "evidence": "docs/production/browser-live-192.md",
+          "method": "Verified the new game and full-suite checkpoint. Existing content is unchanged below the addition. Prior digest ec26dd99ebddaac110851cb58dfe7c42dad4490040c77b21d703a7792ba1cd1c."
         },
         {
           "path": "docs/production/studio-technical-implementation-20261220.md",
@@ -120710,6 +120735,445 @@
             "tests/e2e/navigation-map.spec.js": "100644:2225ac5aa32164440acfa6cae8cf46f538e39df4"
           }
         }
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-192",
+        "title": "Avatar Studio browser patch live and verified",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Record the published game and confirmed verification scope.",
+        "before": "The verified PR follows release 188 and three technical reviews.",
+        "after": "All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live.",
+        "source": "Tania requested full GitHub checks, safeguarded publication and live verification. CE-DISCUSSION-91136970-f037-449f-ad50-83f01703cc90",
+        "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+        "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex implementation reviewer; no delegated institutional security approval",
+          "scope": "Documentary actual-live release closeout only; no new game/backend/data processing, provider, identity or authority changes.",
+          "rationale": "Report the reviewed product changes in 189–191. This entry adds evidence only.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Documentation and release-hold scope only: existing dataimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "locations": "Documentation and release-hold scope only: existing locationsimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "accessCountries": "Documentation and release-hold scope only: existing accessCountriesimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "providers": "Documentation and release-hold scope only: existing providersimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "lifecycle": "Documentation and release-hold scope only: existing lifecycleimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "encryption": "Documentation and release-hold scope only: existing encryptionimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "logging": "Documentation and release-hold scope only: existing loggingimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "identity": "Documentation and release-hold scope only: existing identityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "isolation": "Documentation and release-hold scope only: existing isolationimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "privacySafety": "Documentation and release-hold scope only: existing privacySafetyimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "applicability": "Documentation and release-hold scope only: existing applicabilityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "verification": "All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/browser-live-192.md All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            }
+          ],
+          "reviewedBy": "Codex documentary-scope reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "blueprint-reporting",
+          "securityApproval": null,
+          "architectureApproval": null
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for start.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for roadmap.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for history.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for protocol.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for exports.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Verify published reader checks and served identities.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing decisions decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for sources.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for build.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for recovery.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "security",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing security decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing teacher decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "flow",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing flow decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing media decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "assets",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for assets.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Report PR 63, deployment and verified scope for visuals.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing buildings decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing avatars decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "Preserve existing world decisions. No change in this documentary closeout.",
+            "records": [
+              "CE-CHANGE-20261220-192"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/browser-live-192.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+            },
+            "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
+          }
+        ],
+        "projectChanges": {}
       }
     ],
     "releaseHistory": [

@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T10:00:28.986Z",
+  "generatedAt": "2026-12-20T11:12:42.184Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "090b0aeadf604e36e0a845cbb8f9a30c1050708309ae791f7fd67ab906220782",
+  "recordSha256": "2bec397028f41c1d456280b85690fd4cbcadee492747f8fe9582bff1ba38a4c8",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "090b0aeadf604e36e0a845cbb8f9a30c1050708309ae791f7fd67ab906220782"
+      "sha256": "2bec397028f41c1d456280b85690fd4cbcadee492747f8fe9582bff1ba38a4c8"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2426,11 +2426,11 @@
     },
     {
       "path": "production/avatar-studio-live-20261220.html",
-      "sha256": "1f3dbc42be6b8778404d72bddead4161e94951cfa723d13e79682eb4d84f80bc"
+      "sha256": "95dfcf42e53fd9de63208412fa598568bfeea1e027e69b57875d596951c192fd"
     },
     {
       "path": "production/avatar-studio-live-20261220.md",
-      "sha256": "d1c1bb9ae73aa62f0501639d7ffee08ac64ebf1994a1f5b18dc685b8e761d604"
+      "sha256": "9efd7e9b3370b0972bebd498443ad5dd753456c5dddc7e18e8f0dde12ede529c"
     },
     {
       "path": "production/avatar-studio-navigation-checks-20261220.html",
@@ -2503,6 +2503,14 @@
     {
       "path": "production/blueprint-redesign-review-20261014.md",
       "sha256": "2ae3c54354bc56d57a862c7800b65c90b04db5d5f2c05fe6a62f39a88465edf0"
+    },
+    {
+      "path": "production/browser-live-192.html",
+      "sha256": "e3f36444fba78464664926563a7ade5f14b6ed0ab6475198b5be733592988a3a"
+    },
+    {
+      "path": "production/browser-live-192.md",
+      "sha256": "5fb86cf0bc71ad12bb985301762e2d219ae89c321b2a1e2733d65dbde135434a"
     },
     {
       "path": "production/browser-review-189.html",
@@ -2626,11 +2634,11 @@
     },
     {
       "path": "production/current-state.html",
-      "sha256": "0ccedce3167e7f3bac4a7f376070a523fd57e0ce077198e10288be497bf25066"
+      "sha256": "2a09669634eff8ea5a00f1c77f1e9d5662d7797750d95a61a7d39de18b9827ab"
     },
     {
       "path": "production/current-state.md",
-      "sha256": "5b3e785e1fa577fbed50722ade5ff650be1cc84679de258dd0994e0a899fd702"
+      "sha256": "e438bde860ce1e4963430ed0e9eee4ba8ddd7fe3ac216f6b7a45229d39767c7d"
     },
     {
       "path": "production/curriculum-collapsed-default-20261021.md",
@@ -3846,5 +3854,11 @@
     "status": "complete",
     "changedRuntime": false,
     "testRequirementsRelaxed": false
+  },
+  "closeout192": {
+    "status": "ready",
+    "gameCommit": "6a737f8ebd2933b96d81cb783a3b2bee92955785",
+    "passed": 303,
+    "served": 450
   }
 }

@@ -1,3 +1,7 @@
+## Browser release · 20 December 2026
+
+Game 6a737f8 is live. All 303 cases passed and all 450 served files matched. Older checkpoints follow. [Release evidence](browser-live-192.md)
+
 # Avatar Studio live — 20 December 2026
 
 CE-CHANGE-20261220-188. Original Studio source 78c40b5; current CI/test-only successor 7c5585127c1ef7a224022cf62055cd166e7a977d; supporting exact product reviews at Blueprint c5096dd9fae25f00355af67aaad7f366b7cb9b80.
