@@ -40224,6 +40224,29 @@
           ],
           "supersededRecord": "None",
           "designApproval": "No new design approval inferred."
+        },
+        {
+          "id": "CE-CHANGE-20261220-190",
+          "date": "2026-12-20",
+          "title": "Exercise the phone joystick in the full browser matrix",
+          "source": "Tania full GitHub verification request CE-DISCUSSION-f4f27416-0839-4f84-a7aa-fbfc8109fe63",
+          "owner": "Codex browser verification",
+          "status": "Browser sources reviewed for publication",
+          "rationale": "The only configured project is chromium. The phone-only project guard always skipped one test.",
+          "implementation": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
+          "testing": "PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected.",
+          "deployment": "Pending technical publication.",
+          "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+          "evidence": [
+            "docs/production/touch-review-190.md"
+          ],
+          "taniaAcceptance": "Pending",
+          "domain": "Phone touch navigation coverage",
+          "dependencies": [
+            "CE-CHANGE-20261220-189"
+          ],
+          "supersededRecord": "None",
+          "designApproval": "No new design approval inferred."
         }
       ],
       "sessionStart": [
@@ -51040,6 +51063,22 @@
         "approvedBy": "Codex technical scope only. No institutional acceptance.",
         "naRationale": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
         "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
+      },
+      {
+        "id": "WA-EV-TOUCH-20261220",
+        "title": "Phone touch fixture applicability",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex source reviewer",
+        "location": "docs/production/touch-review-190.md",
+        "sha256": "698bfd421646987a23f7ef463cd8dca1953c7cc96d4f852c1eea973d12fe6ad1",
+        "validationDate": "2026-12-20",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex technical applicability reviewer",
+        "approvedBy": "Codex technical scope only. No institutional acceptance.",
+        "naRationale": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
+        "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
       }
     ],
     "packApproval": null,
@@ -54469,9 +54508,9 @@
     "schemaVersion": 1,
     "release": {
       "changeIds": [
-        "CE-CHANGE-20261220-189"
+        "CE-CHANGE-20261220-190"
       ],
-      "scope": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
+      "scope": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
       "disclosure": "Browser and menu review only. Hosted CI, game deployment, school approvals and real-service verification remain separate.",
       "requiredReviewFiles": [
         "data/operations.json",
@@ -54563,11 +54602,11 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "580e625e1bf2d2a60862db0e840f36d2ecb679aa29766b238c731536ddac7a09",
+          "sha256": "3554450b0833e0085b2e0556f4b8f20283b89f66096f294dd82d4f55958016f6",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/browser-review-189.md",
-          "method": "Direct comparison with prior source caa793c1bae4dd99bc85bec6ba3f56a1b5fd052f275472df6056a98d838bdf7c limited to browser review 189 and its scoped evidence."
+          "evidence": "docs/production/touch-review-190.md",
+          "method": "Direct comparison with prior source 580e625e1bf2d2a60862db0e840f36d2ecb679aa29766b238c731536ddac7a09 limited to touch review 190 and its scoped evidence."
         },
         {
           "path": "data/blueprint.ts",
@@ -54811,11 +54850,11 @@
         },
         {
           "path": "data/wa-assessment-readiness.json",
-          "sha256": "9eb054a62c6547a60200185f0467ddd4d42adcb2a9f460ac150f89142a63c7ea",
+          "sha256": "5761641c9ff5b6b8867e86b2820721620a04d650afb169a42dc74c70930821c6",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/browser-review-189.md",
-          "method": "Direct comparison with prior source 880513f4f6b666f22c4cd1e75a7718447144f236366e17c04275195ec11a36a0 limited to browser review 189 and its scoped evidence."
+          "evidence": "docs/production/touch-review-190.md",
+          "method": "Direct comparison with prior source 9eb054a62c6547a60200185f0467ddd4d42adcb2a9f460ac150f89142a63c7ea limited to touch review 190 and its scoped evidence."
         },
         {
           "path": "scripts/project-guard.mjs",
@@ -119723,6 +119762,458 @@
             "tests/e2e/trial-launch.spec.js": "100644:ac89652da1f18fc6f5deb1e9df3e2a26af399205",
             "tests/e2e/wardrobe-release.spec.js": "100644:2c9da1bb4d5d29d72fcc5da6dfec796220dd38b5",
             "tests/e2e/whole-characters.spec.js": "100644:85f8de974c089f9795e917b3bdbd78bccbdc40ac"
+          }
+        }
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-190",
+        "title": "Exercise the phone joystick in the full browser matrix",
+        "types": [
+          "governance",
+          "implementation",
+          "visual"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+        "before": "The only configured project is chromium. The phone-only project guard always skipped one test.",
+        "after": "PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected.",
+        "source": "Tania full GitHub verification request CE-DISCUSSION-f4f27416-0839-4f84-a7aa-fbfc8109fe63",
+        "owner": "Codex browser verification",
+        "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex browser verification",
+          "scope": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
+          "rationale": "The only configured project is chromium. The phone-only project guard always skipped one test.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Fictional account, wardrobe, learning events and local browser screenshots only. No student records used.",
+            "locations": "Local development browser and existing test server. Menu wrapping adds no storage location.",
+            "accessCountries": "No new remote access is introduced. Existing operational access locations remain unverified.",
+            "providers": "No additional provider or external submission. The existing developer browser and test runner are used.",
+            "lifecycle": "Disposable browser contexts hold fictional practice progress. Diagnostic logs stay in the local release folder.",
+            "encryption": "No encryption or transport implementation changes. Localhost test traffic contains synthetic data.",
+            "logging": "Test output records fictional actions and rendered states. No extra production logging.",
+            "identity": "Owned account tests use a fictional account. Admin preview and student saves remain separate.",
+            "isolation": "Explicitly check that paid students cannot access preview chapters and review activity preserves owner storage.",
+            "privacySafety": "Verify that student feedback submission remains absent and paid progression preserves the Administration restriction.",
+            "applicability": "Desktop and mobile navigation tests and a CSS wrapping correction. DET and CEWA school decisions remain separately gated.",
+            "verification": "PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/touch-review-190.md PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            }
+          ],
+          "reviewedBy": "Codex technical applicability reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex technical scope only. No institutional acceptance.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-TOUCH-20261220",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime. Preserve sector approval, consent and backend review gates.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-TOUCH-20261220",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime. Preserve sector approval, consent and backend review gates.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Purpose, current direction, status and next action must agree with the change.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "No media change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Check the actual poster, clip, thumbnail, caption and destination together; current, concept and historical must be unmistakable.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "No decisions change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Record exact approval, scope and date; identify every rule/claim it replaces without rewriting history.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update trigger, hook, purpose, theory, student choice/action, feedback, evidence, recovery, prerequisites and next step.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "No teacher change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update teacher visibility, review/save/reload, roles, fictional-account checks and classroom acceptance.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "No world change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update consequences, access/unlocks, economy/community rules, recovery and dependent places.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "No buildings change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update each affected building's purpose, current concept, model/candidate status, approach/entrance, interactions and next production actions.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "checked-unchanged",
+            "action": "No avatars change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update selected identity/body, rig/components, appearance references and acceptance; preserve the paused blazer boundary.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "checked-unchanged",
+            "action": "No visuals change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Show the exact selected direction images, aerial and walking views first; superseded examples belong in labelled history.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "assets",
+            "disposition": "checked-unchanged",
+            "action": "No assets change in the isolated test fixture. Existing browser review 189 retained.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Record stable IDs, source hashes, current placements, source ownership, editable/export versions, approval scope and missing originals.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Record exact source/build, actual behavior, bug/retest evidence, deployment and limits separately from design acceptance.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update exact source location, account/permissions, restore limitations and reproducible resume steps.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update source links/version, research attribution, terminology conflicts and which claims are supported.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update scope, owner, dependencies, blocked items, acceptance and next actions; reconcile linked issues rather than duplicate plans.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Keep the original rationale; append what changed, why, what it supersedes and downstream impacts.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update operating instructions, README, AGENTS.md and successor entry; explain the change-to-page consequences.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Exercise the phone joystick in the full browser matrix. Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Regenerate all affected public/private record, style, handoff and Markdown views; check for stale duplicates.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Publish and independently verify the exact review.",
+            "records": [
+              "CE-CHANGE-20261220-190"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Compare the intended source/build and live records, then inspect affected reader routes; a successful push or hash alone is insufficient.",
+            "evidence": [
+              "docs/production/touch-review-190.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-20",
+              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+            },
+            "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
+          }
+        ],
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "tests/e2e/market-entry-flow.spec.js": "100644:b01253ae8ef5016a1b9118572e614e4a9a7b37d8"
           }
         }
       }
