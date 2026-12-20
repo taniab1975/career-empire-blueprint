@@ -124,6 +124,15 @@
     "Actual backend/RLS/institutional controls outside this delta",
     "Physical devices, Safari, exhaustiveGPUfit and measured independent/spaced learning"
   ],
-  "sourceSha256": "0cf6ab778c3dcbf1588c7d73fc8daa1f955959fbc447630a8b7b786221ea43b8",
-  "sourceGameCommit": "864ccc83b29316c683f65b2221c3b9cf41533264"
+  "sourceGameCommit": "7c5585127c1ef7a224022cf62055cd166e7a977d",
+  "liveVerification": {
+    "gameCommit": "7c5585127c1ef7a224022cf62055cd166e7a977d",
+    "servedFiles": 450,
+    "studioCases": 5,
+    "entryCameraCases": 12,
+    "realBackendWrites": 0,
+    "schoolAcceptance": false,
+    "learningDeliveryAcceptance": false
+  },
+  "sourceSha256": "0cf6ab778c3dcbf1588c7d73fc8daa1f955959fbc447630a8b7b786221ea43b8"
 }

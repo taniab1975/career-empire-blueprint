@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T04:57:14.333Z",
+  "generatedAt": "2026-12-20T05:08:17.003Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "08c038e74e1547ee0da8fe82bd5b375d40a9c6d6b57de745069c803d33da76a4",
+  "recordSha256": "efeb2d9be7be1bb6a0d04d4f1cb609f5b65fbeefdbf3b59ad470c2601c17dcae",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -15,6 +15,10 @@
     {
       "path": "assets/curriculum-planner-BPXoP7R3.js",
       "sha256": "e596eef2ad16023e3d403a8edd641d8bf0d485102ab05ed946d48f171d99e6b5"
+    },
+    {
+      "path": "assets/curriculum-planner-BvzCrK67.js",
+      "sha256": "60b288b74a01613fc7c334cdac5e76daa3ee7dbdfd3d815438da238988e38fbe"
     },
     {
       "path": "assets/curriculum-planner-CaXpHcay.js",
@@ -39,6 +43,10 @@
     {
       "path": "assets/index-0doi6mj_.js",
       "sha256": "8b6a00296b361e85c0b972b337cec44759faba7313965451a119713576c882ff"
+    },
+    {
+      "path": "assets/index-B3njUCBJ.js",
+      "sha256": "0aa03394bbc578716328a9c4fa77e0b5d947c13b145a38d3bc5962b88b5a49aa"
     },
     {
       "path": "assets/index-Bi7wvU5m.css",
@@ -94,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "08c038e74e1547ee0da8fe82bd5b375d40a9c6d6b57de745069c803d33da76a4"
+      "sha256": "efeb2d9be7be1bb6a0d04d4f1cb609f5b65fbeefdbf3b59ad470c2601c17dcae"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2154,7 +2162,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "9f6afa280884b672260b6815ad0b32b122a2dc9a68461c068a23bc9fbad660b4"
+      "sha256": "d12b81c751e5bd19a8866dab7996b5115b5a81aec07048f05d57a49005cc31f2"
     },
     {
       "path": "playable-3d/app.js",
@@ -2394,19 +2402,19 @@
     },
     {
       "path": "production/avatar-quality-20260929.html",
-      "sha256": "f490495daae405950ab53d0bc3e7afc2fa6154f9a2051af14e1f1b3431b8ffec"
+      "sha256": "825b49b07917249a6e58dfbfd0d942f1daba03fe7e30e12f8fb0f2a0bc1a49e7"
     },
     {
       "path": "production/avatar-quality-20260929.md",
-      "sha256": "435403285bfb65ba7996f1b4322a74be75f694eafc1cf79d2e25ca7761b7f17b"
+      "sha256": "c2b2d8a621e10842973cfed7ad0ccf13dc0489a7cf04a0d10ec67736a493d4e6"
     },
     {
       "path": "production/avatar-release-reconciliation-20261220.html",
-      "sha256": "4e1c1292ec192e42eccfa23c211958fef462a655a77bf52f51fe952d9c729382"
+      "sha256": "bfe43d8f0d4ec3c4e898abfe4bd740b42cfab322dec100e39d610efb1a08f5f4"
     },
     {
       "path": "production/avatar-release-reconciliation-20261220.md",
-      "sha256": "ea040fe4e3d3ffb79f40fdd73852c1294fb747b88cba24d064f26021b9a87495"
+      "sha256": "01936a81a1293cf4d493623a84daf1c5b4fd9959da42869e38b96c12cc10b6aa"
     },
     {
       "path": "production/avatar-studio-ci-runner-20261220.html",
@@ -2415,6 +2423,14 @@
     {
       "path": "production/avatar-studio-ci-runner-20261220.md",
       "sha256": "f45949e0532301a6c50c33a6d52887ebd49716d7daefaf1bd80a71f5e72de88d"
+    },
+    {
+      "path": "production/avatar-studio-live-20261220.html",
+      "sha256": "1f3dbc42be6b8778404d72bddead4161e94951cfa723d13e79682eb4d84f80bc"
+    },
+    {
+      "path": "production/avatar-studio-live-20261220.md",
+      "sha256": "d1c1bb9ae73aa62f0501639d7ffee08ac64ebf1994a1f5b18dc685b8e761d604"
     },
     {
       "path": "production/avatar-studio-navigation-checks-20261220.html",
@@ -2442,11 +2458,11 @@
     },
     {
       "path": "production/blueprint-check-currency-20261220.html",
-      "sha256": "4f17db9347e4a75f121b5345bedde354d264d60ea0e824bea3d990b66d9e42ef"
+      "sha256": "32e01d5417e6bd908dc9897d5b672cbb246985046e325bb94ebd0d7294dd570f"
     },
     {
       "path": "production/blueprint-check-currency-20261220.md",
-      "sha256": "c51066c749888dbca53ea73171894d85e5cbbf09e14b48f6e98e3aa1be077961"
+      "sha256": "cc71c3dc3a1f5459d4043a5521e3a255a3ff8ef77d1932bebd45756b96695a16"
     },
     {
       "path": "production/blueprint-connections-audit-20260924.html",
@@ -2534,7 +2550,7 @@
     },
     {
       "path": "production/change-workflows.md",
-      "sha256": "21607cd56585634ba3feac1a5c75b6faf8e2168ea99425cd94730595562d178f"
+      "sha256": "5a802b4049699bc00ddfd0d8bfe8d666233f59b26e980bca8875ec552197f890"
     },
     {
       "path": "production/chapel-additive-entry-20261113.html",
@@ -2590,15 +2606,15 @@
     },
     {
       "path": "production/current-check-map-20261220.json",
-      "sha256": "635b48e6d4e5708dce0f067bd5c7538b0f041ba1c0af8e671dfc734a250eb661"
+      "sha256": "8a9524b140240ca7af491a8a1781b2e7c928d98dc6056f4d1306b0e9bc412f2c"
     },
     {
       "path": "production/current-state.html",
-      "sha256": "dcc4ea43ad0d5de5a5e0d410afd2b1cbecbaa7d654646c436f0e22360b64564a"
+      "sha256": "0ccedce3167e7f3bac4a7f376070a523fd57e0ce077198e10288be497bf25066"
     },
     {
       "path": "production/current-state.md",
-      "sha256": "3fc87741464d2a32e924f5f7768b6185d01c60746b1a35d55f526ba3d43fa1ff"
+      "sha256": "5b3e785e1fa577fbed50722ade5ff650be1cc84679de258dd0994e0a899fd702"
     },
     {
       "path": "production/curriculum-collapsed-default-20261021.md",
@@ -2950,7 +2966,7 @@
     },
     {
       "path": "production/operating-protocol.md",
-      "sha256": "138f1aeccb2893db720c02cd8834f56f64c4885729b0b707376da071cbc13816"
+      "sha256": "057307f94a95461d43bbc6afe9ab80ce7bf63cde6235bb6d738f5ffd77052f4e"
     },
     {
       "path": "production/orientation-and-primary-screens-20261024.html",
@@ -3042,7 +3058,7 @@
     },
     {
       "path": "production/project-work-contract.md",
-      "sha256": "a810927ba37ebf1d797a3612a08ff7d6d1e2b4e593f1162778969c1f2a4f4eb7"
+      "sha256": "9e524f5e616f8957433752eb030ac37e9fb8af92b2ee32293201dda04a7dabd2"
     },
     {
       "path": "production/publication-and-production-2026-09-10.md",
@@ -3078,11 +3094,11 @@
     },
     {
       "path": "production/st4s-readiness.html",
-      "sha256": "8298e27808f9583f64cc6dc0cb0bc2254c56ef9a5480162d9f81e8998076423d"
+      "sha256": "a828d5b72cc221e371ce523a05d098e7d35bb52ace8370f8c35b7142bb66f34a"
     },
     {
       "path": "production/st4s-readiness.md",
-      "sha256": "93f21a1ff38ef359eef997fbb796c09ce7252a227ad5c339bc83101b3a15c68b"
+      "sha256": "ca4292524e10925ff30d389e755fc036772ceebc5d3dec93f95d5c3bcda98725"
     },
     {
       "path": "production/strategy-audit-2026-09-09.md",
@@ -3106,11 +3122,11 @@
     },
     {
       "path": "production/successor-start.html",
-      "sha256": "c6134e9275699d72df15d514e7cd181a926c83d8df49409bc71547a8f27f8007"
+      "sha256": "2fd625e925709e0e505c21396c24a89e1ca0f78e8eab1b813ee8b04d2bb5eeb4"
     },
     {
       "path": "production/successor-start.md",
-      "sha256": "a8b5332bb0d2c6a88d0c6540e576a4740eb5b7427cffc5b0599fffb17076ff2d"
+      "sha256": "9da1275cadaeb027c5f6af35000acdef8c26c821081f1d588afd7488146fa0dc"
     },
     {
       "path": "production/teacher-capability-matrix-source-review-20261120.html",
@@ -3146,19 +3162,19 @@
     },
     {
       "path": "production/wa-assessment-register.html",
-      "sha256": "05a92b898a9a1158c4f8c083ad2a3a41a5f44f0ec70c63333f630d444f0132c5"
+      "sha256": "c001a9f0110d8bfe0ccb6ae70ade033ba43c53106a870ef4c21dab590f933f9a"
     },
     {
       "path": "production/wa-assessment-register.md",
-      "sha256": "93cbf3c1454d4c99dc42a6c91e71994b2280a5ebd6ec2530e919030f03a567c0"
+      "sha256": "5150b5d0f2e0d562504af78eac65fab92d2ed5de36f3096ee4f3ec1a087e7f17"
     },
     {
       "path": "production/wa-assessment-route.html",
-      "sha256": "fe665e0100ff643bed10ceaa39d5ed3406f5c66554b22d0ff16f92d76ba7565a"
+      "sha256": "e6120ae0c11c4f773735f17508a452008bbde05fbeaabfef5ea65b5481653e2a"
     },
     {
       "path": "production/wa-assessment-route.md",
-      "sha256": "3671f1c616739a4e251a54144926472ac217cb07d06ed7c9430b1e95e8fbcb54"
+      "sha256": "bc6b6d517e23d553b17ef531ffa8619ec1f8534e827059e730e52c21547aeb1d"
     },
     {
       "path": "production/walking-camera-20260911.md",
@@ -3723,9 +3739,9 @@
     "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced"
   },
   "readerReview": {
-    "gameCommit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+    "gameCommit": "7c5585127c1ef7a224022cf62055cd166e7a977d",
     "date": "20 December 2026",
-    "scope": "Exact source and scoped technical/reader review; independent learning and school deployment remain unverified",
+    "scope": "Current source/delta review including earned Studio technical release; current learning purposes, pending independent/spaced/teacher delivery checks and sector-use boundaries retained.",
     "plan": "production/markets-design.md",
     "alignmentReview": "production/current-check-map-20261220.json"
   },
@@ -3784,5 +3800,12 @@
     "status": "complete",
     "changedRuntime": false,
     "testRequirementsRelaxed": false
+  },
+  "closeout188": {
+    "status": "ready",
+    "gameCommit": "7c5585127c1ef7a224022cf62055cd166e7a977d",
+    "guardUnchanged": true,
+    "schoolPermissionGranted": false,
+    "learningDeliveryClaimed": false
   }
 }

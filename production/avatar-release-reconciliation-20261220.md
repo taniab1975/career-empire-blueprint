@@ -1,3 +1,7 @@
+## Live Avatar Studio · 20 December 2026
+
+Studio source 78c40b5 is published and technically verified; current CI/test-only source 7c55851 retains every runtime byte: all450served identities,5actual native Studio and12entry/camera cases pass. Genuine138/21exact-version receipts passed the unchanged guard; deployed camera and newer privacy/learning work are retained. Current DET/CEWA technical applicability and19design/learning criteria are reconciled. Actual school/CIO/backend, physical devices, real sign-in and learning-effect acceptance remain separate; no new learner/backend records. See avatar-studio-live-20261220.html for actual release evidence. Earlier dated candidate/hold notes below are history.
+
 ## Current successor ·20December2026
 
 The current21file Studio successor preserves the deployed27Novembercamera implementation and all14/16/20Decemberprivacy/auth/arcade work.467units,7current-camera,7nativeStudio/Portfolio,12entry/camera and3post-disclosure wardrobe cases pass within their stated scope. Current DET/CEWA and19learning/design criteria are reconciled for this technical delta. Institutional/CIO/list/school acceptance and independent/spaced learning evidence remain separate. Source/product publication and game deployment are independently verified steps. See blueprint-reconciliation-studio-20261220.html, studio-technical-implementation-20261220.html and studio-delta-applicability-20261220.html. Earlier held24file candidate is withdrawn history, not the release source.

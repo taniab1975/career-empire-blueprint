@@ -1,3 +1,7 @@
+## Live Avatar Studio · 20 December 2026
+
+Studio source 78c40b5 is published and technically verified; current CI/test-only source 7c55851 retains every runtime byte: all450served identities,5actual native Studio and12entry/camera cases pass. Genuine138/21exact-version receipts passed the unchanged guard; deployed camera and newer privacy/learning work are retained. Current DET/CEWA technical applicability and19design/learning criteria are reconciled. Actual school/CIO/backend, physical devices, real sign-in and learning-effect acceptance remain separate; no new learner/backend records. See avatar-studio-live-20261220.html for actual release evidence. Earlier dated candidate/hold notes below are history.
+
 ## Accepted ECC opening checkpoint — 12 October2026
 
 PR53 is live at46d63d4d55a24123d3a578e3d257f0625f462426; Pages38320903492 succeeded and Tania accepted the actual opening23:21UTC. See [current receipt and WIP limits](ecc-release-blueprint-20261012.md). Source/unit222 and startupgrassRetry passed; criticaljourneys4pass/2fail, broadnotrun. NaturalChapelwalking, Sprout500ms movement and reported missing Market/Admin access stay open. Older local/public-test/PR45/46 statements below are dated history; no complete teacher-program, whole-game or school/security acceptance follows.

@@ -1,3 +1,7 @@
+## Live Avatar Studio · 20 December 2026
+
+Studio source 78c40b5 is published and technically verified; current CI/test-only source 7c55851 retains every runtime byte: all450served identities,5actual native Studio and12entry/camera cases pass. Genuine138/21exact-version receipts passed the unchanged guard; deployed camera and newer privacy/learning work are retained. Current DET/CEWA technical applicability and19design/learning criteria are reconciled. Actual school/CIO/backend, physical devices, real sign-in and learning-effect acceptance remain separate; no new learner/backend records. See avatar-studio-live-20261220.html for actual release evidence. Earlier dated candidate/hold notes below are history.
+
 **Content first, textbook activities optional (Tania, 27 September 2026).** SCSA defines required coverage. Carolan anchors the depth and content cross-check; its activities, sequence and extra material are not compulsory. Career Empire should improve how that content is taught and applied. Replace poor activities with purposeful game teaching and checks of learning, preserving required depth. Supplement or replace source treatments with justified, credible, dated references rather than arbitrary resources. A page reference is a content reference, not a worksheet assignment. See the source-authority rule in the existing [coverage cross-check](year-map-coverage-20260925.md).
 
 ## Curriculum-to-source-to-game chain — 27 September 2026
