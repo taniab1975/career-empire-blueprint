@@ -40277,11 +40277,11 @@
           "title": "Avatar Studio browser patch live and verified",
           "source": "Tania requested full GitHub checks, safeguarded publication and live verification. CE-DISCUSSION-91136970-f037-449f-ad50-83f01703cc90",
           "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-          "status": "Live game confirmed, reader pending",
+          "status": "Live and verified",
           "rationale": "Record the published game and confirmed verification scope.",
           "implementation": "The verified PR follows release 188 and three technical reviews.",
           "testing": "All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live.",
-          "deployment": "Published game 6a737f8ebd2933b96d81cb783a3b2bee92955785",
+          "deployment": "Published game 6a737f8ebd2933b96d81cb783a3b2bee92955785 and verified reader 2edf593e5982a8f505c6aed989176203d2dc661b",
           "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements.",
           "evidence": [
             "docs/production/browser-live-192.md"
@@ -54666,11 +54666,11 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "033d60949e37682a5101cdd6f5cdd4fefab0c0b8324f0175154e0b5fea0a36a2",
+          "sha256": "610f85fef7d385ad565caa3ac18d7ea6f0d6ffca9b7d5329221453dfe2d5c47d",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/browser-live-192.md",
-          "method": "Reviewed current step, production phase, active milestone and closeout. All earlier material records preserved. Prior digest 1a52fb5e73730c84a31111b73eabbd3b68fd9c39d360a2fff954ae5854505b9c."
+          "method": "Reviewed current step, production phase, active milestone and closeout. All earlier material records preserved. Prior digest 033d60949e37682a5101cdd6f5cdd4fefab0c0b8324f0175154e0b5fea0a36a2."
         },
         {
           "path": "data/blueprint.ts",
@@ -120746,7 +120746,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Record the published game and confirmed verification scope.",
         "before": "The verified PR follows release 188 and three technical reviews.",
         "after": "All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live.",
@@ -120908,20 +120908,21 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Verify published reader checks and served identities.",
+            "disposition": "updated",
+            "action": "Published game 6a737f8ebd2933b96d81cb783a3b2bee92955785 and verified reader 2edf593e5982a8f505c6aed989176203d2dc661b",
             "records": [
               "CE-CHANGE-20261220-192"
             ],
             "owner": "Codex actual source, technical applicability and current-reader reviewer",
             "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
             "evidence": [
-              "docs/production/browser-live-192.md"
+              "docs/production/browser-live-192.md",
+              "https://taniab1975.github.io/career-empire-blueprint/production/browser-live-192.html"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-20",
-              "method": "Checked the exact PR and live file inventory against the published browser reviews. All 303 cases passed on PR 63 and on the merged game, with no skipped cases. The served manifest and all 450 assets matched. Five Studio checks, twelve entry and camera checks, three Places layouts and three EST video and Chapel visits passed live."
+              "method": "Exact eight served file hashes and ten actual reader cases at desktop and phone widths passed."
             },
             "nextAction": "Tania will trigger the waiting work separately. Preserve the current game and both sector requirements."
           },
