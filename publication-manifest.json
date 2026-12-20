@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T04:53:54.997Z",
+  "generatedAt": "2026-12-20T04:57:14.333Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "0d7bb78d7e9efc7a92e2e5d340b7d97c5338a03b2beb7dffd6d1980e9337101e",
+  "recordSha256": "08c038e74e1547ee0da8fe82bd5b375d40a9c6d6b57de745069c803d33da76a4",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -94,7 +94,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "0d7bb78d7e9efc7a92e2e5d340b7d97c5338a03b2beb7dffd6d1980e9337101e"
+      "sha256": "08c038e74e1547ee0da8fe82bd5b375d40a9c6d6b57de745069c803d33da76a4"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -3781,7 +3781,7 @@
     "testRequirementsRelaxed": false
   },
   "navigation187": {
-    "status": "ready",
+    "status": "complete",
     "changedRuntime": false,
     "testRequirementsRelaxed": false
   }

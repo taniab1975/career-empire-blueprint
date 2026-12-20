@@ -35015,11 +35015,11 @@
     "productionPlan": {
       "id": "CE-PLAN-01",
       "changeId": "CE-CHANGE-20260925-91",
-      "phase": "Finish live Studio CI compatibility and release closeout",
+      "phase": "Publish current navigation checks and finish Studio closeout",
       "activeMilestoneId": "CE-CONTINUITY-01",
       "objective": "Make the purpose, current design, implementation limits and next decisions understandable to a new colleague.",
       "now": "Current185check reconciliation followed by the bounded earned Studio successor. Preserve deployed864ccc83privacy, arcade learning and camera design; no whole-school or efficacy acceptance.",
-      "next": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
+      "next": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck.",
       "then": "Author and review core learning materials, purposeful application and appropriate evidence across the shared phases; align school pacing and assessment dates before setting lessons.",
       "later": "Implement the agreed connected course and verify classroom, accessibility, school and learner-evidence requirements separately.",
       "sequence": [
@@ -35347,32 +35347,32 @@
     },
     "currentStep": {
       "id": "CE-CONTINUITY-01",
-      "title": "Finish live Studio CI compatibility and release closeout",
+      "title": "Publish current navigation checks and finish Studio closeout",
       "status": "Live Studio verified; exact CI-only pin pending guarded publication",
       "owner": "Codex: reader and checks; Tania: design review; school: assessment decisions",
-      "href": "/production/avatar-studio-ci-runner-20261220.html",
+      "href": "/production/avatar-studio-navigation-checks-20261220.html",
       "actionLabel": "Review current reconciliation and successor",
       "decisionIds": [
         "V2-D02",
         "V2-D03",
         "V2-D18"
       ],
-      "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results.",
+      "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck.",
       "doneWhen": "Core materials and meaningful application/evidence are authored and reviewed against the exact curriculum and school assessment requirements. Blueprint publication, game integration, school permission and learner mastery have separate evidence.",
       "boundary": "Tania explicitly authorises current-check reconciliation and bounded Avatar Studio repair/publication. No institutional deployment, new backend/provider, real learner records or curriculum/asset expansion. No student trial or real-student use is authorised.",
-      "changeId": "CE-CHANGE-20261220-186"
+      "changeId": "CE-CHANGE-20261220-187"
     },
     "roadmap": [
       {
         "id": "CE-CONTINUITY-01",
         "horizon": "Now",
-        "title": "Finish live Studio CI compatibility and release closeout",
+        "title": "Publish current navigation checks and finish Studio closeout",
         "owner": "Codex: reader and checks; Tania: design review; school: assessment decisions",
         "status": "Currentpublic69aa78eguest/demo review recorded;Market/Notes/anonymousportfolio published;guidedopening/Careerstransition andteacher/hostedchecksdistinct.",
         "dependency": "Existing year map and 82-point source/teaching chain; all 13 Carolan chapters located; official 2027 baseline retained.; opening-plan-20261001.md and opening-review-evidence-20261001.md (draft review, not approved implementation); CE-CHANGE-20261110-133 preserves the 2027 baseline and separately records the effective-2026 candidate source.; Official2026v6/2027v7 EB-01/02/03 source parity verified10November;approved checkout protection installed and verified; hosted/classroom gates remain open.",
         "href": "/production/live-game-review-20261112.html",
         "doneWhen": "The current authored design and actual game receipt are readable, with draft provision and remaining checks explicitly distinguished; final publication independently verified.",
-        "nextAction": "Publish and independently verify exact CI review, obtain genuine one-file receipt, commit/push through original guard and inspect actual hosted CI results."
+        "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
       },
       {
         "id": "CE-ECHO-01",
@@ -40157,11 +40157,11 @@
           "title": "Reconcile dated navigation test expectations without reverting current game behavior",
           "source": "Current authorized release/check reconciliation; actual CI50580454745 six critical failures wait for pre-November13Chapel modal and pre-December7SundayMarkets label. Discussion CE-DISCUSSION-2a4f6867-8a94-40d0-b9e4-69d457b4ac97. Preserve newer runtime and all actual learning/privacy/journey assertions.",
           "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-          "status": "Current native qualification complete; exact publication pending",
+          "status": "Complete independently published current navigation source review",
           "rationale": "Make existing critical browser checks exercise current deployed entry behavior with unchanged substantive safeguards.",
           "implementation": "Eight test-only versions are qualified by10unique current native cases and14workflow policies. Later deployed behavior, preview isolation and ordinary-student restrictions retained; runtime unchanged.",
           "testing": "docs/production/avatar-studio-navigation-checks-20261220.md —10distinct current native cases and14workflow policies; unchanged runtime and retained student/review boundary.",
-          "deployment": "Live Studio78c40b5verified; test-only successor remains uncommitted/unpushed.",
+          "deployment": "Published exact CI-only runner source review cd75afaa93751a5a19fa6aa69b182b2adb575511 and independently verified source/current reader.",
           "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck.",
           "evidence": [
             "docs/production/avatar-studio-navigation-checks-20261220.md"
@@ -54496,7 +54496,7 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "7fba336b552ef4e2bfddec8f4f1f12935d58741bc7fc8a14b61401ecb9af8419",
+          "sha256": "5baa0dcf52966028a15abf5c069c79c064ed27b86f4fb2b571b16f0022b1ff82",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
@@ -54748,7 +54748,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
-          "method": "Parsed current structured source; review bounded changes against dated reader/evidence, preserving original IDs/data and pending states. No source availability treated as product acceptance."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "scripts/project-guard.mjs",
@@ -55164,7 +55164,7 @@
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
-          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
+          "method": "Exact unchanged reviewed version reused; existing source proof retained."
         }
       ]
     },
@@ -118251,7 +118251,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Make existing critical browser checks exercise current deployed entry behavior with unchanged substantive safeguards.",
         "before": "Old exact labels/modal action strand the helper even after current walking entry; no current six-journey passing evidence.",
         "after": "Eight test-only versions are qualified by10unique current native cases and14workflow policies. Later deployed behavior, preview isolation and ordinary-student restrictions retained; runtime unchanged.",
@@ -118443,20 +118443,21 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Verify publication against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "disposition": "updated",
+            "action": "Published exact CI-only runner source review cd75afaa93751a5a19fa6aa69b182b2adb575511 and independently verified source/current reader.",
             "records": [
               "CE-CHANGE-20261220-187"
             ],
             "owner": "Codex actual source, technical applicability and current-reader reviewer",
             "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
             "evidence": [
-              "docs/production/avatar-studio-navigation-checks-20261220.md"
+              "https://taniab1975.github.io/career-empire-blueprint/production/avatar-studio-navigation-checks-20261220.html",
+              "https://github.com/taniab1975/career-empire-blueprint/commit/cd75afaa93751a5a19fa6aa69b182b2adb575511"
             ],
             "verification": {
-              "result": "pending",
-              "date": "",
-              "method": "Exact public report/current-reader proof remains pending."
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Four actual served hashes and six actual current/archive/document reader cases at1280/390match this exact review. Both-sector approvals remain unverified; no runtime/test requirement changed."
             },
             "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
           },
@@ -118557,7 +118558,7 @@
           },
           {
             "surface": "teacher",
-            "disposition": "updated",
+            "disposition": "checked-unchanged",
             "action": "Verify teacher against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
             "records": [
               "CE-CHANGE-20261220-187"
@@ -118595,7 +118596,7 @@
           },
           {
             "surface": "media",
-            "disposition": "updated",
+            "disposition": "checked-unchanged",
             "action": "Verify media against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
             "records": [
               "CE-CHANGE-20261220-187"
@@ -118614,7 +118615,7 @@
           },
           {
             "surface": "assets",
-            "disposition": "updated",
+            "disposition": "checked-unchanged",
             "action": "Verify assets against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
             "records": [
               "CE-CHANGE-20261220-187"
@@ -118652,7 +118653,7 @@
           },
           {
             "surface": "buildings",
-            "disposition": "updated",
+            "disposition": "checked-unchanged",
             "action": "Verify buildings against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
             "records": [
               "CE-CHANGE-20261220-187"
@@ -118671,7 +118672,7 @@
           },
           {
             "surface": "avatars",
-            "disposition": "updated",
+            "disposition": "checked-unchanged",
             "action": "Verify avatars against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
             "records": [
               "CE-CHANGE-20261220-187"
@@ -118690,7 +118691,7 @@
           },
           {
             "surface": "world",
-            "disposition": "updated",
+            "disposition": "checked-unchanged",
             "action": "Verify world against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
             "records": [
               "CE-CHANGE-20261220-187"
