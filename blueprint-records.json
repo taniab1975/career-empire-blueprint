@@ -35305,7 +35305,7 @@
         "title": "School Deployment, Security & Privacy Readiness — WA assessment first",
         "statusSource": "data/wa-assessment-readiness.json; derived by lib/wa-assessment-readiness.mjs; optional ST4S reference remains data/st4s-readiness.json",
         "next": "Prepare evidenced WA questionnaire responses; retain authentication/isolation remediation and Supabase verification.",
-        "boundary": "Latest Tania direction: WA questionnaire is the new baseline; CEWA deferred. ST4S is reference/optional, with no automatic national prerequisites or cleared controls."
+        "boundary": "Current184direction: consider both DET/WA Department and CEWA requirements, map applicability to the actual changed scope, preserve newer approved work and separate sector acceptance/school permission. National ST4S remains optional/reference; no automatic institutional recertification for an unchanged technical feature."
       },
       "yearPlanning": {
         "changeId": "CE-CHANGE-20260925-90",
@@ -40113,7 +40113,7 @@
         "Name bounded scope, owner, dependencies, acceptance checks and record the discussion before work.",
         "Identify change type(s), before/after, affected record IDs and the required surface checklist before editing.",
         "Screen every change against all ST4S triggers in data/st4s-readiness.json; answer its data/location/access/provider/lifecycle/security/safety/tier/evidence questions and record securityPrivacyImpact before implementation.",
-        "Primary school-assessment route is the WA Department questionnaire under record73; CEWA is deferred. Read wa-assessment-route.md and wa-assessment-readiness.json. Reuse ST4S controls, but do not require national submission or equate ST4S report conversion with unconditional school approval."
+        "Read current DET and CEWA scope under184. Verify policy/learning/design source versions and later approved decisions before applying an inherited check. Sector acceptance remains separate; national ST4S is optional/reference."
       ],
       "sessionClose": [
         "Append material-change record; preserve the superseded record and rationale.",
@@ -48484,15 +48484,25 @@
         "backlogIds": [
           "CE-RETRO-13"
         ],
-        "nextAction": "Record actual ages, roles and school scope; CEWA is deferred.",
+        "nextAction": "Record actual ages, roles and school deployment scope for both DET and CEWA; confirm policy applicability and separate sector permissions.",
         "audit": {
           "status": "Partially evidenced",
-          "position": "School students and teachers are the intended audience; current review targets WA public-school assessment.",
-          "action": "Record actual ages, roles and school scope; CEWA is deferred.",
+          "position": "School students and teachers are the intended audience. Current review scope includes both WA Department and CEWA requirements; neither sector acceptance is established.",
+          "action": "Record actual ages, roles and school deployment scope for both DET and CEWA; confirm policy applicability and separate sector permissions.",
           "retain": "Approved audience and rollout scope.",
-          "asOf": "2026-09-24",
-          "basis": "Questionnaire Questionnaire!D21; retained 17 September source audit/region evidence; current supplied email and project direction. Current deployment not revalidated."
-        }
+          "asOf": "2026-12-20",
+          "basis": "Tania20Decemberboth-sector direction under184; original24Septemberaudit retained in auditHistory; implementation/security approval not inferred."
+        },
+        "auditHistory": [
+          {
+            "status": "Partially evidenced",
+            "position": "School students and teachers are the intended audience; current review targets WA public-school assessment.",
+            "action": "Record actual ages, roles and school scope; CEWA is deferred.",
+            "retain": "Approved audience and rollout scope.",
+            "asOf": "2026-09-24",
+            "basis": "Questionnaire Questionnaire!D21; retained 17 September source audit/region evidence; current supplied email and project direction. Current deployment not revalidated."
+          }
+        ]
       },
       {
         "id": "COM17",
@@ -50836,6 +50846,14 @@
         "report": null,
         "conditionsComplete": false,
         "schoolPilotApproval": null
+      },
+      {
+        "sector": "CEWA Catholic schools",
+        "status": "UNVERIFIED",
+        "outcome": null,
+        "report": null,
+        "conditionsComplete": false,
+        "schoolPilotApproval": null
       }
     ],
     "pilotSafetyControlIds": [
@@ -50868,12 +50886,10 @@
       "Submission is not assessment completion, catalogue listing or school permission.",
       "ST4S report conversion is not automatic unconditional WA approval.",
       "No personal data, credentials or completed declaration are included in this register.",
-      "CEWA is deferred and has no current status or gate."
+      "Both DET and CEWA requirements are in current review scope under184. Sector acceptance, evidence applicability and school permission are separate; neither sector outcome implies the other. Complete CEWA source coverage remains pending."
     ],
     "serviceScope": null,
-    "deferredScopes": [
-      "CEWA: explicitly deferred by Tania on 17 September; not a current gate or task."
-    ],
+    "deferredScopes": [],
     "assuranceRequirements": {
       "decisionReceipt": null,
       "requirements": [],
@@ -54023,7 +54039,7 @@
         "id": "security",
         "title": "School security, privacy & WA assessment readiness",
         "href": "/production/wa-assessment-route.html",
-        "requiredUpdate": "Screen every trigger against WA questionnaire IDs; distinguish verified answers from implementation controls; update Department and school permissions, evidence and critical remediation. ST4S remains reference; CEWA deferred.",
+        "requiredUpdate": "Screen each actual delta against current DET and CEWA requirements and applicable WA question IDs; distinguish answers, verified implementation, sector acceptance and school permissions. Record the governing source/version and later superseding decisions before changing code to satisfy an inherited check. Preserve newer safeguards; national ST4S is reference/optional, not an automatic submission gate.",
         "sourceFiles": [
           "data/st4s-readiness.json",
           "lib/st4s-readiness.mjs",

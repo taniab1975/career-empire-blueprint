@@ -26,6 +26,12 @@ The current public programme contains D01-D05purposeful digital-learning and A01
 
 A real current-public check run failed on the recorded index.html hash; independent comparison also finds mismatches for markets-design.md and blueprint-entry.js. Its programmeReview names game5bb4aa1, while current main is864ccc83. These are currency/review discrepancies to investigate; do not substitute new hashes or advance the reviewed game version without reviewing the actual source/lesson delta. No all-checks-current or whole-programme acceptance is claimed.
 
+## Current instruction and validator repairs
+
+The current continuation prompt, security dashboard and security-surface workflow text contained hard-coded CEWA deferral. The WA validator also required exactly one sector, WA public schools. These current sources now use the declared DET+CEWA scope; the validator requires one status record per declared sector, rejecting omissions/duplicates. CEWA has its own UNVERIFIED status and never inherits a DET assessment receipt. Current task/continuation context and the audience action are updated; historical decisions/audits are retained separately. The source repairs are local until the full application is rebuilt/reviewed; scoped public policy/status documents and records are updated separately. No control acceptance is fabricated.
+
+Thirty focused security/WA/guard tests pass, including missing-sector rejection and a DET receipt not granting CEWA acceptance. This does not establish that every policy/learning/design check has been reconciled.
+
 ## Immediate corrections and safeguards
 
 - The 24-file candidate and publisher are held for supersession audit. Its 466 unit passes remain a historical test result, not qualified release acceptance. The claim that both camera failures were definitively fixed is withdrawn pending current-design reconciliation. The candidate patch is preserved for review; live camera/game/backend are unchanged.
