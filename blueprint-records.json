@@ -40302,11 +40302,11 @@
           "date": "2026-12-20",
           "owner": "Codex Festival technical reviewer",
           "source": "Tania requested publication of the 21 Festival versions and verification of the live arcade.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "Existing Studio and Juniper practice without the shared Passport.",
           "implementation": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
           "testing": "475 unit tests, six simulated game journeys, 459 asset hashes and 119 modules passed. Chrome passed 13 Market and Studio cases and 12 entry and camera checks. Keyboard and touch opened five solo routes at 1280, 1366 and 390 pixels. Repeated stamps survived reload without duplication. Separate synthetic profiles and clearing browser storage were checked at each width.",
-          "deployment": "Publish the scoped review and compare served bytes.",
+          "deployment": "Verified the served review at cb4c290b7d36d38aa416c4be9046f506b33898c2",
           "nextAction": "Use guarded release receipts, run hosted checks and verify the live game.",
           "evidence": [
             "docs/production/festival-193.md"
@@ -121240,7 +121240,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
         "before": "Existing Studio and Juniper practice without the shared Passport.",
         "after": "Review of 21 Festival file versions against game 6a737f8. Stamps support voluntary initiative practice. Optional glasses, colours and the dragon print reuse existing artwork and leave wages and assessment separate.",
@@ -121669,8 +121669,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish the scoped review and compare served bytes.",
+            "disposition": "updated",
+            "action": "Verified the served review at cb4c290b7d36d38aa416c4be9046f506b33898c2",
             "records": [
               "CE-CHANGE-20261220-193"
             ],
@@ -121680,9 +121680,9 @@
               "docs/production/festival-193.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-20",
-              "method": "Publish the scoped review and compare served bytes."
+              "method": "Verified the served review at cb4c290b7d36d38aa416c4be9046f506b33898c2"
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
