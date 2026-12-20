@@ -1,3 +1,8 @@
+
+
+## Current earned wardrobe review —20December2026
+
+[Reviewed Studio candidate and verification limits](avatar-studio-source-review-20261220.html). Fresh Antonio, eight choices after exploration and earned cosmetic Dress ups are reviewed; game publication and live verification are separate. Historical29Septembermaterial below is retained with its original scope.
 # Avatar Studio visual quality upgrade — 29 September 2026
 
 CE-CHANGE-20260929-99. Implemented locally on `feat/avatar-quality-20260929`, based on the verified PR42 merge `04ee10c`. Current candidate is at `/Users/tania.byrnes/Documents/Codex/2026-09-29/referenced-chatgpt-conversation-this-is-an/work/avatar-quality`. Separate opening-recovery gameplay remains untouched. This is a local visual candidate, not a deployment or Tania appearance acceptance.

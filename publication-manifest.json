@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-11-20T03:45:38.133612+00:00",
+  "generatedAt": "2026-12-20T02:39:12.491Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "fd186902ca48226adcb0cdc0841bd082106e9c80c6e3ddfe37be19422931d5ab",
+  "recordSha256": "15704da8198b6f6b20c1a8fd424e736c99e273bc42d501bcd5ea2cbeee2fc50d",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -13,12 +13,12 @@
       "sha256": "62773d53285d662fa66a5851e496b777270f50516d9e4c828d8ae7d34d551243"
     },
     {
-      "path": "assets/curriculum-planner-CW-YCKb7.js",
-      "sha256": "7764b224c9edd98f18d309fcfcb41b87673c3d80a51dc6664ca8a77d9fc1204a"
-    },
-    {
       "path": "assets/curriculum-planner-CaXpHcay.js",
       "sha256": "1b7e9d9677e4a0936bf5c5a179e0b8ed95813da177871f7a38e48b877f3a9ce3"
+    },
+    {
+      "path": "assets/curriculum-planner-CW-YCKb7.js",
+      "sha256": "7764b224c9edd98f18d309fcfcb41b87673c3d80a51dc6664ca8a77d9fc1204a"
     },
     {
       "path": "assets/curriculum-planner-DVZiHVvL.js",
@@ -65,16 +65,16 @@
       "sha256": "9357914ec70afec17a97308b8c38a002720faa1b0614846a094a47ac43be9118"
     },
     {
-      "path": "assets/index-mTos3HB-.js",
-      "sha256": "386c8ab4ba2a34de4cdbe90f958aedebe0720ed4fe1de78c9c53d5e54469a9a1"
-    },
-    {
       "path": "assets/index-market-entry-2ee6493a1064.js",
       "sha256": "2ee6493a1064a2b0276f76a588334f064a019b65f92cdae91637b02f25aa02bc"
     },
     {
       "path": "assets/index-market-flow-8cd84fa54223.js",
       "sha256": "8cd84fa542239c5d212a2c23a335e5398314c927f321a73df187ddcf53c97deb"
+    },
+    {
+      "path": "assets/index-mTos3HB-.js",
+      "sha256": "386c8ab4ba2a34de4cdbe90f958aedebe0720ed4fe1de78c9c53d5e54469a9a1"
     },
     {
       "path": "assets/index-phase-access-58c559ab1c.js",
@@ -86,7 +86,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "fd186902ca48226adcb0cdc0841bd082106e9c80c6e3ddfe37be19422931d5ab"
+      "sha256": "15704da8198b6f6b20c1a8fd424e736c99e273bc42d501bcd5ea2cbeee2fc50d"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -209,10 +209,6 @@
       "sha256": "3335bb60b76d9b903e7fd5b3821e710130556bf8750eec7b946179bb112728bd"
     },
     {
-      "path": "evidence/avatar-campus-kit-20260910/README.md",
-      "sha256": "945de85a0ff382921bd5f6c22f809282e1a69e3f315e2b74df1b044774bb6bb8"
-    },
-    {
       "path": "evidence/avatar-campus-kit-20260910/campus-kit-v0.1.zip",
       "sha256": "6d1c7931b73234a53ca88fda0551734b99f9caa85ff7f41a591f5ca0036a3a05"
     },
@@ -309,16 +305,20 @@
       "sha256": "01ec8bffb5cf7c37b19096e0190071be5cf7e1723846b80ed08beff94712c309"
     },
     {
-      "path": "evidence/avatar-campus-kit-20260910/layout-D.png",
-      "sha256": "f446f2ce76c0713512c060c2fe331277807334b8b2ffd700fb9766ab745b0fbe"
-    },
-    {
       "path": "evidence/avatar-campus-kit-20260910/layout-check.json",
       "sha256": "822db34b3f0eb93a8296b00eac49bb7385f429b30c5f7ba72db8fc03a4c95c4a"
     },
     {
+      "path": "evidence/avatar-campus-kit-20260910/layout-D.png",
+      "sha256": "f446f2ce76c0713512c060c2fe331277807334b8b2ffd700fb9766ab745b0fbe"
+    },
+    {
       "path": "evidence/avatar-campus-kit-20260910/layout-prototype.glb",
       "sha256": "1a6e8803e5949919396adf13b82c301af62184aaddd54076e83dbe29d273c631"
+    },
+    {
+      "path": "evidence/avatar-campus-kit-20260910/README.md",
+      "sha256": "945de85a0ff382921bd5f6c22f809282e1a69e3f315e2b74df1b044774bb6bb8"
     },
     {
       "path": "evidence/avatar-campus-kit-20260910/stats.json",
@@ -337,6 +337,10 @@
       "sha256": "4171a8c79be586084ec8bd5ca81a7eb5f4208976525ae85b9c7d36b7519fd464"
     },
     {
+      "path": "evidence/avatar-campus-kit-20260910/textures/paving-original.png",
+      "sha256": "73e9c90b16d616068a5bbc8394f3fa6828b129275ac6f5e7fe69ce7a2b524508"
+    },
+    {
       "path": "evidence/avatar-campus-kit-20260910/textures/Warm-limestone-basecolor.png",
       "sha256": "4d90a7d0781d8038eea5c24feef06e045cd1da322ce2401b123434f1aa83d22a"
     },
@@ -347,10 +351,6 @@
     {
       "path": "evidence/avatar-campus-kit-20260910/textures/Warm-limestone-roughness.png",
       "sha256": "6c0acadaf607a336c939d604033856d9a40cb55067c773c0b65996bd8fb33d80"
-    },
-    {
-      "path": "evidence/avatar-campus-kit-20260910/textures/paving-original.png",
-      "sha256": "73e9c90b16d616068a5bbc8394f3fa6828b129275ac6f5e7fe69ce7a2b524508"
     },
     {
       "path": "evidence/avatar-campus-kit-20260910/validation.json",
@@ -403,6 +403,18 @@
     {
       "path": "evidence/avatar-quality-20260929/production-proof/scrub-before-Idle.png",
       "sha256": "261bf1a808c283c1f0949598ef48dd268d49e123812bf33f59b86ec554fc0bad"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/wardrobe-1280.png",
+      "sha256": "17d886fe995e0e9e748cc1f09685cfc2e5f1b5ba620f383ebe6572bde6277da4"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/wardrobe-1366.png",
+      "sha256": "dca529f95606ade1e2bd8c2b1e01f28d13e4e1a530eb03abd2d80322920dfdb4"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/wardrobe-390.png",
+      "sha256": "97fbc061598de1466eee1fa0156800602b434e0c89bbd0020d8622dd331679ed"
     },
     {
       "path": "evidence/batch-01-20260910/batch-spec.json",
@@ -917,20 +929,20 @@
       "sha256": "e07115eebd10a767d2f60849fa83299a1c9af48b1c233128b86bbdcff527a3a2"
     },
     {
-      "path": "evidence/ecc-hero-20260913/rebuild/ECC-courtyard-rebuild-review.html",
-      "sha256": "0dd758103e5671632306f5fba31b607c490dd42cf36dd395fee2843539055e14"
-    },
-    {
-      "path": "evidence/ecc-hero-20260913/rebuild/ECC-courtyard-rebuild-review.md",
-      "sha256": "f6a9a98e753195e6a5d4efd7677458a7dc00fc2b4920d05e2768aa993a13cd5f"
-    },
-    {
       "path": "evidence/ecc-hero-20260913/rebuild/ecc-approved-triptych.png",
       "sha256": "56c33b5b01c72591f250cc8c82b4d72412cfbdec49e90b1ea508bb20b1818383"
     },
     {
       "path": "evidence/ecc-hero-20260913/rebuild/ecc-chapel-source.png",
       "sha256": "920ffad8be0c46c3a6e1967e8d7c84331dab1c41c4443df68236150c7ad52b3d"
+    },
+    {
+      "path": "evidence/ecc-hero-20260913/rebuild/ECC-courtyard-rebuild-review.html",
+      "sha256": "0dd758103e5671632306f5fba31b607c490dd42cf36dd395fee2843539055e14"
+    },
+    {
+      "path": "evidence/ecc-hero-20260913/rebuild/ECC-courtyard-rebuild-review.md",
+      "sha256": "f6a9a98e753195e6a5d4efd7677458a7dc00fc2b4920d05e2768aa993a13cd5f"
     },
     {
       "path": "evidence/ecc-hero-20260913/rebuild/ecc-rebuild-after.png",
@@ -1041,10 +1053,6 @@
       "sha256": "3c75a26dbac4ac4fe465ebdee58fff30f480955a06778a0c4b524f4b237eee8d"
     },
     {
-      "path": "evidence/echo-20260925/Echo-review.glb",
-      "sha256": "d0ca6bab3249468eabba32c3858044cab0c3e046f3e5671037e35c68635bc8e1"
-    },
-    {
       "path": "evidence/echo-20260925/echo-arrival-desktop.png",
       "sha256": "0483da2fbc00a589b49cccf13cd2d292e94bd10daf6909d20c01747b9fc9d716"
     },
@@ -1083,6 +1091,10 @@
     {
       "path": "evidence/echo-20260925/echo-resources-desktop.png",
       "sha256": "c764a8491fb685db92cc88e2898aeb0efeb590a51e41e6ff1555d2c733f34a7c"
+    },
+    {
+      "path": "evidence/echo-20260925/Echo-review.glb",
+      "sha256": "d0ca6bab3249468eabba32c3858044cab0c3e046f3e5671037e35c68635bc8e1"
     },
     {
       "path": "evidence/echo-20260925/echo-sharp-entry.png",
@@ -2237,16 +2249,16 @@
       "sha256": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e"
     },
     {
-      "path": "playable-3d/vendor/rapier/rapier.mjs",
-      "sha256": "1ade6875c663c1398f490d4fa67837386b2d7e0aad45fe54e9b7af52b8198a49"
+      "path": "playable-3d/vendor/rapier/rapier_wasm3d_bg.wasm",
+      "sha256": "c8cf07035996629dbf6156c82fec836ddc1c6cff78cf6afde726c30585da2bfd"
     },
     {
       "path": "playable-3d/vendor/rapier/rapier_wasm3d.js",
       "sha256": "6e15d8a85f96c3d80e9eb0fd5d9e78d15e3c3a70a3088a39a685117d5ffb1730"
     },
     {
-      "path": "playable-3d/vendor/rapier/rapier_wasm3d_bg.wasm",
-      "sha256": "c8cf07035996629dbf6156c82fec836ddc1c6cff78cf6afde726c30585da2bfd"
+      "path": "playable-3d/vendor/rapier/rapier.mjs",
+      "sha256": "1ade6875c663c1398f490d4fa67837386b2d7e0aad45fe54e9b7af52b8198a49"
     },
     {
       "path": "playable-3d/vendor/three/build/three.core.js",
@@ -2354,11 +2366,19 @@
     },
     {
       "path": "production/avatar-quality-20260929.html",
-      "sha256": "da9c084585eb4b9035cdbb3e970af9a273023d3fd3909fad48ca779cac9fd6ac"
+      "sha256": "14a10073a4319b3c44ed2a5a4d4f5637b3148de198cb7dcc3c498b1ec0dae704"
     },
     {
       "path": "production/avatar-quality-20260929.md",
-      "sha256": "846a683957c8e2c5cfa0e5a176b1a1663828c7f0723d3a22e5f899033fdf3612"
+      "sha256": "ef2e868a67b717290648f77e90a917991c0628f8be9ec041276fae0b790a8966"
+    },
+    {
+      "path": "production/avatar-studio-source-review-20261220.html",
+      "sha256": "af8616f08cb7218133aacceb0fc2db37d1ec3ac317d6d2ee0fd2bc80331550b7"
+    },
+    {
+      "path": "production/avatar-studio-source-review-20261220.md",
+      "sha256": "f60e9c93ba4d2d5b25b7d28d2fd79978cd34e50efd693eb335490f50a6f4d3fd"
     },
     {
       "path": "production/avatar-workflow-research-20260912.md",
@@ -2375,6 +2395,14 @@
     {
       "path": "production/blueprint-connections-audit-20260924.md",
       "sha256": "76dcdf2b308f3ede13525fb7b5c2721757b05063d9bed183791572c683d3c3a0"
+    },
+    {
+      "path": "production/blueprint-entry.css",
+      "sha256": "d1e1db265e085534b6ce13b2686da29b6d90d94c04bbd5ec80a67137b87f3d38"
+    },
+    {
+      "path": "production/blueprint-entry.js",
+      "sha256": "d18a21699578503ece36ebc67b9461257023a174f034ed5fffa378f64d079413"
     },
     {
       "path": "production/blueprint-publication-20261012.html",
@@ -2461,6 +2489,10 @@
       "sha256": "eedbf508fd0584673e26fd6dbd7174703df675dc69cc5655464a49333d8997af"
     },
     {
+      "path": "production/check-programme.mjs",
+      "sha256": "43c2a3b9923e00b038000dd22c5be0f9626f08582ffe1e5f814a2fafae2970bf"
+    },
+    {
       "path": "production/checkpoint-20260912.md",
       "sha256": "fe9b39bf9b7a23c2e610806169d471057f327ee05129c790a9480805f73230b9"
     },
@@ -2515,6 +2547,10 @@
     {
       "path": "production/curriculum-labels-orientation-20261014.md",
       "sha256": "922bd6db3599c86f65167a3206f154c8a8f4b8ce1cc74ac9559cdcf355924a2d"
+    },
+    {
+      "path": "production/day.jpg",
+      "sha256": "b9b20268b03c43bb70ffad7c6ac7e456cf233de08dbee72404810a9eebe129ec"
     },
     {
       "path": "production/discovery-opening-20261004.html",
@@ -2757,12 +2793,20 @@
       "sha256": "4d28c9ee04359838a21f783accc747ae8ec4e9ce77645eac9663ef5499a4301b"
     },
     {
+      "path": "production/market-foundations-20261214.js",
+      "sha256": "e3e6a5abc62e18d80a84a9b15405d7e718c8170be26c8798cad639aa2c307d4a"
+    },
+    {
       "path": "production/market-storyboard-20261024.html",
       "sha256": "f986b307af7a6da3d9c3c3efe73f7d1ebb809c63b1e0eec45a8d41b53e193497"
     },
     {
       "path": "production/market-storyboard-20261024.md",
       "sha256": "510e62148092a9a53227e3d13d3aa75e3e39ded57ee4224a683e7dc87ba5b25a"
+    },
+    {
+      "path": "production/markets-design.md",
+      "sha256": "0fb1ca03309aa95926095bf169a228f78692b4713b731f5fad4b79a83166c538"
     },
     {
       "path": "production/markets-entrance-initiative-20261111.html",
@@ -2811,6 +2855,10 @@
     {
       "path": "production/night-markets-portfolio-source-review-20261120.md",
       "sha256": "b98c51aad5195047407ca5cda5bed4862bf935e1ec802b0ae85949d1ecc40588"
+    },
+    {
+      "path": "production/night.jpg",
+      "sha256": "5a7550f9b82f8703cb66b3dd8eea467df01e32bc55170109fc538803402b5722"
     },
     {
       "path": "production/opening-plan-20261001.html",
@@ -2903,6 +2951,14 @@
     {
       "path": "production/portfolio-privacy-implementation-20261113.md",
       "sha256": "5492d384ddbf153c97ef3801ab711aa103ea8be0ae4e4f4b811656517ce86616"
+    },
+    {
+      "path": "production/present.css",
+      "sha256": "94487d353dca7eb39a8d8b77e5d43469f24dd3fe3e875138ccba8670b693ae3c"
+    },
+    {
+      "path": "production/present.mjs",
+      "sha256": "16e1ba6b25ab2d43f9abbaade3893e33ad037de844b45970f1b1a7de58b80e55"
     },
     {
       "path": "production/production-plan.md",
@@ -3491,42 +3547,6 @@
     {
       "path": "st4s-readiness.json",
       "sha256": "df5bb43a92dc8238effc4707e18603b3b12619ef8e01496dc2aef2cba36be317"
-    },
-    {
-      "path": "production/market-foundations-20261214.js",
-      "sha256": "e3e6a5abc62e18d80a84a9b15405d7e718c8170be26c8798cad639aa2c307d4a"
-    },
-    {
-      "path": "production/markets-design.md",
-      "sha256": "0fb1ca03309aa95926095bf169a228f78692b4713b731f5fad4b79a83166c538"
-    },
-    {
-      "path": "production/blueprint-entry.js",
-      "sha256": "d18a21699578503ece36ebc67b9461257023a174f034ed5fffa378f64d079413"
-    },
-    {
-      "path": "production/blueprint-entry.css",
-      "sha256": "d1e1db265e085534b6ce13b2686da29b6d90d94c04bbd5ec80a67137b87f3d38"
-    },
-    {
-      "path": "production/check-programme.mjs",
-      "sha256": "43c2a3b9923e00b038000dd22c5be0f9626f08582ffe1e5f814a2fafae2970bf"
-    },
-    {
-      "path": "production/present.mjs",
-      "sha256": "16e1ba6b25ab2d43f9abbaade3893e33ad037de844b45970f1b1a7de58b80e55"
-    },
-    {
-      "path": "production/present.css",
-      "sha256": "94487d353dca7eb39a8d8b77e5d43469f24dd3fe3e875138ccba8670b693ae3c"
-    },
-    {
-      "path": "production/day.jpg",
-      "sha256": "b9b20268b03c43bb70ffad7c6ac7e456cf233de08dbee72404810a9eebe129ec"
-    },
-    {
-      "path": "production/night.jpg",
-      "sha256": "5a7550f9b82f8703cb66b3dd8eea467df01e32bc55170109fc538803402b5722"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",
@@ -3629,5 +3649,13 @@
     ],
     "scope": "Authored reader navigation, Initiative classroom sequence and projector brief. Retain alongside programme review when regenerating. No gameplay, student records or review statuses changed.",
     "presentation": "Students reflect on their classroom challenge and explore five examples before meeting Mara and entering the Night Markets on slide five."
+  },
+  "sourceReview181": {
+    "changeId": "CE-CHANGE-20261220-181",
+    "status": "ready-for-publication",
+    "pathCount": 18,
+    "baseCommit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+    "reader": "production/avatar-studio-source-review-20261220.html",
+    "gamePublished": false
   }
 }
