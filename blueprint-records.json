@@ -40042,13 +40042,14 @@
           "domain": "Existing game source review and guarded Avatar Studio release",
           "source": "Tania20December2026: Resolve the138review gaps and two camera failures without weakening safeguards, then publish Avatar Studio and verify it live.",
           "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-          "status": "Blocked product release; local technical evidence recorded",
-          "rationale": "Review every inherited missing version and its actual reader/security/visual implications before issuing genuine receipts.",
+          "status": "Held for current-authority/check-supersession audit184",
+          "rationale": "Review every inherited missing version and its actual reader/security/visual implications before issuing genuine receipts. Access/evidence clarification records discussion CE-DISCUSSION-b333dcc1-1106-4e3c-a606-474324e0b03f:138file-coverage gaps,32scoped questions (Studio17subset), correct project identified in both main and Archon configuration; no blanket institutional-certification demand.",
           "dependencies": [],
           "evidence": [
-            "docs/production/avatar-release-reconciliation-20261220.md"
+            "docs/production/avatar-release-reconciliation-20261220.md",
+            "docs/production/avatar-studio-access-evidence-20261220.md"
           ],
-          "nextAction": "Validate actual scoped WA implementation/applicability evidence and security approval for product changes182/183; publish completed exact-version product reviews, obtain genuine receipts, then run the unchanged guarded release and independent live verification. Do not use reporting-only classification, reset baselines or waive camera assertions.",
+          "nextAction": "Supersession audit184first: preserve later privacy/learning/camera work, reconcile current DET plus CEWA requirements and scoped checks, then qualify a successor release. No blanket evidence checklist or older-default camera rollback.",
           "supersededRecord": null,
           "designApproval": "Tania explicitly authorises these prerequisite repairs and publication with existing safeguards retained.",
           "implementation": "All138source bodies match public bytes;59assets structurally valid and10staff manifest identities match. Individual purpose/limits register prepared; required deployed security controls remain unverified.",
@@ -40063,21 +40064,46 @@
           "domain": "Existing game source review and guarded Avatar Studio release",
           "source": "Tania20December2026: Resolve the138review gaps and two camera failures without weakening safeguards, then publish Avatar Studio and verify it live.",
           "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-          "status": "Blocked product release; local technical evidence recorded",
-          "rationale": "Fix the two camera failures against recorded pose and radius requirements, retain every assertion, and publish the verified combined Studio release.",
+          "status": "Held for current-authority/check-supersession audit184",
+          "rationale": "Fix the two camera failures against recorded pose and radius requirements, retain every assertion, and publish the verified combined Studio release. Access/evidence clarification records discussion CE-DISCUSSION-b333dcc1-1106-4e3c-a606-474324e0b03f:138file-coverage gaps,32scoped questions (Studio17subset), correct project identified in both main and Archon configuration; no blanket institutional-certification demand.",
           "dependencies": [
             "CE-CHANGE-20261220-182"
           ],
           "evidence": [
-            "docs/production/avatar-release-reconciliation-20261220.md"
+            "docs/production/avatar-release-reconciliation-20261220.md",
+            "docs/production/avatar-studio-access-evidence-20261220.md"
           ],
-          "nextAction": "Validate actual scoped WA implementation/applicability evidence and security approval for product changes182/183; publish completed exact-version product reviews, obtain genuine receipts, then run the unchanged guarded release and independent live verification. Do not use reporting-only classification, reset baselines or waive camera assertions.",
+          "nextAction": "Supersession audit184first: preserve later privacy/learning/camera work, reconcile current DET plus CEWA requirements and scoped checks, then qualify a successor release. No blanket evidence checklist or older-default camera rollback.",
           "supersededRecord": null,
           "designApproval": "Tania explicitly authorises these prerequisite repairs and publication with existing safeguards retained.",
           "implementation": "Actual camera implementation repaired, original assertions unchanged;466units and focused native regressions pass. Exact24file earned Studio candidate is staged, not deployed.",
           "deployment": "No game receipt, commit, push or deployment. Public reader update reports blocked status only.",
           "testing": "466units/101files and original6camera cases pass;450staged exact asset hashes/118imports pass. Seven native Studio/Portfolio plus8entry/4both-seat camera checks pass.138actual served source bodies and59asset structures match.112roundtrips/16x6rig samples pass. Existing UNVERIFIED WA evidence is not promoted to implementation acceptance.",
           "taniaAcceptance": "Release authorised; no visual, physical-device, classroom or institutional acceptance inferred."
+        },
+        {
+          "id": "CE-CHANGE-20261220-184",
+          "date": "2026-12-20",
+          "title": "Keep Blueprint checks aligned with current decisions; audit superseded Studio assumptions",
+          "source": "Tania20December: audit record creation dates and later policies/learning/design; explicitly require both DET and CEWA. Discussion CE-DISCUSSION-0b561d7d-2fea-4bdc-b9d8-62f4eb2c69d4.",
+          "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+          "status": "Currency audit in progress; candidate held; correction publication pending",
+          "rationale": "Reconcile the governing dates and scope of executable/manual checks with current decisions without undoing later good work.",
+          "implementation": "Both-sector direction recorded, actual chronology established, older-default candidate held, camera qualification withdrawn and policy/learning/design check-currency work made explicit. No game/backend change.",
+          "testing": "Actual source/Git/date review; existing programme check exposes a source hash mismatch. No blanket check currency or camera qualification.",
+          "deployment": "No game/backend publication. Supporting correction remains pending.",
+          "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release.",
+          "evidence": [
+            "docs/production/blueprint-check-currency-20261220.md"
+          ],
+          "taniaAcceptance": "Tania explicitly requires both DET and CEWA and current checks; no automatic product/security/visual acceptance.",
+          "domain": "Blueprint governance, check currency and supersession",
+          "dependencies": [
+            "CE-CHANGE-20261220-182",
+            "CE-CHANGE-20261220-183"
+          ],
+          "supersededRecord": null,
+          "designApproval": "User expressly requests current-authority audit and preservation of newer policy, learning/design and implementation work."
         }
       ],
       "sessionStart": [
@@ -48030,15 +48056,17 @@
     "schemaVersion": 1,
     "changeId": "CE-CHANGE-20260917-73",
     "asOf": "2026-09-17",
-    "primaryRoute": "WA Department of Education questionnaire assessment",
+    "primaryRoute": "WA Department questionnaire and applicable CEWA requirements, separately mapped",
     "secondaryRoute": "ST4S reference and optional future assessment; no national application planned",
     "targetSectors": [
-      "WA public schools"
+      "WA public schools",
+      "CEWA Catholic schools"
     ],
     "routeDecision": {
       "status": "adopted",
-      "date": "2026-09-17",
-      "source": "Tania: just use the WA one as the new base test; do not worry about CEWA for now. Supersedes earlier Both sector scope."
+      "date": "2026-12-20",
+      "source": "Tania: it should look at requirements from both DET And CEWA. Supersedes17SeptemberCEWAdeferral; preserve the original WA questionnaire and historical route evidence.",
+      "changeId": "CE-CHANGE-20261220-184"
     },
     "source": {
       "filename": "1. Department of Education Security and Privacy Questionnaire v4c (2).xlsx",
@@ -51035,6 +51063,26 @@
       "emailComplete": false,
       "scope": "Evidence readiness audit, not completed questionnaire, legal certification or deployment verification",
       "privateEvidence": "private/production-evidence/2026-09-24/wa-readiness-refresh"
+    },
+    "routeDecisionHistory": [
+      {
+        "status": "adopted",
+        "date": "2026-09-17",
+        "source": "Tania: just use the WA one as the new base test; do not worry about CEWA for now. Supersedes earlier Both sector scope."
+      }
+    ],
+    "cewaScope": {
+      "status": "sources-partially-located; applicability-and-current-editions-pending",
+      "sourceDecision": "CE-CHANGE-20261220-184",
+      "privacySource": "https://www.cewa.edu.au/privacy/",
+      "aiFramework": {
+        "title": "CEWA Artificial Intelligence Framework",
+        "documentVersion": "1.1",
+        "documentVersionDate": "December2024",
+        "localReceiptDate": "2026-12-14",
+        "applicability": "AI-specific; not full software approval; current edition not confirmed"
+      },
+      "rule": "Map each current requirement to actual product/change scope; no approval inferred from sector direction or source availability."
     }
   },
   "curriculum": [
@@ -114472,7 +114520,7 @@
       },
       {
         "changeId": "CE-CHANGE-20261220-182",
-        "title": "138 inherited source versions indexed; product evidence gate remains open",
+        "title": "138 inherited versions indexed; current-authority review pending",
         "types": [
           "governance",
           "security",
@@ -114486,7 +114534,7 @@
         "after": "All138source bodies match public bytes;59assets structurally valid and10staff manifest identities match. Individual purpose/limits register prepared; required deployed security controls remain unverified.",
         "source": "Tania20December2026: Resolve the138review gaps and two camera failures without weakening safeguards, then publish Avatar Studio and verify it live.",
         "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-        "nextAction": "Validate actual scoped WA implementation/applicability evidence and security approval for product changes182/183; publish completed exact-version product reviews, obtain genuine receipts, then run the unchanged guarded release and independent live verification. Do not use reporting-only classification, reset baselines or waive camera assertions.",
+        "nextAction": "Supersession audit184first: preserve later privacy/learning/camera work, reconcile current DET plus CEWA requirements and scoped checks, then qualify a successor release. No blanket evidence checklist or older-default camera rollback.",
         "securityPrivacyImpact": {
           "baseline": "WA-DOE-v4c",
           "waQuestionIds": [
@@ -114528,7 +114576,7 @@
             "WA-EV-INITIATIVE-CANDIDATE-20261110"
           ],
           "owner": "Codex implementation reviewer; no delegated institutional security approval",
-          "scope": "Local exact-source implementation review with fictional/native-browser tests. Product release remains blocked; this is not deployed institutional security approval.",
+          "scope": "Local exact-source implementation review with fictional/native-browser tests. Product release remains blocked; this is not deployed institutional security approval. Current mapping is provisional pending184supersession/applicability audit; not an established demand for whole-institution recertification.",
           "rationale": "Source/fictional runtime evidence is complete for the listed technical checks, but game publication is product-change and requires real scoped controls/evidence. No Blueprint reporting exception is used.",
           "status": "reviewed",
           "triggers": {
@@ -114780,14 +114828,15 @@
             "owner": "Codex exact-source/technical reviewer; product security approval remains required",
             "acceptance": "Reader states exact verified scope, preserves safeguards and separates technical qualification from incomplete product controls and deployment.",
             "evidence": [
-              "docs/production/avatar-release-reconciliation-20261220.md"
+              "docs/production/avatar-release-reconciliation-20261220.md",
+              "docs/production/avatar-studio-access-evidence-20261220.md"
             ],
             "verification": {
               "result": "pending",
               "method": "Required implementation evidence or independent live reader verification remains pending.",
               "date": ""
             },
-            "nextAction": "Validate actual scoped WA implementation/applicability evidence and security approval for product changes182/183; publish completed exact-version product reviews, obtain genuine receipts, then run the unchanged guarded release and independent live verification. Do not use reporting-only classification, reset baselines or waive camera assertions."
+            "nextAction": "Supersession audit184first: preserve later privacy/learning/camera work, reconcile current DET plus CEWA requirements and scoped checks, then qualify a successor release. No blanket evidence checklist or older-default camera rollback."
           },
           {
             "surface": "teacher",
@@ -115087,7 +115136,7 @@
       },
       {
         "changeId": "CE-CHANGE-20261220-183",
-        "title": "Camera safeguards restored and earned Studio qualified locally; product release blocked",
+        "title": "Studio candidate held: camera and security-check supersession audit pending",
         "types": [
           "avatar",
           "visual",
@@ -115102,7 +115151,7 @@
         "after": "Actual camera implementation repaired, original assertions unchanged;466units and focused native regressions pass. Exact24file earned Studio candidate is staged, not deployed.",
         "source": "Tania20December2026: Resolve the138review gaps and two camera failures without weakening safeguards, then publish Avatar Studio and verify it live.",
         "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
-        "nextAction": "Validate actual scoped WA implementation/applicability evidence and security approval for product changes182/183; publish completed exact-version product reviews, obtain genuine receipts, then run the unchanged guarded release and independent live verification. Do not use reporting-only classification, reset baselines or waive camera assertions.",
+        "nextAction": "Supersession audit184first: preserve later privacy/learning/camera work, reconcile current DET plus CEWA requirements and scoped checks, then qualify a successor release. No blanket evidence checklist or older-default camera rollback.",
         "securityPrivacyImpact": {
           "baseline": "WA-DOE-v4c",
           "waQuestionIds": [
@@ -115129,7 +115178,7 @@
             "WA-EV-INITIATIVE-CANDIDATE-20261110"
           ],
           "owner": "Codex implementation reviewer; no delegated institutional security approval",
-          "scope": "Local exact-source implementation review with fictional/native-browser tests. Product release remains blocked; this is not deployed institutional security approval.",
+          "scope": "Local exact-source implementation review with fictional/native-browser tests. Product release remains blocked; this is not deployed institutional security approval. Current mapping is provisional pending184supersession/applicability audit; not an established demand for whole-institution recertification.",
           "rationale": "Source/fictional runtime evidence is complete for the listed technical checks, but game publication is product-change and requires real scoped controls/evidence. No Blueprint reporting exception is used.",
           "status": "reviewed",
           "triggers": {
@@ -115571,14 +115620,15 @@
             "owner": "Codex exact-source/technical reviewer; product security approval remains required",
             "acceptance": "Reader states exact verified scope, preserves safeguards and separates technical qualification from incomplete product controls and deployment.",
             "evidence": [
-              "docs/production/avatar-release-reconciliation-20261220.md"
+              "docs/production/avatar-release-reconciliation-20261220.md",
+              "docs/production/avatar-studio-access-evidence-20261220.md"
             ],
             "verification": {
               "result": "pending",
               "method": "Required implementation evidence or independent live reader verification remains pending.",
               "date": ""
             },
-            "nextAction": "Validate actual scoped WA implementation/applicability evidence and security approval for product changes182/183; publish completed exact-version product reviews, obtain genuine receipts, then run the unchanged guarded release and independent live verification. Do not use reporting-only classification, reset baselines or waive camera assertions."
+            "nextAction": "Supersession audit184first: preserve later privacy/learning/camera work, reconcile current DET plus CEWA requirements and scoped checks, then qualify a successor release. No blanket evidence checklist or older-default camera rollback."
           },
           {
             "surface": "sources",
@@ -115628,6 +115678,445 @@
             "tests/unit/waterfront-shift.test.mjs": "100644:31eb6acabfde3f9e3c4dd989b9162a945b362f75"
           }
         }
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-184",
+        "title": "Keep Blueprint checks aligned with current decisions; audit superseded Studio assumptions",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "in-progress",
+        "objective": "Reconcile the governing dates and scope of executable/manual checks with current decisions without undoing later good work.",
+        "before": "New20Decemberrecords and an older-default camera candidate had been treated as qualified despite older evidence and later deployed design; SeptemberCEWAdeferral remains in the route register.",
+        "after": "Both-sector direction recorded, actual chronology established, older-default candidate held, camera qualification withdrawn and policy/learning/design check-currency work made explicit. No game/backend change.",
+        "source": "Tania20December: audit record creation dates and later policies/learning/design; explicitly require both DET and CEWA. Discussion CE-DISCUSSION-0b561d7d-2fea-4bdc-b9d8-62f4eb2c69d4.",
+        "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+        "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex implementation reviewer; no delegated institutional security approval",
+          "scope": "Documentation/governance clarification and local release hold only; no game execution, data/configuration/authority/backend change.",
+          "rationale": "Record both-sector direction and audit stale assumptions; no security controls or institutional approvals are granted by this documentation.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Documentation and release-hold scope only: existing dataimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "locations": "Documentation and release-hold scope only: existing locationsimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "accessCountries": "Documentation and release-hold scope only: existing accessCountriesimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "providers": "Documentation and release-hold scope only: existing providersimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "lifecycle": "Documentation and release-hold scope only: existing lifecycleimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "encryption": "Documentation and release-hold scope only: existing encryptionimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "logging": "Documentation and release-hold scope only: existing loggingimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "identity": "Documentation and release-hold scope only: existing identityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "isolation": "Documentation and release-hold scope only: existing isolationimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "privacySafety": "Documentation and release-hold scope only: existing privacySafetyimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "applicability": "Documentation and release-hold scope only: existing applicabilityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "verification": "Documentation and release-hold scope only: existing verificationimplementation remains unchanged; current authority/applicability is being audited, not certified."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/blueprint-check-currency-20261220.md records actual Git dates, current source/evidence expiry and protected release hold; no implementation acceptance."
+            }
+          ],
+          "reviewedBy": "Codex documentary-scope reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "blueprint-reporting",
+          "securityApproval": null,
+          "architectureApproval": null
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "pending",
+            "action": "Review startagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "pending",
+            "action": "Review roadmapagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "history",
+            "disposition": "pending",
+            "action": "Review historyagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "pending",
+            "action": "Review protocolagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "exports",
+            "disposition": "pending",
+            "action": "Review exportsagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Review publicationagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "pending",
+            "action": "Review decisionsagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "sources",
+            "disposition": "pending",
+            "action": "Review sourcesagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "build",
+            "disposition": "pending",
+            "action": "Review buildagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "pending",
+            "action": "Review recoveryagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "security",
+            "disposition": "pending",
+            "action": "Review securityagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "pending",
+            "action": "Review teacheragainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "flow",
+            "disposition": "pending",
+            "action": "Review flowagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "media",
+            "disposition": "pending",
+            "action": "Review mediaagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "assets",
+            "disposition": "pending",
+            "action": "Review assetsagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "pending",
+            "action": "Review visualsagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "pending",
+            "action": "Review buildingsagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "pending",
+            "action": "Review avatarsagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          },
+          {
+            "surface": "world",
+            "disposition": "pending",
+            "action": "Review worldagainst the dated supersession audit and current DET/CEWA/learning/design evidence; preserve newer approved work.",
+            "records": [
+              "CE-CHANGE-20261220-184"
+            ],
+            "owner": "Codex current-authority/check-currency reviewer",
+            "acceptance": "Each affected check and reader surface cites current authority and distinguishes actual technical evidence from policy/design acceptance.",
+            "evidence": [
+              "docs/production/blueprint-check-currency-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "Scope audit recorded; remaining current-authority and actual reader verification pending.",
+              "date": ""
+            },
+            "nextAction": "Complete the current-authority-to-check map, scoped applicability and newer-design/source review; publish/verify the correction before any successor release."
+          }
+        ],
+        "projectChanges": {}
       }
     ],
     "releaseHistory": [

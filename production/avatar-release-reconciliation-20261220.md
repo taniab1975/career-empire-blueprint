@@ -1,3 +1,9 @@
+## Current correction — 20 December 2026
+
+Both DET and CEWA requirements are now in scope. Earlier CEWA deferral is historical. Older camera assertions predate the deployed27Novemberdesign, so the local older-default candidate and its release qualification are held for supersession review. The466test passes are historical execution results, not current design acceptance. No game/backend change or rollback occurred. The broad security checklist and32/17mapping remain provisional. Full check currency is not yet established.
+
+See [the dated check-currency audit](blueprint-check-currency-20261220.html). Original dated evidence below is retained.
+
 # Avatar Studio release reconciliation
 
 20 December 2026 · CE-CHANGE-20261220-182 and183 · Local qualified candidate; game publication blocked.

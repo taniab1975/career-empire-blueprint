@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T03:18:01.932Z",
+  "generatedAt": "2026-12-20T03:36:35.587Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "97813f16d5438c5023297da0f33b18935b58f576ed2a548f73e5dfdc861e53bb",
+  "recordSha256": "b5620c989027760a9ab60c87db295f3c28388ea77bd008e7182fdbeff51c7648",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -86,7 +86,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "97813f16d5438c5023297da0f33b18935b58f576ed2a548f73e5dfdc861e53bb"
+      "sha256": "b5620c989027760a9ab60c87db295f3c28388ea77bd008e7182fdbeff51c7648"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2386,19 +2386,19 @@
     },
     {
       "path": "production/avatar-quality-20260929.html",
-      "sha256": "095381bf385a5154648c17acbe2db9b83da98cb908917b477ebe000aa2b28c6e"
+      "sha256": "88c1377a2b690aefe69421ba47d4a7683e564fd41274f0173488f46faee3aa62"
     },
     {
       "path": "production/avatar-quality-20260929.md",
-      "sha256": "65d71e9d084929701033337da6d697d8e50b1de2610172d8954140116295de6a"
+      "sha256": "1f9c1d58458c9660cb0343fad65a71d95ece462859e115095a37c20d9455218f"
     },
     {
       "path": "production/avatar-release-reconciliation-20261220.html",
-      "sha256": "c65e3f1b58b05283b0149f2a80e386b5844f64d08a2f09421c69bec8781c04de"
+      "sha256": "01c98b0cdeff0ff31c638d2fc4c4f1d5e61d462dbf2c95ffe04826602b150162"
     },
     {
       "path": "production/avatar-release-reconciliation-20261220.md",
-      "sha256": "b8196806fc63b777b00a9c23662dcccda133b25aac3ed199943de833f33828a7"
+      "sha256": "9b9cc4be08a3ec8437e09ee4e208cbf17ca1ef98a2e5cfddd7db99b5f6f7a2fa"
     },
     {
       "path": "production/avatar-studio-source-review-20261220.html",
@@ -2415,6 +2415,14 @@
     {
       "path": "production/batch-01-ten-items-2026-09-10.md",
       "sha256": "7a30ea73297c76df410e51328d9f719717db7aee275760e5dd3975c23ed58e16"
+    },
+    {
+      "path": "production/blueprint-check-currency-20261220.html",
+      "sha256": "51c30ee1644a1a48aa9ddb03ee3d50707bfc1997673240e38ca3b7098d0c895b"
+    },
+    {
+      "path": "production/blueprint-check-currency-20261220.md",
+      "sha256": "0adbbb7e87041101c200f76173af4ce993546a01b7acccebd7a2f88de419d4ed"
     },
     {
       "path": "production/blueprint-connections-audit-20260924.html",
@@ -3034,11 +3042,11 @@
     },
     {
       "path": "production/st4s-readiness.html",
-      "sha256": "60e081772114aa012869d3ece7081afb4034131eeee852063a3a13e284beb821"
+      "sha256": "f131cbfc44c6daf306fa425a261ee4c5b1f8910f04e8592c440d640010b639f4"
     },
     {
       "path": "production/st4s-readiness.md",
-      "sha256": "75f432cbc192af4ec88bff783a8bc354f845582f32a19bc1067d6d45c7b74aa0"
+      "sha256": "f969f7de222309eeee4b5b90cd8727ff3f29b12d286e641657b80aeb0a09ccc9"
     },
     {
       "path": "production/strategy-audit-2026-09-09.md",
@@ -3086,19 +3094,19 @@
     },
     {
       "path": "production/wa-assessment-register.html",
-      "sha256": "0804b7b86d666d05e53cc75d51858665e606a50d11dd5ad55042733e5c3f3d54"
+      "sha256": "73500b35a69f0562ca232a1ef388b428f9bbb6411ecf38caa07b222d9b87ca39"
     },
     {
       "path": "production/wa-assessment-register.md",
-      "sha256": "05e9ad57dcc5c8f2fead32aa39df2e481cb126d444514f94966e26ea46ca5961"
+      "sha256": "241a6663c478714bc692fda6952bf9bf9462c5417e4f629a288423417204820e"
     },
     {
       "path": "production/wa-assessment-route.html",
-      "sha256": "cbbf6ef0269b4571c26ebe87186aa82a9efb5c8e51d7fd156151c4d2fbffeca1"
+      "sha256": "ef4e57a5d56bd2e5df62ed69b739201b401481e143bfc13bab4394c8cf79eb61"
     },
     {
       "path": "production/wa-assessment-route.md",
-      "sha256": "855e8f0f36b803124fe0ce44639a45825afddbae920904f9c8b80439b61f04d0"
+      "sha256": "365aedac66c2edcecf7cec5c688c4ab22134d22e91c1f36e1a09f53a81f247cf"
     },
     {
       "path": "production/walking-camera-20260911.md",
@@ -3694,5 +3702,16 @@
     "cameraTestsUnchanged": true,
     "gamePublished": false,
     "reader": "production/avatar-release-reconciliation-20261220.html"
+  },
+  "studioSupersession184": {
+    "status": "audit-in-progress; candidate-held",
+    "cameraQualificationWithdrawn": true,
+    "currentSectors": [
+      "DET",
+      "CEWA"
+    ],
+    "allBlueprintChecksCurrent": false,
+    "gamePublished": false,
+    "reader": "production/blueprint-check-currency-20261220.html"
   }
 }

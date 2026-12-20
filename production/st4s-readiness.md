@@ -1,3 +1,9 @@
+## Current correction — 20 December 2026
+
+Both DET and CEWA requirements are now in scope. Earlier CEWA deferral is historical. Older camera assertions predate the deployed27Novemberdesign, so the local older-default candidate and its release qualification are held for supersession review. The466test passes are historical execution results, not current design acceptance. No game/backend change or rollback occurred. The broad security checklist and32/17mapping remain provisional. Full check currency is not yet established.
+
+See [the dated check-currency audit](blueprint-check-currency-20261220.html). Original dated evidence below is retained.
+
 # WA Department of Education Security & Privacy Readiness / Audit
 
 **Evidence review: 24 September 2026. Assessment pack incomplete; Department assessment and school permission not evidenced.** This is an evidence-readiness audit of Career Empire against the supplied WA Department questionnaire and correspondence. It is not a declaration of compliance, a completed supplier response, or approval for student use.
