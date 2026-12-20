@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T04:16:20.945Z",
+  "generatedAt": "2026-12-20T04:20:31.848Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "29da400a624b3bb3daec6f18f2d9aae7ea1dfed015bb0d66af96ed6dcb0d42be",
+  "recordSha256": "f1dd942638f7d7a69b89720b5a5a5424bca7f6b9488ee9fdd12af0e9f0fe3229",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -94,7 +94,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "29da400a624b3bb3daec6f18f2d9aae7ea1dfed015bb0d66af96ed6dcb0d42be"
+      "sha256": "f1dd942638f7d7a69b89720b5a5a5424bca7f6b9488ee9fdd12af0e9f0fe3229"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -3752,7 +3752,7 @@
     "reader": "production/blueprint-check-currency-20261220.html"
   },
   "reconciliation185": {
-    "status": "ready",
+    "status": "complete",
     "inheritedBindings": 138,
     "successorBindings": 21,
     "cameraRuntimePreserved": true,
