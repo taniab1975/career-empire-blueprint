@@ -40150,6 +40150,30 @@
           ],
           "supersededRecord": null,
           "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
+        },
+        {
+          "id": "CE-CHANGE-20261220-187",
+          "date": "2026-12-20",
+          "title": "Reconcile dated navigation test expectations without reverting current game behavior",
+          "source": "Current authorized release/check reconciliation; actual CI50580454745 six critical failures wait for pre-November13Chapel modal and pre-December7SundayMarkets label. Discussion CE-DISCUSSION-2a4f6867-8a94-40d0-b9e4-69d457b4ac97. Preserve newer runtime and all actual learning/privacy/journey assertions.",
+          "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+          "status": "Current native qualification complete; exact publication pending",
+          "rationale": "Make existing critical browser checks exercise current deployed entry behavior with unchanged substantive safeguards.",
+          "implementation": "Eight test-only versions are qualified by10unique current native cases and14workflow policies. Later deployed behavior, preview isolation and ordinary-student restrictions retained; runtime unchanged.",
+          "testing": "docs/production/avatar-studio-navigation-checks-20261220.md —10distinct current native cases and14workflow policies; unchanged runtime and retained student/review boundary.",
+          "deployment": "Live Studio78c40b5verified; test-only successor remains uncommitted/unpushed.",
+          "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck.",
+          "evidence": [
+            "docs/production/avatar-studio-navigation-checks-20261220.md"
+          ],
+          "taniaAcceptance": "Explicit repair/release authority; no inferred school, provider-list, visual/classroom or efficacy approval.",
+          "domain": "Dated navigation test expectations, actual retained journeys and release verification",
+          "dependencies": [
+            "CE-CHANGE-20261220-186",
+            "CE-CHANGE-20261220-185"
+          ],
+          "supersededRecord": null,
+          "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
         }
       ],
       "sessionStart": [
@@ -50934,6 +50958,22 @@
         "approvedBy": "Codex scoped technical non-applicability reviewer; no institutional or whole-service approval",
         "naRationale": "Only two CI runner labels change to supported24.04. No runtime/data/identity/authority/provider/processing change; no original test command or assertion is removed or relaxed.",
         "remediation": "Re-review any changed workflow command, permission, dependency, runtime or school-information scope."
+      },
+      {
+        "id": "WA-EV-NAVIGATION-20261220",
+        "title": "Dated test-only navigation applicability",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex source/history/technical reviewer",
+        "location": "docs/production/avatar-studio-navigation-checks-20261220.md",
+        "sha256": "99cbcc64ad1879c572d351175faf546385f009e26ffc4d4af76d077146bf0414",
+        "validationDate": "2026-12-20",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex actual source/history and failing-job reviewer",
+        "approvedBy": "Codex scoped technical applicability; no school/institutional acceptance",
+        "naRationale": "Eight test-only expectations/isolated review fixtures follow later deployed source, adding ordinary-student denial assertions. No runtime/data/identity/provider/authority operation or institutional waiver.",
+        "remediation": "Re-review any changed runtime, route contract, permission, processing scope or substantive test safeguard."
       }
     ],
     "packApproval": null,
@@ -54363,9 +54403,9 @@
     "schemaVersion": 1,
     "release": {
       "changeIds": [
-        "CE-CHANGE-20261220-186"
+        "CE-CHANGE-20261220-187"
       ],
-      "scope": "186 CI-only runner compatibility repair; all runtime and school boundaries unchanged. Preserve all frozen182/183/185 records, current authored programme and unrelated development; no new runtime or institutional approval.",
+      "scope": "187 test-only current navigation expectation reconciliation; runtime, assertions and school boundaries retained. Preserve all frozen182/183/185 records, current authored programme and unrelated development; no new runtime or institutional approval.",
       "disclosure": "Other historical integrations, actual DET/CEWA school acceptance, physical-device/classroom/efficacy and real-service controls remain explicitly separate. No full learning delivery or institutional approval claimed.",
       "requiredReviewFiles": [
         "data/operations.json",
@@ -54450,15 +54490,16 @@
         "docs/production/project-work-contract.md",
         "docs/production/current-state.md",
         "docs/production/studio-technical-implementation-20261220.md",
-        "docs/production/studio-delta-applicability-20261220.md"
+        "docs/production/studio-delta-applicability-20261220.md",
+        "docs/production/avatar-studio-navigation-checks-20261220.md"
       ],
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "9ae716f089dfbaf6e25acf69c2233b0eba368a403d4f146b8465d0387cb5afb1",
+          "sha256": "7fba336b552ef4e2bfddec8f4f1f12935d58741bc7fc8a14b61401ecb9af8419",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Review current-task/route changes, governance schemas and latest user-authorised queue. Preserve historical entries and frozen public record objects in the additive projection; no real records/configuration. Current23decisions/curriculum/experience invariants separately checked."
         },
         {
@@ -54466,7 +54507,7 @@
           "sha256": "66cf84f1de55fbfe252df41b9be2b2ca6c7d8092dbd5528d545c8e1ae861e35b",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54474,7 +54515,7 @@
           "sha256": "929db24b7f34f375bbf650867da1f14538a4840366e171811293e1c6097c020b",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54482,7 +54523,7 @@
           "sha256": "e5d0464500df4036cfd91784bb51e845dfdecbdb289cad9e64532e81ac34afaf",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54490,7 +54531,7 @@
           "sha256": "bfd31cb2fae63e093e23aef84828a612fdbfcd02d50f599a996f2424ae3d664f",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54498,7 +54539,7 @@
           "sha256": "617eb75782e40e08bd9f3fe3711614e9de9e410f98a9cf33c1e3948378060efb",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54506,7 +54547,7 @@
           "sha256": "b5e251b63eb82c83999efc009d5423e720fcee58c32bc9deb6a316fb9b3412bf",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54514,7 +54555,7 @@
           "sha256": "64e433b2b8eb0b6b36abeab76d3f55ece4d088cf02d846ff031a2a2b59db34c8",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54522,7 +54563,7 @@
           "sha256": "10e80bf7ab32efe5e0199ba490f67e0cac4d009d7af200a7d437f06fa8964060",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54530,7 +54571,7 @@
           "sha256": "c1d964b0b10a681b07b6104a1c081f89a3171d44c7c30ba8016e360dc0322bc9",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54538,7 +54579,7 @@
           "sha256": "227a28db4326cec879ef32ffb9ff7589d3a6a5e4a340aa2b5236c66f1a31018c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54546,7 +54587,7 @@
           "sha256": "444bd514228f6dc31468dbb3fceb38e1c9179eaf49a1f623190bd94eff38440c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54554,7 +54595,7 @@
           "sha256": "4ee9a993c0151a6abe4a8ff35dac9f1c8535b9c17e584ebd699145bd1ee29a04",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54562,7 +54603,7 @@
           "sha256": "a267bb8c9e14266b25388040c418f60d24ebaa0c3d3809480ced397a28d765de",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54570,7 +54611,7 @@
           "sha256": "c253d937f5e17c2ae1d4307844cff0de25cb8aa10509857103e6bfaedfc0d374",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54578,7 +54619,7 @@
           "sha256": "d4a4490f9da70fb6318efd1b9d9e58fbaf331ac48da6117540ab8d5583def0d3",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54586,7 +54627,7 @@
           "sha256": "deffe191fd780f9374b5c9b813f92bcad2aec94756284949c695cc938fe99e00",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54594,7 +54635,7 @@
           "sha256": "dfbf9ab86fd7590a36d95431d9ef8b6e0e7eb0e5ea0543b92450af1d756b57c2",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54602,7 +54643,7 @@
           "sha256": "ad2ddcaa58632074e123824462dfccea3b7625d1afefa536374d0fbbcf57d058",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54610,7 +54651,7 @@
           "sha256": "102c8008ebdfa61fc946f4893bb6731043059bddff33db73fcd0e113999708cf",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54618,7 +54659,7 @@
           "sha256": "f033af36bf2eb913af89483340664a855c43f8ae145426b20465719b241fd309",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54626,7 +54667,7 @@
           "sha256": "09de612ce0c7f79dec0f339eea4e8b427c9ca096f4c7ab26cbaea499855ef128",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54634,7 +54675,7 @@
           "sha256": "d368cc716f74666f09811822181009bae5cc4adc5bca497f705d6768dbd173b7",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54642,7 +54683,7 @@
           "sha256": "0092a56bb98cbb0b8dac9a80c665bfb58ab26373839d5b934207b46360e9ad7a",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54650,7 +54691,7 @@
           "sha256": "21d47cfcbfff73e7a737916ecdb5aea9ef3eaa05d68b040fe384bc3ab4a9ebb2",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54658,7 +54699,7 @@
           "sha256": "fd5d6fe5db60ed2baabb9537e763b84ecab634d39a2b8c23182f0ab889af1306",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54666,7 +54707,7 @@
           "sha256": "4825794f9095ec1b401ce70e705a9e006a1282bbef1610f67a52d69d2edae0a0",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54674,7 +54715,7 @@
           "sha256": "5c30517a519ffc1b367b4864f1ba3076a3dc6cfa6cd01182365d69cbda1b028c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54682,7 +54723,7 @@
           "sha256": "2987a2f025d376c460ae74e4416a11d40eef8b55b34353a9eedb2fdf3ce2e522",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54690,7 +54731,7 @@
           "sha256": "d11eb1580b022b73cf0bb961da62ad7db5d09359dc0c14ab19229775d9303ee0",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54698,23 +54739,23 @@
           "sha256": "25f620a9e24517efe80c4ebb791e03f83e4e0abc439679a027162c4960ff3d35",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
           "path": "data/wa-assessment-readiness.json",
-          "sha256": "9575857c7f8edc39eda3fa575208078cfc686dc74791c266c9cdaec060fd0970",
+          "sha256": "880513f4f6b666f22c4cd1e75a7718447144f236366e17c04275195ec11a36a0",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
-          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
+          "method": "Parsed current structured source; review bounded changes against dated reader/evidence, preserving original IDs/data and pending states. No source availability treated as product acceptance."
         },
         {
           "path": "scripts/project-guard.mjs",
           "sha256": "0c2bba405cdac0d3864d63d8d564ee980c5e2e2b5c4bbdadf662f0a1f7db5ba8",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54722,7 +54763,7 @@
           "sha256": "33f54481315837fc9b6935f005e9a9d8c2b443177b03986c674cfdcb3ef84e05",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54730,7 +54771,7 @@
           "sha256": "ece7fd378c82946ac88b815046788bb4b5de5df9073bba1e00203a41b05e48d0",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54738,7 +54779,7 @@
           "sha256": "e13a2d260da8a69e7713aa3c66ab88c076be04ebc2fe697cb2af38731175a84f",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54746,7 +54787,7 @@
           "sha256": "ed13634aa46464ee7caa05e8c2a386ee67576a2bcd4b0da8924dc46543952341",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54754,7 +54795,7 @@
           "sha256": "31b40eabc0f5b2d1988c9840d8fe686229e0d3ad1e2809a48377bb67df6e51c2",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54762,7 +54803,7 @@
           "sha256": "c77984000fd0c2061651628560d0141585afc82a75b17923166d0610b6330b46",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54770,7 +54811,7 @@
           "sha256": "5de644eef6888cd13a88cdc17136a066b058a7cd766620437f076a31df31b239",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54778,7 +54819,7 @@
           "sha256": "f7a23503be8d8599874fdc3b99dfcb4b0c2684e3543924206ccf51600cd41188",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54786,7 +54827,7 @@
           "sha256": "143256a70597e491ae391077576adc809038fd4457ee3fd8dbd4029146c27442",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54794,7 +54835,7 @@
           "sha256": "6d10e02ca601d033da68f28853c658aac0f00021fe77d0f680c878f72de3aa42",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54802,7 +54843,7 @@
           "sha256": "087d34c8925468a822af0036ae7c82fc93d5be8db7039c0c2a0bad642c99c4e3",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54810,7 +54851,7 @@
           "sha256": "069a0efd9511ea4431d712c8e7f792c2c29c16402285777c3fffb363d6a67199",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54818,7 +54859,7 @@
           "sha256": "7f1b992ad84678c66a377127b0a2c1f3407396e2c4f55a50d5c1602298fa7edf",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54826,7 +54867,7 @@
           "sha256": "8bb854e46dc68ee92e3c101f18a3e911a087c6084adbeeafabd6187e1e07fb30",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54834,7 +54875,7 @@
           "sha256": "0d8fbe18005ec1ad14e47bba2b90773281ce82d6b9cf01c881fc267b9dd07092",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54842,7 +54883,7 @@
           "sha256": "670456344fe94071f1e79f6ebe7792380388e985e4c07590fc196b18b3a788df",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54850,7 +54891,7 @@
           "sha256": "ca47ff0a4a8ce26edcc54b876fda5a0a0f107e29f3437ca6c0298a9836f9a944",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54858,7 +54899,7 @@
           "sha256": "12aba582f3486215dc4b219b62bb49fac30a92cf111e828ff053ebfb24e354d5",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54866,7 +54907,7 @@
           "sha256": "f5770384e469195889549fabf4fe05954133c5b2c46efffd3ff89fe7dfd3c3d2",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54874,7 +54915,7 @@
           "sha256": "a4976e7bbf7d4affb200e0cc0a33d1f4a3e7da7a2a2756d86ec115b78f3339df",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54882,7 +54923,7 @@
           "sha256": "e908c8c6ad164724cabb963f5ba1811110d68d46182b0b2815ea0faa9357b9e7",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54890,7 +54931,7 @@
           "sha256": "f4babfa80a4f633ac3a618e3d9a6d0f2c493dc18d4e68d95cbcbbd861a0f9aca",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54898,7 +54939,7 @@
           "sha256": "78a44f9a132e81be0ec9a53831406719c6e98ad106d09846bc5a1ff0ecbb0cfb",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54906,7 +54947,7 @@
           "sha256": "da3bf8ecb5340473e4a9cdc63db44bababd194a32358d625a0f935f49949a6dc",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54914,7 +54955,7 @@
           "sha256": "1f007e7f9003158f2b9c22edb51414d2f7ba7ca4933b599f2618bd31895ce43a",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54922,7 +54963,7 @@
           "sha256": "d8afd63229436c1fd8ce55fc305b26556e52eba4abdccc92921500fc5fc0d84e",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54930,7 +54971,7 @@
           "sha256": "fb2775b3bb89939762349003797ad45a0cae3a7e1e84251732b4db29a015add4",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54938,7 +54979,7 @@
           "sha256": "244b24e771eb5fb008c14404effa5654f97b633da857f873438ef18015a0c860",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54946,7 +54987,7 @@
           "sha256": "42c3244de881717219165af14b92f43d65e9184a20e064436c592febae01119c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54954,7 +54995,7 @@
           "sha256": "e96a57eecc29af211466f88036a88e36f51cdc15fdc59f977a2fb84d27e8b7c0",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54962,7 +55003,7 @@
           "sha256": "6af2a4771b2ee6430dc428b54250fe7fc8b88a3495fbdb1e1a626a336b9f47c1",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54970,7 +55011,7 @@
           "sha256": "99205ddd95e230e31d6fc417737f60a10a7358a4401ef61d844b9e2a289fc286",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54978,7 +55019,7 @@
           "sha256": "acba4660f3e28ca176927328020e7a71316ba42638056b6674655e07a07907c8",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54986,7 +55027,7 @@
           "sha256": "f579012c7e96bee5731b1870c7940ce8cec738c3ce945a44abea7b9fd2743436",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -54994,7 +55035,7 @@
           "sha256": "96914adfc94ca91cf6e12eb1783bbf7319e1085ef852f55f5f392d804ed71e7d",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55002,7 +55043,7 @@
           "sha256": "aa355b929b42578c1e12fafe6dfb150a6a27b5f758bd9157b98844079a0bab84",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55010,7 +55051,7 @@
           "sha256": "4357c352d86328596589c9cbe10cb12ea9e57f0223c781d7db58e6d323497b9f",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55018,7 +55059,7 @@
           "sha256": "f76ea53f8b27b99968ac835488efc8bccf89549f8bda6eebcf0eb21fba2e1e67",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55026,7 +55067,7 @@
           "sha256": "c40d2e1a13f773d11cbf7f98778925a7e7a0c9b563e4c5ae208b0de6cb3be57c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55034,7 +55075,7 @@
           "sha256": "71a61919560a7013401058028506d2bc045c8cbe39feaba0812ec3f9ba0618b4",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55042,7 +55083,7 @@
           "sha256": "76a6c19d6a20812192ae2efc8d3531ec77339fd92bcf481dd6ed842b0a22f9b6",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55050,7 +55091,7 @@
           "sha256": "0cf6ab778c3dcbf1588c7d73fc8daa1f955959fbc447630a8b7b786221ea43b8",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55058,7 +55099,7 @@
           "sha256": "83eee97366f6813b5e56d6fe605f86e85f37c9a35ea36d8ac1568d367b03d670",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55066,7 +55107,7 @@
           "sha256": "603b13846cbcf4645756b506132f59c599901a9a10153563a82e5ee7308dab8d",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55074,7 +55115,7 @@
           "sha256": "e98679d6eb97e752c7327211d7c9848ea516dc6370a1aca3c0a96a8874361fdd",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55082,7 +55123,7 @@
           "sha256": "f45949e0532301a6c50c33a6d52887ebd49716d7daefaf1bd80a71f5e72de88d",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55090,7 +55131,7 @@
           "sha256": "2579775fb8a746bce83e07b0c7eae63d124d8481edda90b32e826cb9358bbd93",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55098,7 +55139,7 @@
           "sha256": "04662da3dec79821d3eaf426d9153dd7025bb20478c91d0f9a3612ba9a4aa09c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55106,7 +55147,7 @@
           "sha256": "c487efc21b14a7aa1c0c992f53d3c934c3f822e28878fdf68a8b8976a22fabd6",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
         },
         {
@@ -55114,8 +55155,16 @@
           "sha256": "12f127a996192226c789997b1017b1e2504520078e22e869b13745c63f40b061",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-ci-runner-20261220.md",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
           "method": "Exact unchanged reviewed version reused; existing source proof retained."
+        },
+        {
+          "path": "docs/production/avatar-studio-navigation-checks-20261220.md",
+          "sha256": "99cbcc64ad1879c572d351175faf546385f009e26ffc4d4af76d077146bf0414",
+          "reviewedBy": "Codex actual source/delta and current-authority reviewer",
+          "reviewedAt": "2026-12-20",
+          "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md",
+          "method": "Review current document/asset references against source and actual dated evidence; retain historical scope and original asset identities. No stale claim promoted by a new hash."
         }
       ]
     },
@@ -118189,6 +118238,486 @@
         "projectChanges": {
           "game-initiative-release-20261111": {
             ".github/workflows/ci.yml": "100644:f156c32fb57519f5bcad8e9521b7c7ed2840b217"
+          }
+        }
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-187",
+        "title": "Reconcile dated navigation test expectations without reverting current game behavior",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Make existing critical browser checks exercise current deployed entry behavior with unchanged substantive safeguards.",
+        "before": "Old exact labels/modal action strand the helper even after current walking entry; no current six-journey passing evidence.",
+        "after": "Eight test-only versions are qualified by10unique current native cases and14workflow policies. Later deployed behavior, preview isolation and ordinary-student restrictions retained; runtime unchanged.",
+        "source": "Current authorized release/check reconciliation; actual CI50580454745 six critical failures wait for pre-November13Chapel modal and pre-December7SundayMarkets label. Discussion CE-DISCUSSION-2a4f6867-8a94-40d0-b9e4-69d457b4ac97. Preserve newer runtime and all actual learning/privacy/journey assertions.",
+        "owner": "Codex Avatar Studio release maintainer under Tania explicit continuation",
+        "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex implementation reviewer; no delegated institutional security approval",
+          "scope": "Exact eight test-only navigation expectations and explicit isolated-review fixtures. No runtime, learner-data, provider, identity or school operation change.",
+          "rationale": "Trace later deployed design before changing a dated test; preserve substantive end-to-end checks and runtime source.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Documentation and release-hold scope only: existing dataimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "locations": "Documentation and release-hold scope only: existing locationsimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "accessCountries": "Documentation and release-hold scope only: existing accessCountriesimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "providers": "Documentation and release-hold scope only: existing providersimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "lifecycle": "Documentation and release-hold scope only: existing lifecycleimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "encryption": "Documentation and release-hold scope only: existing encryptionimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "logging": "Documentation and release-hold scope only: existing loggingimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "identity": "Documentation and release-hold scope only: existing identityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "isolation": "Documentation and release-hold scope only: existing isolationimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "privacySafety": "Documentation and release-hold scope only: existing privacySafetyimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "applicability": "Documentation and release-hold scope only: existing applicabilityimplementation remains unchanged; current authority/applicability is being audited, not certified.",
+            "verification": "Documentation and release-hold scope only: existing verificationimplementation remains unchanged; current authority/applicability is being audited, not certified."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/avatar-studio-navigation-checks-20261220.md —10distinct current native cases and14workflow policies; unchanged runtime and retained student/review boundary."
+            }
+          ],
+          "reviewedBy": "Codex actual source/CI and sector applicability reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex exact test-only source/current-authority and applicability reviewer; no institutional or runtime permission",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Exact eight test-only navigation expectations and explicit isolated-review fixtures. No runtime, learner-data, provider, identity or school operation change.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-NAVIGATION-20261220",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "Test-only expectation changes introduce no school-information operation or new permission. Existing DET/CEWA/CIO/consent/backend and learning safeguards remain unchanged.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Exact eight test-only navigation expectations and explicit isolated-review fixtures. No runtime, learner-data, provider, identity or school operation change.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-NAVIGATION-20261220",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "Test-only expectation changes introduce no school-information operation or new permission. Existing DET/CEWA/CIO/consent/backend and learning safeguards remain unchanged.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "updated",
+            "action": "Verify start against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "updated",
+            "action": "Verify roadmap against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Verify history against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "updated",
+            "action": "Verify protocol against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Verify exports against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Verify publication against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "",
+              "method": "Exact public report/current-reader proof remains pending."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "updated",
+            "action": "Verify decisions against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Verify sources against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "Verify build against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Verify recovery against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "security",
+            "disposition": "updated",
+            "action": "Verify security against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "updated",
+            "action": "Verify teacher against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "Verify flow against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "media",
+            "disposition": "updated",
+            "action": "Verify media against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "assets",
+            "disposition": "updated",
+            "action": "Verify assets against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Verify visuals against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "updated",
+            "action": "Verify buildings against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "updated",
+            "action": "Verify avatars against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          },
+          {
+            "surface": "world",
+            "disposition": "updated",
+            "action": "Verify world against dated source, exact test-only diff and actual current critical journeys; retain runtime and every original mode/privacy/photo/return requirement.",
+            "records": [
+              "CE-CHANGE-20261220-187"
+            ],
+            "owner": "Codex actual source, technical applicability and current-reader reviewer",
+            "acceptance": "Exact scoped source and reader claims agree with current authority and actual evidence; institutional and learning delivery acceptance remain separate.",
+            "evidence": [
+              "docs/production/avatar-studio-navigation-checks-20261220.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-20",
+              "method": "Actual dated source/diff,10current native cases and14unchanged workflow policies; no runtime change, no real school/backend or learning acceptance."
+            },
+            "nextAction": "Publish and independently verify this exact product/source review; create genuine186one-file and187eight-file receipts, then unchanged guarded CI/test-only commit/push and actual hosted recheck."
+          }
+        ],
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "tests/e2e/guest-first.spec.js": "100644:e45a3956c7332474deaed261aa11450c1387f76e",
+            "tests/e2e/market-controls.js": "100644:97d6c3a7ba1665ef98a504b68fe950a588ecd99d",
+            "tests/e2e/market-entry-flow.spec.js": "100644:84429eaf4c65b1dc47738a8418640131040debe5",
+            "tests/e2e/market-initiative-learning.spec.js": "100644:4393abeeea5beba57720be77fc9ebb9550f2bb8d",
+            "tests/e2e/night-market-agency.spec.js": "100644:3f2bcb016a63eee2b8c350e80f1bc7ef4784822d",
+            "tests/e2e/photo-handover.spec.js": "100644:610a8a99ce07461f14672cd1596b2cd86a0df59f",
+            "tests/e2e/tour-navigation.spec.js": "100644:72eb1b2d6d1e10277004804363fb7fcb17d5b71c",
+            "tests/e2e/market-admin-restore.spec.js": "100644:23caf002ff2154cb6ecc7f74b6de76fd8ba8f20e"
           }
         }
       }

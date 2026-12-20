@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T04:33:25.089Z",
+  "generatedAt": "2026-12-20T04:53:54.997Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "71935aae22009441866b450c273f5123cada93b737513373845fa8d3e475eb6a",
+  "recordSha256": "0d7bb78d7e9efc7a92e2e5d340b7d97c5338a03b2beb7dffd6d1980e9337101e",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -94,7 +94,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "71935aae22009441866b450c273f5123cada93b737513373845fa8d3e475eb6a"
+      "sha256": "0d7bb78d7e9efc7a92e2e5d340b7d97c5338a03b2beb7dffd6d1980e9337101e"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2417,6 +2417,14 @@
       "sha256": "f45949e0532301a6c50c33a6d52887ebd49716d7daefaf1bd80a71f5e72de88d"
     },
     {
+      "path": "production/avatar-studio-navigation-checks-20261220.html",
+      "sha256": "8b65ceec2983deb01b9bbd4e2562afb0d853f37357469b838313c170bdb244fe"
+    },
+    {
+      "path": "production/avatar-studio-navigation-checks-20261220.md",
+      "sha256": "99cbcc64ad1879c572d351175faf546385f009e26ffc4d4af76d077146bf0414"
+    },
+    {
       "path": "production/avatar-studio-source-review-20261220.html",
       "sha256": "f43eb0a4705de39f80eea5d0b6bf3355b06c5b8d715448452413a77999834f74"
     },
@@ -3769,6 +3777,11 @@
   },
   "ciRunner186": {
     "status": "complete",
+    "changedRuntime": false,
+    "testRequirementsRelaxed": false
+  },
+  "navigation187": {
+    "status": "ready",
     "changedRuntime": false,
     "testRequirementsRelaxed": false
   }
