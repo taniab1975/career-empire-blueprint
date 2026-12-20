@@ -40201,6 +40201,29 @@
           ],
           "supersededRecord": null,
           "designApproval": "Preserve later approved design and security/learning work; reconcile dated expectations from evidence."
+        },
+        {
+          "id": "CE-CHANGE-20261220-189",
+          "date": "2026-12-20",
+          "title": "Reconcile browser checks with current Studio and Night Markets",
+          "source": "Tania request CE-DISCUSSION-9581308e-fb08-4e53-b841-ba3abb8dc21c • CE-DISCUSSION-463f08d6-fb0a-4f9a-a34c-91e33c07f855",
+          "owner": "Codex browser verification",
+          "status": "Browser sources reviewed for publication",
+          "rationale": "Preserve current decisions while repairing the browser failures in run 50583514607.",
+          "implementation": "Local browser repairs and Places link wrapping tested. Release 188 remains live.",
+          "testing": "93 of 93 original failures passed across local Chrome runs. Hosted matrix pending.",
+          "deployment": "Local only. No successor publication.",
+          "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards.",
+          "evidence": [
+            "docs/production/browser-review-189.md"
+          ],
+          "taniaAcceptance": "Pending",
+          "domain": "Browser verification and Places menu layout",
+          "dependencies": [
+            "CE-CHANGE-20261220-188"
+          ],
+          "supersededRecord": "None",
+          "designApproval": "No new design approval inferred."
         }
       ],
       "sessionStart": [
@@ -51001,6 +51024,22 @@
         "approvedBy": "Codex scoped technical applicability; no school/institutional acceptance",
         "naRationale": "Eight test-only expectations/isolated review fixtures follow later deployed source, adding ordinary-student denial assertions. No runtime/data/identity/provider/authority operation or institutional waiver.",
         "remediation": "Re-review any changed runtime, route contract, permission, processing scope or substantive test safeguard."
+      },
+      {
+        "id": "WA-EV-BROWSER-20261220",
+        "title": "Browser and Places layout applicability",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex source reviewer",
+        "location": "docs/production/browser-review-189.md",
+        "sha256": "aa94c274ed6ec8639fe00626ed7d70a0e190eb997529d7cf52493d4f3ad65c26",
+        "validationDate": "2026-12-20",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex technical applicability reviewer",
+        "approvedBy": "Codex technical scope only. No institutional acceptance.",
+        "naRationale": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
+        "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
       }
     ],
     "packApproval": null,
@@ -54430,10 +54469,10 @@
     "schemaVersion": 1,
     "release": {
       "changeIds": [
-        "CE-CHANGE-20261220-188"
+        "CE-CHANGE-20261220-189"
       ],
-      "scope": "188 actual-live Studio documentary closeout and source/reader continuity only. Preserve all frozen182/183/185 records, current authored programme and unrelated development; no new runtime or institutional approval.",
-      "disclosure": "Other historical integrations, actual DET/CEWA school acceptance, physical-device/classroom/efficacy and real-service controls remain explicitly separate. No full learning delivery or institutional approval claimed.",
+      "scope": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
+      "disclosure": "Browser and menu review only. Hosted CI, game deployment, school approvals and real-service verification remain separate.",
       "requiredReviewFiles": [
         "data/operations.json",
         "data/blueprint.ts",
@@ -54524,11 +54563,11 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "74a7662fdf71fff77f9f1e6e63eb5ccfbfbbaa040fa7403dbed5da9541eb1dea",
+          "sha256": "caa793c1bae4dd99bc85bec6ba3f56a1b5fd052f275472df6056a98d838bdf7c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-live-20261220.md",
-          "method": "Review current-task/route changes, governance schemas and latest user-authorised queue. Preserve historical entries and frozen public record objects in the additive projection; no real records/configuration. Current23decisions/curriculum/experience invariants separately checked."
+          "evidence": "docs/production/browser-review-189.md",
+          "method": "Direct comparison with prior source daee140d1cd9f382d34e0dbd1751793f5a245a7b912c1c9f574d1bfa50552596 limited to browser review 189 and its scoped evidence."
         },
         {
           "path": "data/blueprint.ts",
@@ -54564,11 +54603,11 @@
         },
         {
           "path": "AGENTS.md",
-          "sha256": "97b7242b9a0e3e2b7e0dca9de0b563f0b353a3d59954fb11006e4746b84ded8c",
+          "sha256": "4020a94a7af96e0b266770568b1d689dee728e1912a2245269a4b211dca2438e",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-live-20261220.md",
-          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+          "evidence": "docs/production/browser-review-189.md",
+          "method": "Checked prior source 97b7242b9a0e3e2b7e0dca9de0b563f0b353a3d59954fb11006e4746b84ded8c and bounded review 189 status delta only. Prior decisions preserved. No release approval."
         },
         {
           "path": "README.md",
@@ -54772,11 +54811,11 @@
         },
         {
           "path": "data/wa-assessment-readiness.json",
-          "sha256": "880513f4f6b666f22c4cd1e75a7718447144f236366e17c04275195ec11a36a0",
+          "sha256": "9eb054a62c6547a60200185f0467ddd4d42adcb2a9f460ac150f89142a63c7ea",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-live-20261220.md",
-          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+          "evidence": "docs/production/browser-review-189.md",
+          "method": "Direct comparison with prior source 880513f4f6b666f22c4cd1e75a7718447144f236366e17c04275195ec11a36a0 limited to browser review 189 and its scoped evidence."
         },
         {
           "path": "scripts/project-guard.mjs",
@@ -55164,11 +55203,11 @@
         },
         {
           "path": "docs/production/current-state.md",
-          "sha256": "c088120726ed27a1706f48febf69b0bda910c182a40fc19d33e766fca662e65e",
+          "sha256": "ec26dd99ebddaac110851cb58dfe7c42dad4490040c77b21d703a7792ba1cd1c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
-          "evidence": "docs/production/avatar-studio-live-20261220.md",
-          "method": "Exact unchanged reviewed version reused; existing source proof retained."
+          "evidence": "docs/production/browser-review-189.md",
+          "method": "Checked prior source c088120726ed27a1706f48febf69b0bda910c182a40fc19d33e766fca662e65e and bounded review 189 status delta only. Prior decisions preserved. No release approval."
         },
         {
           "path": "docs/production/studio-technical-implementation-20261220.md",
@@ -119197,6 +119236,494 @@
           }
         ],
         "projectChanges": {}
+      },
+      {
+        "changeId": "CE-CHANGE-20261220-189",
+        "title": "Reconcile browser checks with current Studio and Night Markets",
+        "types": [
+          "governance",
+          "implementation",
+          "visual"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Preserve current decisions while repairing the browser failures in run 50583514607.",
+        "before": "93 failures across four jobs, including superseded expectations and a real Places overflow.",
+        "after": "Local browser repairs and Places link wrapping tested. Release 188 remains live.",
+        "source": "Tania request CE-DISCUSSION-9581308e-fb08-4e53-b841-ba3abb8dc21c • CE-DISCUSSION-463f08d6-fb0a-4f9a-a34c-91e33c07f855",
+        "owner": "Codex browser verification",
+        "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex browser verification",
+          "scope": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
+          "rationale": "Local browser tests with fictional fixtures and wrapping long destination links. No new data handling, providers or permissions. Preserve current DET and CEWA gates, student restrictions and isolated preview.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Fictional account, wardrobe, learning events and local browser screenshots only. No student records used.",
+            "locations": "Local development browser and existing test server. Menu wrapping adds no storage location.",
+            "accessCountries": "No new remote access is introduced. Existing operational access locations remain unverified.",
+            "providers": "No additional provider or external submission. The existing developer browser and test runner are used.",
+            "lifecycle": "Disposable browser contexts hold fictional practice progress. Diagnostic logs stay in the local release folder.",
+            "encryption": "No encryption or transport implementation changes. Localhost test traffic contains synthetic data.",
+            "logging": "Test output records fictional actions and rendered states. No extra production logging.",
+            "identity": "Owned account tests use a fictional account. Admin preview and student saves remain separate.",
+            "isolation": "Explicitly check that paid students cannot access preview chapters and review activity preserves owner storage.",
+            "privacySafety": "Verify that student feedback submission remains absent and paid progression preserves the Administration restriction.",
+            "applicability": "Desktop and mobile navigation tests and a CSS wrapping correction. DET and CEWA school decisions remain separately gated.",
+            "verification": "93 original failures passed across focused Chrome runs including isolated Administration, synthetic saves, both widths and three retry repetitions. Staged manifest passed 450 identities and 118 modules."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/browser-review-189.md 93 original failures passed across focused Chrome runs including isolated Administration, synthetic saves, both widths and three retry repetitions. Staged manifest passed 450 identities and 118 modules."
+            }
+          ],
+          "reviewedBy": "Codex technical applicability reviewer",
+          "reviewedAt": "2026-12-20",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex technical scope only. No institutional acceptance.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-BROWSER-20261220",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging. Preserve sector approval, consent and backend review gates.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-20",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-BROWSER-20261220",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "Places menu wrapping and its asset hash plus 35 browser test files. No new school processing, permissions, remote service, identity or production logging. Preserve sector approval, consent and backend review gates.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "updated",
+            "action": "Studio remains live on 7c55851 while the patch awaits hosted checks.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Purpose, current direction, status and next action must agree with the change.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Studio remains live on 7c55851 while the patch awaits hosted checks.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "No poster, caption, clip, thumbnail or destination asset changed.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Check the actual poster, clip, thumbnail, caption and destination together; current, concept and historical must be unmistakable.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. No poster, caption, clip, thumbnail or destination asset changed.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Keep 13 November Chapel, 20 November teacher disclaimer and December player boundaries.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Record exact approval, scope and date; identify every rule/claim it replaces without rewriting history.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Keep 13 November Chapel, 20 November teacher disclaimer and December player boundaries.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "flow",
+            "disposition": "checked-unchanged",
+            "action": "Verified physical walks, Mara tasks, optional review, mixed outcome and retry.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update trigger, hook, purpose, theory, student choice/action, feedback, evidence, recovery, prerequisites and next step.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Verified physical walks, Mara tasks, optional review, mixed outcome and retry.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Sample data label remains visible. Paid students denied preview. Synthetic review saved separately.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update teacher visibility, review/save/reload, roles, fictional-account checks and classroom acceptance.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Sample data label remains visible. Paid students denied preview. Synthetic review saved separately.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "Gross $20, $2 tax and $18 net once. Recovery and visits tested.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update consequences, access/unlocks, economy/community rules, recovery and dependent places.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Gross $20, $2 tax and $18 net once. Recovery and visits tested.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Physical Chapel entrance, pause and return preserved. No building model changes.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update each affected building's purpose, current concept, model/candidate status, approach/entrance, interactions and next production actions.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Physical Chapel entrance, pause and return preserved. No building model changes.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "checked-unchanged",
+            "action": "Selected character fallback, earned wardrobe save and isolated drafts passed.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update selected identity/body, rig/components, appearance references and acceptance; preserve the paused blazer boundary.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Selected character fallback, earned wardrobe save and isolated drafts passed.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Wrapped long Places link at 1280, 854 and 390. Inspected 1280 and 390 captures.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Show the exact selected direction images, aerial and walking views first; superseded examples belong in labelled history.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Wrapped long Places link at 1280, 854 and 390. Inspected 1280 and 390 captures.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "assets",
+            "disposition": "checked-unchanged",
+            "action": "Only menu stylesheet and manifest changed in the game. No new art.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Record stable IDs, source hashes, current placements, source ownership, editable/export versions, approval scope and missing originals.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Only menu stylesheet and manifest changed in the game. No new art.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "93 original failures passed across focused Chrome runs including isolated Administration, synthetic saves, both widths and three retry repetitions. Staged manifest passed 450 identities and 118 modules.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Record exact source/build, actual behavior, bug/retest evidence, deployment and limits separately from design acceptance.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. 93 original failures passed across focused Chrome runs including isolated Administration, synthetic saves, both widths and three retry repetitions. Staged manifest passed 450 identities and 118 modules.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Retain 7c55851, qualified checkout and reviewed patch hash. Recheck current main before publication.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update exact source location, account/permissions, restore limitations and reproducible resume steps.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Retain 7c55851, qualified checkout and reviewed patch hash. Recheck current main before publication.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Compare dated sources in the review with GitHub run 50583514607 and the exact 37 versions.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update source links/version, research attribution, terminology conflicts and which claims are supported.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Compare dated sources in the review with GitHub run 50583514607 and the exact 37 versions.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "updated",
+            "action": "Codex owns draft PR checks, protected integration and independent live verification.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update scope, owner, dependencies, blocked items, acceptance and next actions; reconcile linked issues rather than duplicate plans.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Codex owns draft PR checks, protected integration and independent live verification.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Append dated browser reconciliation to Studio 188 without replacing the live record.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Keep the original rationale; append what changed, why, what it supersedes and downstream impacts.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Append dated browser reconciliation to Studio 188 without replacing the live record.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "updated",
+            "action": "Current state and agent instructions separate earlier live proof from pending CI.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Update operating instructions, README, AGENTS.md and successor entry; explain the change-to-page consequences.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Current state and agent instructions separate earlier live proof from pending CI.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Add scoped review, exact versions and material entry to the current public records and manifest.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Regenerate all affected public/private record, style, handoff and Markdown views; check for stale duplicates.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "method": "Reviewed against the bounded Git diff and local browser evidence. Add scoped review, exact versions and material entry to the current public records and manifest.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Run full GitHub checks on the guarded branch before game publication. Verify served files and browser behaviour afterwards."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Assess current browser evidence and the Places menu adjustment.",
+            "records": [
+              "CE-CHANGE-20261220-189"
+            ],
+            "owner": "Codex browser verification",
+            "acceptance": "Compare the intended source/build and live records, then inspect affected reader routes; a successful push or hash alone is insufficient.",
+            "evidence": [
+              "docs/production/browser-review-189.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "method": "See local browser results in review 189. Surface publication remains pending.",
+              "date": "2026-12-20"
+            },
+            "nextAction": "Review exact versions and verify the reader before guarded integration and hosted CI."
+          }
+        ],
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "playable-3d/header-controls.css": "100644:ed16a9386d8f6c41353c0470dde0df144c7a3a31",
+            "playable-3d/release-manifest.json": "100644:9da61d8580add7584c07c241a5e5de57ce517374",
+            "tests/e2e/admin-preview.spec.js": "100644:ce9eff3e86b50aeff530f871aa5b736647cb57b2",
+            "tests/e2e/avatar-choice.js": "100644:1a0170c7d652a754fd7d19f42d58da506792bfcc",
+            "tests/e2e/avatar-jacket-test.spec.js": "100644:c1b8d2b535648a3fcad2effa879c76f93d6a578b",
+            "tests/e2e/avatar-lazy-startup.spec.js": "100644:bb250ba7df1a9922f06026d4e99f24fa000da04d",
+            "tests/e2e/chapel-approach.spec.js": "100644:39b57b2a577b4e31c47855d7f46ce0c5bd9b1679",
+            "tests/e2e/chapel.spec.js": "100644:f16dec8bd808a9f023971237e1f769d1e76f2f9a",
+            "tests/e2e/classroom-gate.spec.js": "100644:f31d4a2d6a0a54e8a96c47b1b57a7302916b4d6e",
+            "tests/e2e/hair-shoes.spec.js": "100644:198b6b116b1fc514df52fe8988a9f09cfcabd43a",
+            "tests/e2e/header-controls.spec.js": "100644:dd22f4b72809719abb5c1a44da5f53ca372948a7",
+            "tests/e2e/juniper-shift.js": "100644:1296a9de7781b5506e59da92da9abba7af079abd",
+            "tests/e2e/market-destination-loading.spec.js": "100644:f52ee942a2e91418f271abc47a8182ce4f4f7cf2",
+            "tests/e2e/market-destination-turn.spec.js": "100644:eb2abe95f05dccfc1c26be7e5e15caa478fd07b4",
+            "tests/e2e/market-entry-flow.spec.js": "100644:0086fca3731fa92283784e129825871f5196b7eb",
+            "tests/e2e/market-gate.spec.js": "100644:e88aee5b58c0524642fff4a1d1d2fbf552126d97",
+            "tests/e2e/market-graphics.spec.js": "100644:7d6d53e261c356c9730f3d691668cf4b62b3cdd9",
+            "tests/e2e/market-guidance.spec.js": "100644:2a970b4c6848b8ad8f577e72619e346c7c1f9cfb",
+            "tests/e2e/market-initiative-journey.spec.js": "100644:9a4104fb0f0c390e9c7f88e5d6da728cce1e6e14",
+            "tests/e2e/market-initiative-learning.spec.js": "100644:55c97166645395fb748a9ae1d6d4ce832d8c3bb1",
+            "tests/e2e/market-reception-guidance.spec.js": "100644:1c71ea2ff94cb57e55d70e72489bcbc1ddc92c13",
+            "tests/e2e/market-teaching-controls.js": "100644:b4a087b358020db1c9293d3dc502affd1cb421f4",
+            "tests/e2e/market-teaching-flow.spec.js": "100644:8248d55b1adba487ebe73df1edd3db4363a260b1",
+            "tests/e2e/market-transition.spec.js": "100644:7e3b4de068d10ac200ff087a659c6fde82c8cb9b",
+            "tests/e2e/market-welcome.spec.js": "100644:3c2932b4674b6d1e3959bf1c3a238dcc8108ee25",
+            "tests/e2e/navigation-map.spec.js": "100644:4cf8bf80fe8eaf47ee6ccb0ef06c14061cd0bf60",
+            "tests/e2e/night-market-agency.spec.js": "100644:cf088c60c7f66ad887f19f1971dddd9b28114fa6",
+            "tests/e2e/night-market-research.spec.js": "100644:cd16046da3101b75fe869698c97726709e059238",
+            "tests/e2e/night-market.spec.js": "100644:9045311c66f4b2058790e57394c6248220bcccd6",
+            "tests/e2e/playable-startup.spec.js": "100644:b87392c882dabc5c6af853b40116a9ddc256858a",
+            "tests/e2e/queue-observation.spec.js": "100644:f00a4710df5ab4396cdc288b03bfbca062a5917c",
+            "tests/e2e/stall-refine.spec.js": "100644:632fb8aafd9e6a648bc59b9efe25ab096d4ce677",
+            "tests/e2e/student-review.spec.js": "100644:6f339ceea4f677f68d0d17b472dc551f7ec78f0a",
+            "tests/e2e/test-character-controls.spec.js": "100644:df673b87ee8645c0700477d35ef220530bec9875",
+            "tests/e2e/trial-launch.spec.js": "100644:ac89652da1f18fc6f5deb1e9df3e2a26af399205",
+            "tests/e2e/wardrobe-release.spec.js": "100644:2c9da1bb4d5d29d72fcc5da6dfec796220dd38b5",
+            "tests/e2e/whole-characters.spec.js": "100644:85f8de974c089f9795e917b3bdbd78bccbdc40ac"
+          }
+        }
       }
     ],
     "releaseHistory": [
