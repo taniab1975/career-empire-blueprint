@@ -40231,11 +40231,11 @@
           "title": "Exercise the phone joystick in the full browser matrix",
           "source": "Tania full GitHub verification request CE-DISCUSSION-f4f27416-0839-4f84-a7aa-fbfc8109fe63",
           "owner": "Codex browser verification",
-          "status": "Browser sources reviewed for publication",
+          "status": "Complete published browser source review only",
           "rationale": "The only configured project is chromium. The phone-only project guard always skipped one test.",
           "implementation": "Test-only touch fixture for Chromium. No change to product, identity, permissions, data processing, providers, learning, artwork or runtime.",
           "testing": "PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected.",
-          "deployment": "Pending technical publication.",
+          "deployment": "Published the exact technical review at 913aa2f1c1c3b6ce00380fb50601ea0819d3e280",
           "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
           "evidence": [
             "docs/production/touch-review-190.md"
@@ -54602,11 +54602,11 @@
       "reviews": [
         {
           "path": "data/operations.json",
-          "sha256": "3554450b0833e0085b2e0556f4b8f20283b89f66096f294dd82d4f55958016f6",
+          "sha256": "1d02e61c43a8d1d57b1c8254d440196f2689cffe37e6f349b3808acb88b07c1c",
           "reviewedBy": "Codex actual source/delta and current-authority reviewer",
           "reviewedAt": "2026-12-20",
           "evidence": "docs/production/touch-review-190.md",
-          "method": "Direct comparison with prior source 580e625e1bf2d2a60862db0e840f36d2ecb679aa29766b238c731536ddac7a09 limited to touch review 190 and its scoped evidence."
+          "method": "Direct comparison with prior source 3554450b0833e0085b2e0556f4b8f20283b89f66096f294dd82d4f55958016f6 limited to touch review 190 and its scoped evidence."
         },
         {
           "path": "data/blueprint.ts",
@@ -119773,7 +119773,7 @@
           "implementation",
           "visual"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live.",
         "before": "The only configured project is chromium. The phone-only project guard always skipped one test.",
         "after": "PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected.",
@@ -120193,20 +120193,21 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and independently verify the exact review.",
+            "disposition": "updated",
+            "action": "Published the exact technical review at 913aa2f1c1c3b6ce00380fb50601ea0819d3e280",
             "records": [
               "CE-CHANGE-20261220-190"
             ],
             "owner": "Codex browser verification",
             "acceptance": "Compare the intended source/build and live records, then inspect affected reader routes; a successful push or hash alone is insufficient.",
             "evidence": [
-              "docs/production/touch-review-190.md"
+              "https://taniab1975.github.io/career-empire-blueprint/production/touch-review-190.html",
+              "https://github.com/taniab1975/career-empire-blueprint/commit/913aa2f1c1c3b6ce00380fb50601ea0819d3e280"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-20",
-              "method": "Checked exact one-file test diff against c183f91. PR 63 run 50605350052 passed 302 of 303 with zero failures and one skipped. The required aggregate rejected that skip. Both local Chrome repetitions now pass and all 303 cases remain collected."
+              "method": "All four served hashes and six desktop and mobile reader cases verified. Game deployment separate."
             },
             "nextAction": "Repeat the full GitHub workflow on PR 63. Require zero skipped cases before deployment and verify the merged version live."
           }
