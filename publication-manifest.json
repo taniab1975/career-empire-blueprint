@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T09:30:26.886Z",
+  "generatedAt": "2026-12-20T09:58:31.362Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "93a7859a092182f5b5a98aca338f66e7174291d07d31c76bde52f675f83ddf04",
+  "recordSha256": "9b5bdc3a45a69c75eb7d2ce2c14ec10ee6980d3deb893495ad19bc9717134cd5",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "93a7859a092182f5b5a98aca338f66e7174291d07d31c76bde52f675f83ddf04"
+      "sha256": "9b5bdc3a45a69c75eb7d2ce2c14ec10ee6980d3deb893495ad19bc9717134cd5"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2573,6 +2573,14 @@
       "sha256": "27f4af19573824713d25dcf809f30432fb79fc032fd3ed95b7dbc5701da2aa00"
     },
     {
+      "path": "production/chapel-review-191.html",
+      "sha256": "105ba66f9a2b96f681a84ebe65c5acb1bd4054fe76c78d3278497c5088164728"
+    },
+    {
+      "path": "production/chapel-review-191.md",
+      "sha256": "74fafd1655649b11bd5c5dd3b718910ad356c47b3a963c389649eb6bdb3286a7"
+    },
+    {
       "path": "production/chapel-walk-in-release-20261113.html",
       "sha256": "d3e1a253883c949dd20a7ec175beabbb12d2caf58cf5a5d88897566570471348"
     },
@@ -3831,6 +3839,11 @@
   },
   "browser190": {
     "status": "complete",
+    "changedRuntime": false,
+    "testRequirementsRelaxed": false
+  },
+  "browser191": {
+    "status": "ready",
     "changedRuntime": false,
     "testRequirementsRelaxed": false
   }
