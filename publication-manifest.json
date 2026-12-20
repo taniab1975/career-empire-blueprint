@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-20T02:50:58.614Z",
+  "generatedAt": "2026-12-20T03:18:01.932Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "79d26439dca33c1c91796dc73ff8197fdeb00a5e3dd49c3b4b5dd726876a1831",
+  "recordSha256": "97813f16d5438c5023297da0f33b18935b58f576ed2a548f73e5dfdc861e53bb",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -86,7 +86,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "79d26439dca33c1c91796dc73ff8197fdeb00a5e3dd49c3b4b5dd726876a1831"
+      "sha256": "97813f16d5438c5023297da0f33b18935b58f576ed2a548f73e5dfdc861e53bb"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -403,6 +403,26 @@
     {
       "path": "evidence/avatar-quality-20260929/production-proof/scrub-before-Idle.png",
       "sha256": "261bf1a808c283c1f0949598ef48dd268d49e123812bf33f59b86ec554fc0bad"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/archon-A-1280.png",
+      "sha256": "43a0f79fecfce8451e81cf061ee0817db422004a9c8613626e9d67cdcac0980b"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/archon-A-390.png",
+      "sha256": "2b7d3758da4a5aa1099413e77da635bff4777924329e11e57ed74981f77400dd"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/archon-B-1280.png",
+      "sha256": "3577aa3f7c10e7b89a6aa638886f71ac1ac03a4801c265296e0052df4b9dc0ae"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/archon-B-390.png",
+      "sha256": "67c0c1d0e34ec9592c1b6525177312f3813e7b0bff6b669643dbfd825ec364b1"
+    },
+    {
+      "path": "evidence/avatar-studio-20261220/inherited-review-register.json",
+      "sha256": "847bcc5d4e5928d03fb1a509484599aa351a883d1e4e67a0df6769c2c08966dd"
     },
     {
       "path": "evidence/avatar-studio-20261220/wardrobe-1280.png",
@@ -2366,11 +2386,19 @@
     },
     {
       "path": "production/avatar-quality-20260929.html",
-      "sha256": "14a10073a4319b3c44ed2a5a4d4f5637b3148de198cb7dcc3c498b1ec0dae704"
+      "sha256": "095381bf385a5154648c17acbe2db9b83da98cb908917b477ebe000aa2b28c6e"
     },
     {
       "path": "production/avatar-quality-20260929.md",
-      "sha256": "ef2e868a67b717290648f77e90a917991c0628f8be9ec041276fae0b790a8966"
+      "sha256": "65d71e9d084929701033337da6d697d8e50b1de2610172d8954140116295de6a"
+    },
+    {
+      "path": "production/avatar-release-reconciliation-20261220.html",
+      "sha256": "c65e3f1b58b05283b0149f2a80e386b5844f64d08a2f09421c69bec8781c04de"
+    },
+    {
+      "path": "production/avatar-release-reconciliation-20261220.md",
+      "sha256": "b8196806fc63b777b00a9c23662dcccda133b25aac3ed199943de833f33828a7"
     },
     {
       "path": "production/avatar-studio-source-review-20261220.html",
@@ -3657,5 +3685,14 @@
     "baseCommit": "864ccc83b29316c683f65b2221c3b9cf41533264",
     "reader": "production/avatar-studio-source-review-20261220.html",
     "gamePublished": false
+  },
+  "studioReconciliation182183": {
+    "status": "blocked-product-release",
+    "inheritedVersions": 138,
+    "candidateVersions": 24,
+    "unitTestsPassed": 466,
+    "cameraTestsUnchanged": true,
+    "gamePublished": false,
+    "reader": "production/avatar-release-reconciliation-20261220.html"
   }
 }

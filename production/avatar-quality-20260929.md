@@ -1,5 +1,11 @@
 
 
+## Current reconciliation — 20 December 2026
+
+[Camera repair, earned Studio candidate and exact source evidence](avatar-release-reconciliation-20261220.html). All 466 unit tests pass; original camera assertions retained. The 138 inherited source versions are indexed and byte-verified, but required product-security evidence remains open. No game receipt, push or deployment. Earlier dated review below remains historical.
+
+
+
 ## Current earned wardrobe review —20December2026
 
 [Reviewed Studio candidate and verification limits](avatar-studio-source-review-20261220.html). Fresh Antonio, eight choices after exploration and earned cosmetic Dress ups are reviewed; game publication and live verification are separate. Historical29Septembermaterial below is retained with its original scope.

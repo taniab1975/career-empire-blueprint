@@ -1,0 +1,1938 @@
+{
+  "sourceCommit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+  "baseline": "d3544e129682381d397417c08bed0242d5e58d88",
+  "rows": [
+    {
+      "path": "AGENTS.md",
+      "version": "100644:99a4818d8ac5b8917c0472543bed3f931865ed29",
+      "sha256": "92aa5f85f5d807526fa3605fb8586d6cc9fa20876c6542893f4fb353327ef997",
+      "bytes": 177355,
+      "group": "governance",
+      "introducedOrLastChanged": {
+        "commit": "be85a842a3b0a00ad518eab41086c72904800139",
+        "date": "2026-12-07",
+        "subject": "Record student experience principles for future Career Empire work"
+      },
+      "reviewScope": "Standing visible-choice/responsive guidance and dated campus/Capabilities release notes; no release guard edits.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/add-students.html",
+      "version": "100644:d3dbf3d49ef07da7a288101d737c068aa0f513a3",
+      "sha256": "84f662bfa2f105e8d68c3821b2324b579ab7b4584e63065235a6118f3ac0c3c0",
+      "bytes": 4980,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/auth.js",
+      "version": "100644:73866d3e3c22125e65c5aa1ec284d89cd7100ffe",
+      "sha256": "cd0a0b1e7b16df70fae543afba7c5f00bfd9547133caa4da738e2736ed042c1b",
+      "bytes": 70559,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "0d9497ad4273c786664031d1bdefa22b0bb50bd5",
+        "date": "2026-12-16",
+        "subject": "Add teacher sign-in shortcut and Initiative lesson launcher at Night Markets"
+      },
+      "reviewScope": "Teacher Market resources branch checks verified server user and teacher profile before static public links. It does not establish deployed RLS or whole-auth acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/create-class.html",
+      "version": "100644:240265f488abbcbc97e3d75195bd2804da639f06",
+      "sha256": "7a09196b40a0426dfe93afe1f20e81f0bebeb2e9c4ce31b35825fd633f2383c1",
+      "bytes": 4388,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/index.html",
+      "version": "100644:99590c4154dc3314cfc8cb5c864bb91010367a54",
+      "sha256": "63df71ef67c0f8fbb514b43ad8bb1eead824926fec5c84a039fe4289f7df117a",
+      "bytes": 4878,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/manage-students.html",
+      "version": "100644:0111e0a3ec8e84dab25542f78d5a9e483e6edb71",
+      "sha256": "3e54faebc57b2f4779edad49435d2e4e992356f32c9794809a250f61f6269f97",
+      "bytes": 5262,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/student-login.html",
+      "version": "100644:a82e47183eb2e98729db9fbe3d1ad16e4287fed1",
+      "sha256": "d8e2d86d2c31a0a0cce4dd5213a4d7cb350f4b67ca617e07190279b38d8b8efb",
+      "bytes": 2846,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/teacher-login.html",
+      "version": "100644:66637edacb0a4f2773b5ed6c8b0902a004b87cec",
+      "sha256": "ebb4cc74b689bbf8acd7aeff422c9a860b81ad1589a0db0ca9d077ba83c85518",
+      "bytes": 4073,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "0d9497ad4273c786664031d1bdefa22b0bb50bd5",
+        "date": "2026-12-16",
+        "subject": "Add teacher sign-in shortcut and Initiative lesson launcher at Night Markets"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/teacher-reset-password.html",
+      "version": "100644:19538455e94172bf8cc58775c9857c1451f7fc7d",
+      "sha256": "30309c91d1dc6aed793bb2177bb25795e25acac55231df2f63f52956803f6978",
+      "bytes": 3860,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "auth/teacher-signup.html",
+      "version": "100644:170fad94213ef1fb0c1f3809ae591afb3d389ee1",
+      "sha256": "409d2a99106d228b75d047cef3109a6fd2a706808684908a23382c934bb6fb4f",
+      "bytes": 6215,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "dashboards/community.html",
+      "version": "100644:b0f8cc821e5b96c5545841d079c62bb5e8a74de4",
+      "sha256": "894630af4cf05d6284e0e5a379ed5ad36f5b923a25de4d2b04be8d4f48312a58",
+      "bytes": 3827,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "dashboards/global.html",
+      "version": "100644:f4d80803c2311ae0fcb6bbfc38135323b14c5e7e",
+      "sha256": "d4a5732839041b10daaeef33beac8b5b21b4235b21d92c25636cc4bf03f9f91b",
+      "bytes": 6166,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "dashboards/leaderboard.html",
+      "version": "100644:2c231d5cdff2cc6f6b70a31d40fc19b069f30187",
+      "sha256": "1b189010b23b29d5cc1d46a7d6e3057a0c21d43d7dee0442dafc40b313a45389",
+      "bytes": 1836,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "dashboards/student.html",
+      "version": "100644:fe2cbdd256f99c9c5ebc1a8b0185e1dd3b1c3f5b",
+      "sha256": "a16fe08cf0569f6703085fc888946649e67f86b1314d4ce25845d7e57fa68fbb",
+      "bytes": 10226,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Public demo skips account backend scripts; ordinary account entry retained. Isolated demo is not a real student account test.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "dashboards/teacher.html",
+      "version": "100644:2fb5c1c2544dabde78e2711f9a8a1b4336838faa",
+      "sha256": "0f37646016089cd71434dc71365804f6b7992fc1d9d1154015f554bb6bced6e2",
+      "bytes": 17469,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Existing matrix/theme integration. No server authority changes or real account acceptance inferred.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "index.html",
+      "version": "100644:3750ebcd31573eb50e6db81ba0bafece0aacec91",
+      "sha256": "11f311fac7dd27257e7eb0be5678fba31f64062a8730d0ea58617833408d3b62",
+      "bytes": 207371,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/juniper-cashier.glb",
+      "version": "100644:daee77a054323545739b85318ae065921ab23d67",
+      "sha256": "06071f68ecaff7b60dd4814c473c2858a2702c06fba02927367c0839c0cb5368",
+      "bytes": 4806932,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/juniper-chef.glb",
+      "version": "100644:e52686ba9519e420a96c2ffe132921d02dfa1b6d",
+      "sha256": "e2e7a7424b471445e36626d454d3264ea66b70af08640aec10a50f162120e973",
+      "bytes": 4514404,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/juniper-cleaner.glb",
+      "version": "100644:10ac43b55406a0138108b33a4e94ba936369b3ed",
+      "sha256": "248a068da4dc98ce633808f85f5e0aa5d4710bd2ffbe8583c2411be06f6be55c",
+      "bytes": 4708632,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/juniper-owner.glb",
+      "version": "100644:fae090429070d3f97684cd1f94ca999644ba8528",
+      "sha256": "961c755e39ca3e36e45a08a3e74a55db5c847539050feee67523aff837ee5aa8",
+      "bytes": 4481868,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/juniper-waiter.glb",
+      "version": "100644:a9b0122e1f1c74ea963189745aa6e734871cca90",
+      "sha256": "55cfd3d3c906ca9dec2a2380cae2a6484338521fc6cfbd6eb4aed338c174bd6b",
+      "bytes": 8769608,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/lantern-cashier.glb",
+      "version": "100644:a9d56a314a3fed6e8ea28a19ef44ff5cd5c15d5f",
+      "sha256": "8257e984586168d33c35994223305a0ebdfe1755021f4f94451b7ea787eba546",
+      "bytes": 4255144,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/lantern-chef.glb",
+      "version": "100644:05add26fb39f8a746bde57a7e281998ae1a0d243",
+      "sha256": "ba7e0a03a607da913daeac74fefde67089d190a049983ce34fecd000b4ddacd3",
+      "bytes": 5002984,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/lantern-cleaner.glb",
+      "version": "100644:8410980ed9e2102f31de7967cae0ab0c25493cc2",
+      "sha256": "7ac7dafdf7bf4d86750183880160f222c694b97481146a1779b621764feb9ba8",
+      "bytes": 4479928,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/lantern-owner.glb",
+      "version": "100644:968daad58e5028c67e4d02c90f2db06b92aeb9b5",
+      "sha256": "242df17a0549516c2c082162aba2b2b2f368dcd6ba71f98f1a0a24266abb149a",
+      "bytes": 4193324,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/lantern-waiter.glb",
+      "version": "100644:0397dd00af1faeeb50f23c9175ceffbad65c5546",
+      "sha256": "ff6b52a61011d3b896d31ba266ce6b27870e9700551746482a1b1709ef841b48",
+      "bytes": 4658376,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded board-staff GLB; exact manifest byte/hash parity, glTF2 chunks/images/bounds verified. No regenerated mesh or exhaustive visual fit approval.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/board-staff/manifest.json",
+      "version": "100644:b341391d330d51102a7331223f07488be1a2274a",
+      "sha256": "25bc3b5cf269420095ba54d6c6d6f52cd92e32437dc9c5dc97df7be5241c4ee7",
+      "bytes": 2345,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/cerys.glb",
+      "version": "100644:3f261140931cc7493c31ee5706d99c26052351de",
+      "sha256": "4c4126df6ba37b41a3196e5e89bc6967d1b12c31b39486e3f30e5db3f3cdd2a9",
+      "bytes": 3800048,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/che.glb",
+      "version": "100644:1974af83fabc45f17fb849fbbe3247a456129c2b",
+      "sha256": "7e2acd2445335d233ca971a742a86fa8561d64b58357903dc3aba1369a49405e",
+      "bytes": 3442736,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/duel-incidents.jpg",
+      "version": "100644:e5c29603c95961766c3f893e6d6607c0930cc776",
+      "sha256": "2eba8f1484a50b389d1c62992a182af72d16687566c6c1c1f2f1f5a70bc93801",
+      "bytes": 466368,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/elizabeth-quay-twilight.png",
+      "version": "100644:8091e9c43e5dfebad0ae9fb08412938f0848286c",
+      "sha256": "727ba5e30611e17b2bcaac5a7c78b4451c85e6a6aabf7527d2021c8cca21d62c",
+      "bytes": 2996156,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "77d000d044419a7c395652b8d6be043344e85934",
+        "date": "2026-12-07",
+        "subject": "Release Perth night market, critic cameras and guided lobby with on-demand seat details"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/hannah.glb",
+      "version": "100644:8b95ee128628a0c24ed76e4bb2b2bf3fa1cb0923",
+      "sha256": "89dce2f261671199bb86bd8ce5c207048389ae315141e2e84bc04389ea2423d1",
+      "bytes": 3711692,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/missing-order-still.jpg",
+      "version": "100644:87648b680b0d5a9861053ce89416fcfe7e940175",
+      "sha256": "6dca9bb3d225a6fff1d9394ed19c9c328a76b73bba4dacb5d23289de6a31b3fd",
+      "bytes": 19016,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/missing-order.gif",
+      "version": "100644:b1f829c368c9ccdcaeba79e98da0dc73ef79a629",
+      "sha256": "39c46bde2386c16a413756fd884adb3a74d3486ca03e46ab320f4b745b3556cf",
+      "bytes": 2436665,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/missing-order.mp4",
+      "version": "100644:2023282ae1f5675db443c751301f2baccaa65557",
+      "sha256": "708531631086c7d4e378231e2e989f17dea522f054c3e0c904b9f0505ae88faa",
+      "bytes": 5548168,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archival incident film; sampled visually, format/duration/stream and live bytes verified. Audio not auditioned; runtime uses GIF/still. six-bowls has black final sample.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/silent-till-still.jpg",
+      "version": "100644:b6f29f9fa8c5b855cd1b0123d21801e0379afc5a",
+      "sha256": "2aafda737ef47ab9df52cffdf983fab5b2d2ae463522c5878bf2c802d6a44e1a",
+      "bytes": 16503,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/silent-till.gif",
+      "version": "100644:b94755ef7cf63485a2b16adbc4f22b489e84c56e",
+      "sha256": "7a1d05f6055660474784850e2bed812b44bf1248c9f099d0eed33c95dfda4f74",
+      "bytes": 2096152,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/silent-till.mp4",
+      "version": "100644:c4e84f57c5dea68ab1e785e403c7425e955e3edd",
+      "sha256": "892b449052b60ef6bca58b766000065249d29ad76fb9b8b0ac5816e966626e9d",
+      "bytes": 3499040,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archival incident film; sampled visually, format/duration/stream and live bytes verified. Audio not auditioned; runtime uses GIF/still. six-bowls has black final sample.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/six-bowls-still.jpg",
+      "version": "100644:e4e77933a0f977b0206c9de5657f15e2b3188cd4",
+      "sha256": "cc552dfe70f86fc36f2d9caecf4608472b722bcf1bb17bccb6d15a765b863e5a",
+      "bytes": 17650,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/six-bowls.gif",
+      "version": "100644:f37954f3fbc1cfa5193a22bd0de384bfedf53c17",
+      "sha256": "838a45113eb0c4c2ae37fca6602f8538cc020717c4977cd7825dca876e569023",
+      "bytes": 1855304,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/six-bowls.mp4",
+      "version": "100644:70aecc272855e1263ee1e189cc4a7e839802072a",
+      "sha256": "faa014c73189133834b277e809f3ee784287aa5ff6743f3568988dd5f0425c11",
+      "bytes": 3190825,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archival incident film; sampled visually, format/duration/stream and live bytes verified. Audio not auditioned; runtime uses GIF/still. six-bowls has black final sample.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/spill-at-the-pass-still.jpg",
+      "version": "100644:76f328cf9239043eac814e14da90c2524bcaf97e",
+      "sha256": "a2b94c2392532ddf045de432e5f7d5692305eecbd7ae447697f28ff4aa2bfb81",
+      "bytes": 19731,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/spill-at-the-pass.gif",
+      "version": "100644:392335beeebf57c241392ec3d835e4d8ad8e3adc",
+      "sha256": "2bfcd1c2032c929033af6ee4383917120ba69dba4648982746974ea3bf27ea6a",
+      "bytes": 1686870,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/incidents/spill-at-the-pass.mp4",
+      "version": "100644:cd45bab9bde5619260dfa2504bd4b41fe7152da5",
+      "sha256": "6b6cad1497a297252f5ed243447f71daebcc440a203e56852243beb502881e31",
+      "bytes": 3685897,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archival incident film; sampled visually, format/duration/stream and live bytes verified. Audio not auditioned; runtime uses GIF/still. six-bowls has black final sample.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/intro-still.jpg",
+      "version": "100644:4e0401f1de15939eb75cc4ef93c7cef72752fa13",
+      "sha256": "59785ffd6457b8aad1abd11ea6e7959e1990e99b254253cfc6b2f214eccc6eb4",
+      "bytes": 55943,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/lantern-cook.glb",
+      "version": "100644:3e42c96b19d5f4ddde92d4c0838fd6222cf6c56c",
+      "sha256": "d7dedd6ca4569b4944e1bdc393c562c1be41da03de63e171804907ee60d11f42",
+      "bytes": 6602284,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/lantern-server.glb",
+      "version": "100644:6d4e7eb56589dede20eb2eec4e9f79f6653be9b9",
+      "sha256": "8ff0b30783beba573ceac89c9ff990dd7545fc31fa1d4c53124eebb0e3b12dd6",
+      "bytes": 6220912,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-critic.jpg",
+      "version": "100644:3b7cf4bc96f4bd0d6770bbb9f3f16db828a619dd",
+      "sha256": "45e756db047412d15f6a70da6e625c4b986ed29cfd403257f18cfc51e188a692",
+      "bytes": 213314,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "46ee2072bf554b4b0d24b1a684bd6717429c97aa",
+        "date": "2026-12-04",
+        "subject": "Stage Market Critic and closer restaurant replays with separate shared-screen growth trial"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-gate-intro.mp3",
+      "version": "100644:d9bedde5af189c016b64454203d979c91285d3c8",
+      "sha256": "96b7d494824d9385c88867214d7e15e71fcda4ba56910dfeb7df6038598d4a53",
+      "bytes": 155448,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "c5f262ca211c3b67eda2fb4f141ddd0abb62ad17",
+        "date": "2026-12-02",
+        "subject": "Open the illustrated noodle market gates with the market intro cue"
+      },
+      "reviewScope": "Existing intro audio; codec/duration and served bytes verified. Audio editorial audition remains open.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-npcs/customer-a.glb",
+      "version": "100644:b67617a695130d5ca33aa789e325e8b0071dff60",
+      "sha256": "02c806fc0770b9fcbc18250ee7fb9e60d640e39acd757f10bb7ea63404d59dee",
+      "bytes": 1359728,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-npcs/customer-b.glb",
+      "version": "100644:d990d566989b0f80d72bc9ffa2f43c6463175de7",
+      "sha256": "fc79fb59df9a2690210a787448ca400838d53953172e71a9cc87ecdab543b824",
+      "bytes": 1304484,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-npcs/customer-c.glb",
+      "version": "100644:ee910950cc10890975a67b5378f8f03cb92b1700",
+      "sha256": "7d62ece0cafcf545df342b1e65513831bd90a2b5802ce2ac8582bc74fb8284fd",
+      "bytes": 1553864,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-npcs/customer-d.glb",
+      "version": "100644:47b5ec260ca4a195e1f092ed14fdd8082c4bf910",
+      "sha256": "9809ab28c562ff6f1c41bb85eabcb19dc6f1882cbc7ee828fe03591473782d39",
+      "bytes": 1375024,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-online-18.gif",
+      "version": "100644:365bb4b5305367a7b299f60b4b9d0d980aef3a3c",
+      "sha256": "8886c3816f352d0322c69b0c6e1531dc78d9a4238eacf7dfb6c1dc40b3f52f0b",
+      "bytes": 3189509,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-online-18.jpg",
+      "version": "100644:8c727cb5aa0545a68565c9daa986fe92cda19728",
+      "sha256": "02e09777aefeb6c0a34d3662945fd40527bd112d672c1a1be052cdc0eec58410",
+      "bytes": 173094,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "b08517a1e56f0b00f34a35734605b05ca5be647e",
+        "date": "2026-12-04",
+        "subject": "Launch Race to 12 beside online play with mode-specific Number 18 introductions"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-online-18.mp4",
+      "version": "100644:f5a033a6e71bc6b056fca6262b1e8018aebcb7d1",
+      "sha256": "ccbf04b85169e67cff1a4e23c12d24511538571052bb9602974686d05d412655",
+      "bytes": 2683293,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "b08517a1e56f0b00f34a35734605b05ca5be647e",
+        "date": "2026-12-04",
+        "subject": "Launch Race to 12 beside online play with mode-specific Number 18 introductions"
+      },
+      "reviewScope": "Existing film, format/stream/duration and live bytes verified; full visual/audio editorial acceptance remains open.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/market-race-18.mp4",
+      "version": "100644:f079968cb2a912c9a154f1d3cbeddb2ddcc78790",
+      "sha256": "f6be76f3f86c173383a3eb9ae99bb93adb5c7eeff41ff0ab39597be7045c9333",
+      "bytes": 2707525,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "b08517a1e56f0b00f34a35734605b05ca5be647e",
+        "date": "2026-12-04",
+        "subject": "Launch Race to 12 beside online play with mode-specific Number 18 introductions"
+      },
+      "reviewScope": "Existing film, format/stream/duration and live bytes verified; full visual/audio editorial acceptance remains open.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/missing-order-illustration.png",
+      "version": "100644:e7b6619288683366889a0831450d692a26470a09",
+      "sha256": "9cd3b90adf5fa7c8c2e8acd3d26e03e071a06b54950cf47505709aa6b479f06e",
+      "bytes": 506406,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/noodle-rivalry-hd-poster.jpg",
+      "version": "100644:f2f04663144b500df0b76c78aae5c467ea364ad7",
+      "sha256": "6b1a5ae33f1414176bfcc3e3937e430b88b677ac17432bf812b8628eee5a12d9",
+      "bytes": 562812,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "3483de8cadfea5622528d7e020e643d32fba8c24",
+        "date": "2026-11-27",
+        "subject": "Open the market gates and show the HD tutorial beside New Game"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/noodle-rivalry-hd-territory.mp4",
+      "version": "100644:668d4ff0ec641117a3b5c9e629e35ebd8466f7ab",
+      "sha256": "35ebcb3000b8532939e6766ad0e0d9f414194a90ca0d6ab54672ed945e667dcb",
+      "bytes": 7238431,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "3483de8cadfea5622528d7e020e643d32fba8c24",
+        "date": "2026-11-27",
+        "subject": "Open the market gates and show the HD tutorial beside New Game"
+      },
+      "reviewScope": "Existing film, format/stream/duration and live bytes verified; full visual/audio editorial acceptance remains open.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/rivalry-gate.jpg",
+      "version": "100644:ab8e8b88a52bc936eeae1a6c805d293ea9eee6b1",
+      "sha256": "d16b508a7aacf9bedc183c3beb32c08a150304b841347c20c085a320de465539",
+      "bytes": 1192601,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "c5f262ca211c3b67eda2fb4f141ddd0abb62ad17",
+        "date": "2026-12-02",
+        "subject": "Open the illustrated noodle market gates with the market intro cue"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/seated-market.glb",
+      "version": "100644:8bf63bb34ebdbd853061aa20182d95a9946fd8b0",
+      "sha256": "2575e6804baad0d6d15c69e5d1543dbba38f039d3df2a0aadb64dd7a8867468a",
+      "bytes": 2124864,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/seated-visitor.glb",
+      "version": "100644:2cfdd32da3685be1f39cc40911c72ea917f293b7",
+      "sha256": "2f2972c1d998f0a31eb4636854e6b16a44c1cd20d7bd2287b104e02e1f283c21",
+      "bytes": 10342552,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/shop-chef.glb",
+      "version": "100644:1974ab778168358033672eb3bff117a7e5833d74",
+      "sha256": "c6c2adc8c974ebe720d089a2a6431635f5f1c12fd0ab5da206d3c06693bf8acb",
+      "bytes": 6052076,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/silent-till-hero.png",
+      "version": "100644:4def1e2e9763538d1c1b7b862288749d06db67ed",
+      "sha256": "36f46574abb6d84133ff513204a51cdef9babbd57071995a2b4ed1ba396ea397",
+      "bytes": 451290,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/six-bowls-left-hero.png",
+      "version": "100644:b0e09a769cf4f607b70f063db646b22ad522b7dc",
+      "sha256": "16eb3b653e93102f2db701302372d227ca8b554c044f4dd9f050c7129ade6a6a",
+      "bytes": 467148,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/south-perth-dusk.png",
+      "version": "100644:2b6cfb7a0746e5068fc5b814299b49669260c867",
+      "sha256": "a424c1985715c837c663086737a6b1dca2dac14cc2b27d790100909c78ea4956",
+      "bytes": 2686081,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "d2fd4acc701f437bfa81b055a2113274f428dc14",
+        "date": "2026-12-04",
+        "subject": "Frame the South Perth waterfront for Lantern and give each Archon seat a full-board camera"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/spill-at-the-pass-hero.png",
+      "version": "100644:5225eea0a357b1b7ef47f90d752bd0191b118ce5",
+      "sha256": "b0dcf1ff58056fb15277bb99031fe5832903446c346dfbd3ec9507a3bbfea1af",
+      "bytes": 517208,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/stall-crew/cashier.glb",
+      "version": "100644:33e63c573bb7354b3bed29914ac6d7fa50331ac1",
+      "sha256": "926d57c317525f0c40246409b37a2a57475454140dc42267f3f2fc459087bac8",
+      "bytes": 4849700,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/stall-crew/chef.glb",
+      "version": "100644:20779fce49bd784e90d9ca047b24f00e85c181d5",
+      "sha256": "f40b76f3d8c23576495af863c9954d88537868a0034ee56eacf1f0ba27a7940a",
+      "bytes": 6052112,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/stall-crew/owner.glb",
+      "version": "100644:96cbf4c712df13565b4ec6314a06687a281b2d6a",
+      "sha256": "c24aa64917cc2e6b6779ddac2cb997d5e2c9bd4a922ccbda19345308beece011",
+      "bytes": 4770324,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/art/student.glb",
+      "version": "100644:8583f2c4c1c629a6304addd855d51b32303e5b83",
+      "sha256": "6dd45b083d901f59047e094a2ececd2e8b2e555cf5a137d3a48200941b688e56",
+      "bytes": 1279952,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Existing embedded character/crew/customer GLB; glTF2 structure, finite bounds and embedded buffers/textures verified. Named cast appearance preserved; no exhaustive animation/fit acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/duel-market.css",
+      "version": "100644:1fe572de0f161e9f2a17bc2e360543c0a4685720",
+      "sha256": "330a9f2142b22c6eb433bb37330a657da7a2afc95e5285dc5dd6b8c741e53ed4",
+      "bytes": 6134,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/growth.mjs",
+      "version": "100644:e6f08fa00a050c86e863ad0be8bb7d3b4120b202",
+      "sha256": "56c5458c2406d2bdbad036c482211711888bc1cc9428ef5552dd938bfa67c636",
+      "bytes": 1782,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "254e3f9fffec441c9ab52bc92a922445965e8600",
+        "date": "2026-12-07",
+        "subject": "Elizabeth Quay waterfront, opposing noodle bars, camera and memory improvements, shared screen play"
+      },
+      "reviewScope": "Territory/route/closure/permit and protected-shield scoring. In-game outcome is not academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/incident-film.mjs",
+      "version": "100644:b91b35460ae3ffc1674b18186c93ca272fffce78",
+      "sha256": "7a016a94f6c934e9d6efc97eb6e66e506d183901087082f4c422efbc6eedf685",
+      "bytes": 643,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "IMG GIF/still selection; reduced motion/inactive/autoplay and alt checks cover all four incidents. MP4s are archival variants; audio not auditioned.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/index.html",
+      "version": "100644:26789b6ea3c124564372a77150056b4a995cae6c",
+      "sha256": "2a41be78718230e22ad63e81108ca74ca5071fdcf5c13c79e93b230b65c36755",
+      "bytes": 71261,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Hosted room/seat endpoint and request orchestration retained. Fictional entry/camera tests block backend; real room isolation and server authority remain open.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/juniper-service.mjs",
+      "version": "100644:33232c17f11501aa2f15acf9bc0dcfb94b233110",
+      "sha256": "be5f91a2261e4a0715ba3a5dbfdd55bc39462c8bb430280ba04158a89cd226c2",
+      "bytes": 10929,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/market-mosaic.mjs",
+      "version": "100644:c4a5f03c8b601f3c4b4c9b06fd37496fc8fe663d",
+      "sha256": "45e9f61d231c1a612fb862d0a41e90c0be1b67aa075c60789bf4ab3403369e87",
+      "bytes": 8359,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Local generated SVG territory motifs and unique IDs, no network or account storage.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/market-race.html",
+      "version": "100644:dc45007e66f3bb04417f6b50716516d9cf5336a5",
+      "sha256": "c73a88ad1349246c5165df64a065c498d98177ecf7a08379a4bab9b9e08d48c8",
+      "bytes": 160,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "77d000d044419a7c395652b8d6be043344e85934",
+        "date": "2026-12-07",
+        "subject": "Release Perth night market, critic cameras and guided lobby with on-demand seat details"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/market-reveal.mjs",
+      "version": "100644:bb330669372eefa432060cd03c7861fabdae9816",
+      "sha256": "50ecda9e91d8e44054a3b4ada9f4689902c3e23fafa8a305ce385775dd1ff21a",
+      "bytes": 970,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Local canvas restaurant reveal; reduced motion completes immediately, no account/reward writes.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/noodle-story.mjs",
+      "version": "100644:e326b3ab67abb064e1b1653013cac131da217f5c",
+      "sha256": "ac8dbc176f030d34e1b265ece12d77301b0257eb4ee9b1aac2bfba4270e54f34",
+      "bytes": 5021,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/parallel/gameplay/board-camera.mjs",
+      "version": "100644:500f54807e88921be18edc11a2a587116af17e23",
+      "sha256": "1e4b978b720fd36864260461b4b169b82a462abd8327941f90aebd482c15b178",
+      "bytes": 1411,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Inherited defaults conflict with original two assertions. Candidate restores recorded pose and unfocused min7.8 in implementation, retaining focused/seat views. Inherited version is NOT camera-qualified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/parallel/gameplay/match-client.mjs",
+      "version": "100644:cfdceaa72e04ed04de5b58807f0099344939d8d7",
+      "sha256": "2267b32f4e5762be60a6cfb2da0933ee3974972f1d09514dad755ea2b23dd053",
+      "bytes": 2811,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Abort/stale-seat/read-write ordering and busy cleanup verified using fictional transport; no real match/room authorization test.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/parallel/gameplay/plaza-doors.mjs",
+      "version": "100644:bc1761ae81a6c714cded841f55c5d8868b8acad8",
+      "sha256": "772b49f0452e5287c614ca980dc9d98e258b944561bed0fcfb06b00466ff5868",
+      "bytes": 2630,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "3483de8cadfea5622528d7e020e643d32fba8c24",
+        "date": "2026-11-27",
+        "subject": "Open the market gates and show the HD tutorial beside New Game"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/parallel/gameplay/seat-view.mjs",
+      "version": "100644:db722bc92dd2862a9dbdc5be0dd1ec199a800491",
+      "sha256": "0b08365a7df4adf7086cd6f235d6eb018fdcf267e0905ef77fa1b966bed793f9",
+      "bytes": 422,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "03b4bb39fb44d23d5569109a090094e5e04f1e6c",
+        "date": "2026-12-04",
+        "subject": "Add eye-level camera from each team side and a one-click eye shortcut"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/preview.html",
+      "version": "100644:351b8bf241d8bdbbb205b646293917797d73d7d5",
+      "sha256": "94c903b6a437adac8d88e57eb20969373d69fdbb5b2a0df23c95c9712114ac3b",
+      "bytes": 4758,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "5de4efa51eff876a5348053cb36acbbda06f5162",
+        "date": "2026-12-11",
+        "subject": "Reuse idle shadows, preload board modules and highlight legal moves"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/preview.js",
+      "version": "100644:e17c53204c2dc52dbe47456b5ac3c5df51466561",
+      "sha256": "a0204133235e55b7688a863e02c34656e9e0e6d254bad7a9a29b38d03eefa339",
+      "bytes": 107319,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "5de4efa51eff876a5348053cb36acbbda06f5162",
+        "date": "2026-12-11",
+        "subject": "Reuse idle shadows, preload board modules and highlight legal moves"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/restaurant-scene.mjs",
+      "version": "100644:cd6b77d9b2b8e58e80d392dedcedc091b3a7a5ab",
+      "sha256": "1e9cfe6ab06abbd83828ebafafb5e3ff003cca600b08608bef8bd15840a86a9a",
+      "bytes": 32587,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/static-staff.mjs",
+      "version": "100644:b3169fdf2542383d54844bafef318f628ba00ea7",
+      "sha256": "5a99c385f0643ba0e68e95ca1fbe00b1468031bfb5ff0285350f92462f83b627",
+      "bytes": 5352,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "f11c0a6b3bb763b7af163c1142e1566c60a89120",
+        "date": "2026-11-27",
+        "subject": "Release Careers Archon noodle markets update"
+      },
+      "reviewScope": "Embedded staff models, bounded load queue and finite bounds/fallback/clone/fit handling. Not exhaustive GPU fitting.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/viewport.css",
+      "version": "100644:bbeb924550e681f960614e8e3257e1c50cc0bab7",
+      "sha256": "01d19c8612aeeb9bfeff8a52c05a1bbdfb27e026881fc34822d3018e5767a03b",
+      "bytes": 10238,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "5de4efa51eff876a5348053cb36acbbda06f5162",
+        "date": "2026-12-11",
+        "subject": "Reuse idle shadows, preload board modules and highlight legal moves"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/hosted/viewport.js",
+      "version": "100644:932d001ac2f115463ee6f27d7865dbdf86600eba",
+      "sha256": "8511e8017e173c43a147c7b3f7d3301c1a918ff918d6e1b95cd239b7c34bbfbe",
+      "bytes": 2211,
+      "group": "archon",
+      "introducedOrLastChanged": {
+        "commit": "99db8cc6eebce34aea8ecafd91b4a71eeb47fe54",
+        "date": "2026-12-09",
+        "subject": "Use looping GIFs for Archon intro and four incidents"
+      },
+      "reviewScope": "Archon presentation, staff/restaurant/plaza/seat views or story integration. Source identity/syntax and fictional renderer/runtime seams checked; no real multiplayer/classroom acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/archon-careers/index.html",
+      "version": "100644:bfe21d1e8b26620d8e626347763cee1e0f491dd3",
+      "sha256": "d6abb6e837f4a733cce79d2b978cd0a712f88d68166b2086def79afead4480a6",
+      "bytes": 6427,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/avatar/index.html",
+      "version": "100644:3bc7b404daa820c52250aa392c639b86b570fd29",
+      "sha256": "055e6161b11f67d67fb8c0c76579fabdcfc399f4191702ac6b58ccdcc7d4b439",
+      "bytes": 7774,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/est-prep/index.html",
+      "version": "100644:64524caa481d2ca5f6d0a5f0caef5c8a55532014",
+      "sha256": "78c60ba67f19ae74950eb3312e3971b3c20b8c9e51056f2dbf751a26fd65b6e9",
+      "bytes": 9301,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/initiative/index.html",
+      "version": "100644:837e1b37a3ceb2c2c9e3e2c01532a37cdac82d2f",
+      "sha256": "c30f478d460ff954387e208b6f45b4dccf8e87daab25edb0d6bbe4c68a1453b6",
+      "bytes": 13792,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/initiative/parallel/learning/lesson.mjs",
+      "version": "100644:b0d5525217664643f882e5c05cf4fd9c9bc2053d",
+      "sha256": "5053752153d68fc8729f6f48d2f27a8138741ca50aa958b1127528561265c51f",
+      "bytes": 8967,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "24d9698a36e50e06e35caa4d0c70aa5c1c5a3ba2",
+        "date": "2026-12-11",
+        "subject": "Let students save their five Initiative worksheet responses as PDF"
+      },
+      "reviewScope": "Shared validated read-only library, host-owned persistence, worksheet Notes and local export, teacher review required on drafts.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/jobs/jobs-market.html",
+      "version": "100644:cfa7dbec2c8b6fda575b6d60fa1b3915757c41c0",
+      "sha256": "e5b3e323b1a2d47adbf0c819bbfbca5f0f8103474cd49ca123220e18b460115a",
+      "bytes": 4661,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "e75f83b620eadbc25eb272763c68a7c617494fbb",
+        "date": "2026-12-07",
+        "subject": "Bring student choices forward and show one field guide page at a time"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/lifelong-learning/index.html",
+      "version": "100644:253df5abc70b25b47bddd024e4028b39dff12da2",
+      "sha256": "7048dadfddbe3605696b2535f1b17856494241b22c6a67cf552c8462b780e30e",
+      "bytes": 8011,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "modules/year10-megatrends/index.html",
+      "version": "100644:0acb3bb1c0d81de6f13ab981d97a758ca158aec0",
+      "sha256": "119cd24fb90de8ce22caf5588e4ed41af96a28bd47b5f82f2069d47bf30df4ca",
+      "bytes": 8194,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "e75f83b620eadbc25eb272763c68a7c617494fbb",
+        "date": "2026-12-07",
+        "subject": "Bring student choices forward and show one field guide page at a time"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/app.js",
+      "version": "100644:36217231f1b214b06643908419faceceded39bd5",
+      "sha256": "5ce5ad84d5623bf334a8751a1d51987a44427bc983f47c0a26dfbdc1484c2dd6",
+      "bytes": 137135,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "d8ad7afd677cb71f49b981c8f05f3f2cb1e3efc8",
+        "date": "2026-12-20",
+        "subject": "Connect live dinner service to crew feedback, practice rewards and real-world Initiative"
+      },
+      "reviewScope": "Integrated destination loading/Market/Portfolio/Notes recovery and account/run boundaries; candidate also integrates earned Studio. Native Studio/Portfolio regressions pass, broader real-service acceptance open.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/echo-state.js",
+      "version": "100644:2c8f6fb7c388fa418fd56bab4329348244bb50e2",
+      "sha256": "807c79c9b2a3ad02fe1a651c7a5a63d7825567006cd2cb3016821b52293e86d7",
+      "bytes": 5200,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/evidence-express.js",
+      "version": "100644:87e186306f9479fe450ec2cb548ec1a7c92a2b9c",
+      "sha256": "871593f7f97e80b11fe624071e208015dd39a32c69afe7c613a8d1318b26be46",
+      "bytes": 16870,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/guest-shell.mjs",
+      "version": "100644:221b4c1d5a0f65c3b733c52ba4fc395c86098233",
+      "sha256": "1f7b67ab4ad92db8bd7313cfabee8400d856928e728489b80ead1304159a3a71",
+      "bytes": 1782,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "d8ad7afd677cb71f49b981c8f05f3f2cb1e3efc8",
+        "date": "2026-12-20",
+        "subject": "Connect live dinner service to crew feedback, practice rewards and real-world Initiative"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/index.html",
+      "version": "100644:f23d94c6f2ba51e91bf532486394e9ca6612adc2",
+      "sha256": "746b173c3313fa24821978af6928d1cf683be890fd40c8c2d17f5c442a7791ac",
+      "bytes": 14627,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "d8ad7afd677cb71f49b981c8f05f3f2cb1e3efc8",
+        "date": "2026-12-20",
+        "subject": "Connect live dinner service to crew feedback, practice rewards and real-world Initiative"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/initiative-field-guide.html",
+      "version": "100644:2c3dd1dc9e979efc25ea4ebf91fefe8e129860a1",
+      "sha256": "a6b1c05db4e513fc059699cc1874f4ef117cb8fd9730601301e66e7ce4ff2286",
+      "bytes": 4862,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "7bbcda8caef1cdc3ab97a4e13398eed624710d1a",
+        "date": "2026-12-20",
+        "subject": "Align Initiative recall, rewards and field guide with five curriculum terms and icons"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/juniper-service-detail.mjs",
+      "version": "100644:4844d561f2a269b98963e7ce7c10204e127d8cb8",
+      "sha256": "b96475ea202dadcf3d8e9e6f95136142ab17a12d7e0ecbb1965a227940f858b4",
+      "bytes": 11669,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "520d988cefd0725c5883d29f9314ea1e1639ce5a",
+        "date": "2026-12-16",
+        "subject": "Light up Juniper with five stall upgrades, three playable shifts and school market souvenirs"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/learning-resources.css",
+      "version": "100644:b13f3f9be2053253840ed07d1a2eb11e06ec1678",
+      "sha256": "fe37798cc81530722fc78b48147b1d037c22e084da28f28dbe8ce00b59165ad4",
+      "bytes": 2981,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "e75f83b620eadbc25eb272763c68a7c617494fbb",
+        "date": "2026-12-07",
+        "subject": "Bring student choices forward and show one field guide page at a time"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/learning-resources.js",
+      "version": "100644:39b46dc650f9882f6e23c9a776f7279c128442ba",
+      "sha256": "fec542842efbe46774eee564b2b8e9cb897919111daa1aa816eb1865e64f34bb",
+      "bytes": 16558,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-access-page.mjs",
+      "version": "100644:01c23a4381350be1b03bb1ba3f347627fe87796f",
+      "sha256": "806bcee286db4a1fa04ddf9f36a5bff4a6573f86dc8ac7661bd886754bd6584b",
+      "bytes": 3389,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Renderer-free retry/Notes route with memory-only Notes; it grants no Mara completion or rewards.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-entrance/market-art-sheet.png",
+      "version": "100644:d00b6f825b6201a350002ba68993dd1c2ace0e1b",
+      "sha256": "cb85966f9ea9f20cc607c492d9fa78eff81f71deedf7495578066e2894eb7f5e",
+      "bytes": 1983836,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "a0fd3309f8bbd5146bd7a4e21ba78f1be1d77226",
+        "date": "2026-12-07",
+        "subject": "Use approved Notes artwork and refine the four interactive Market choices"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-entrance/market-entrance.mjs",
+      "version": "100644:86b5a3327848ae5daa4d688bd605d97226bf0baa",
+      "sha256": "d6611fe7399db0e15d7f95043e09878a63df1e3480bcc0113db570f4fd2708e5",
+      "bytes": 11908,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "7bbcda8caef1cdc3ab97a4e13398eed624710d1a",
+        "date": "2026-12-20",
+        "subject": "Align Initiative recall, rewards and field guide with five curriculum terms and icons"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-initiative.mjs",
+      "version": "100644:03d599493fa75e617cafdbee08789cd7b009b680",
+      "sha256": "51e9e71016470e610d17532d564c06ceead378b167da9153a39a9d4cb470f3a7",
+      "bytes": 19583,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "7bbcda8caef1cdc3ab97a4e13398eed624710d1a",
+        "date": "2026-12-20",
+        "subject": "Align Initiative recall, rewards and field guide with five curriculum terms and icons"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-surroundings.js",
+      "version": "100644:e98e1939de22a8bd0dd2e212ca01062008526ed0",
+      "sha256": "2e91d685a11fa6cfa1a1199ded7df1ebe60a6ad40c2e37f7323a5370d4f37a0a",
+      "bytes": 4811,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "8365461c966e2ded27bc328602544f59bdd1a6af",
+        "date": "2026-12-16",
+        "subject": "Clarify Juniper shift signs, centre table interactions and recognise early customer enquiries"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-teaching.mjs",
+      "version": "100644:b987e90f2f1cf470f05edacf5209d9d9b490c78b",
+      "sha256": "c64cd8ae4e7a79c55fa8b6b1ad1c292fd1a31196ea8ba91ee6acc7ad9bce2685",
+      "bytes": 18740,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "d8ad7afd677cb71f49b981c8f05f3f2cb1e3efc8",
+        "date": "2026-12-20",
+        "subject": "Connect live dinner service to crew feedback, practice rewards and real-world Initiative"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/market-welcome.mjs",
+      "version": "100644:d7d65926ca69b098c47549cdcd0ed69f5982e781",
+      "sha256": "1de2f59f3fe7bab801370eb57648d29d0202179c1cb1bffdafc970ed815f0dd4",
+      "bytes": 2926,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/night-market-agency.js",
+      "version": "100644:32787606912f311755e2b9f11b4ca44bf64d0896",
+      "sha256": "51265bd89731c58bdfad4cecfa5ca39941e59a3507dcf95d3cdb781835cd15d7",
+      "bytes": 3911,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "520d988cefd0725c5883d29f9314ea1e1639ce5a",
+        "date": "2026-12-16",
+        "subject": "Light up Juniper with five stall upgrades, three playable shifts and school market souvenirs"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/night-market-state.js",
+      "version": "100644:023ae9c3a0a144d822a13a938eef164cfd9003b3",
+      "sha256": "c7664372bf8d34c648875c52d5281ca309f6a3fdc489ee836d47eda9ad09fdb8",
+      "bytes": 11287,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "8365461c966e2ded27bc328602544f59bdd1a6af",
+        "date": "2026-12-16",
+        "subject": "Clarify Juniper shift signs, centre table interactions and recognise early customer enquiries"
+      },
+      "reviewScope": "Revision3 behaviour constraints, duplicate guards,20gross/2tax/18net and limited case-note fields. Pay/practice are not independent competence.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/night-market.css",
+      "version": "100644:26fdf2705ed7c8a5ddf3008c76ab7dc830a97bca",
+      "sha256": "3b1ba27c36b49020fbc26c4fa6084494dc3657ae5a98905c3a747199767d0242",
+      "bytes": 26278,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "d8ad7afd677cb71f49b981c8f05f3f2cb1e3efc8",
+        "date": "2026-12-20",
+        "subject": "Connect live dinner service to crew feedback, practice rewards and real-world Initiative"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/night-market.js",
+      "version": "100644:e9e6399136722958d9d273946dc4916e26acc119",
+      "sha256": "d49b8b08460dd49f20132b6267f5a7cf8cc5f64859e4d8e810c6632b5e889b6d",
+      "bytes": 164545,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "d8ad7afd677cb71f49b981c8f05f3f2cb1e3efc8",
+        "date": "2026-12-20",
+        "subject": "Connect live dinner service to crew feedback, practice rewards and real-world Initiative"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/curriculum.js",
+      "version": "100644:d78e966e311b95b2752a38ce6a4eed7e892ce4a1",
+      "sha256": "dbb8671a9abe298b5d2868a4d092de101748212cf08bfb6116a94132c062e788",
+      "bytes": 4903,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Existing Arcade presentation/content/local gameplay; exact source/syntax and entry rendering checked. Local persistent progress remains distinct from academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/dragon.webp",
+      "version": "100644:5f76f6b34525c91eccbd2cc3c0ad1e228fb97aa2",
+      "sha256": "7abaa88282a4a9ae62cb0b0eabfa51fdd0918de3eecf6aa12f9341505f759653",
+      "bytes": 351482,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "5a5a7975b71825f9dd1623fd636fc573b12550d4",
+        "date": "2026-12-14",
+        "subject": "Launch Defend the Quay from Market Invaders with ten initiative waves and arcade tips"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/game.css",
+      "version": "100644:88c8a82038d62b90fb3ad691326163d7b7fae194",
+      "sha256": "f325864a2a6827ce69eb4103a8903eb673fa6df744704bfcf410c547c8e4d1f6",
+      "bytes": 9314,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "5a5a7975b71825f9dd1623fd636fc573b12550d4",
+        "date": "2026-12-14",
+        "subject": "Launch Defend the Quay from Market Invaders with ten initiative waves and arcade tips"
+      },
+      "reviewScope": "Existing Arcade presentation/content/local gameplay; exact source/syntax and entry rendering checked. Local persistent progress remains distinct from academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/game.js",
+      "version": "100644:da7b087733243772129b451033e5c22ceef45a59",
+      "sha256": "285a82a57baf37eda476c327e7acb09ff0ffe46596f22ae25b9e869a39cb3204",
+      "bytes": 22466,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Local game and progress keys quay.league.v2/ce.noodle.arcade.v1 persist in browser; never describe all Arcade state as memory-only.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/index.html",
+      "version": "100644:c51e2ed656a578f9c852c02fb51df1397d5e219d",
+      "sha256": "d4939e4b676b935bcb08d4977705a3f00edbe096bedc64d56db58bdf42fa034d",
+      "bytes": 1332,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Existing Arcade presentation/content/local gameplay; exact source/syntax and entry rendering checked. Local persistent progress remains distinct from academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/quay.webp",
+      "version": "100644:af5e73072945b0ecc1ce26ba7e9d63113dd392cc",
+      "sha256": "c05aabf46575d2bf2621ff687dcc4839b2d44f3a4d610da4546397e657da96c9",
+      "bytes": 351700,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "5a5a7975b71825f9dd1623fd636fc573b12550d4",
+        "date": "2026-12-14",
+        "subject": "Launch Defend the Quay from Market Invaders with ten initiative waves and arcade tips"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/defend-the-quay/sprites.webp",
+      "version": "100644:d2baf0e02e0fad808c1a81174b8233127d630736",
+      "sha256": "bfd8a562e7433e88c19546685d3e55021e296033da3597f49aef8408213de73c",
+      "bytes": 411376,
+      "group": "assets",
+      "introducedOrLastChanged": {
+        "commit": "5a5a7975b71825f9dd1623fd636fc573b12550d4",
+        "date": "2026-12-14",
+        "subject": "Launch Defend the Quay from Market Invaders with ten initiative waves and arcade tips"
+      },
+      "reviewScope": "Existing illustration/poster/animated image; format/dimensions and live byte identity verified. No regenerated visual or blanket editorial acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/games.mjs",
+      "version": "100644:8bbe9e94a67a11102c73ac2d0831e51c9b2614de",
+      "sha256": "bf6623c58fd28458940b89d0c40b5a49ba0031b7f9500ee1cd5de9a4e9d0b6b8",
+      "bytes": 85374,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Arcade local gameplay/scores; browser persistence retained, no academic ranking or assessed-transfer claim.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/index.html",
+      "version": "100644:b91f7884edd9a1575b1bae12051a3e0786404d32",
+      "sha256": "08dc58f522faec652c44fa890df05d82e379868e25b197b15647d1ee4df9b4db",
+      "bytes": 34381,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "864ccc83b29316c683f65b2221c3b9cf41533264",
+        "date": "2026-12-20",
+        "subject": "Strengthen Initiative recall, feedback, explanation and evidence across the market arcade"
+      },
+      "reviewScope": "Existing Arcade presentation/content/local gameplay; exact source/syntax and entry rendering checked. Local persistent progress remains distinct from academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/market-cast.css",
+      "version": "100644:d8c7c7b5139a9ab7caa279ec7f3f22ec26c9b934",
+      "sha256": "7cd4bbe7ab9f55065aa828f24fcf8d2de24478972227b94f2fb08dc553f0da04",
+      "bytes": 151676,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "82bea2334e002c231ca6ce682442a2a90870fdf5",
+        "date": "2026-12-13",
+        "subject": "Concentration: render the original market cast and illustrate progress with Archon enamel"
+      },
+      "reviewScope": "Existing Arcade presentation/content/local gameplay; exact source/syntax and entry rendering checked. Local persistent progress remains distinct from academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/noodle-arcade/wok.css",
+      "version": "100644:ea729ffcc15faf1644c7c361de01f7e07630f72a",
+      "sha256": "6def0cc003e6394458fa09eb5f8e5c5a17b5d56cf8c1b20d3d18f14c27186f06",
+      "bytes": 17430,
+      "group": "arcade",
+      "introducedOrLastChanged": {
+        "commit": "14188cd2d90c6adec557027e78c22225b51cb9fa",
+        "date": "2026-12-14",
+        "subject": "Wok Stack: race a rival chef in Dinner Rush"
+      },
+      "reviewScope": "Existing Arcade presentation/content/local gameplay; exact source/syntax and entry rendering checked. Local persistent progress remains distinct from academic mastery.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/opening-chapters-state.js",
+      "version": "100644:69d08a5daf59ad0300e5bb59f278d43fcf59af75",
+      "sha256": "61c53c9b2e26401da53838f830861f28fb62b41bb7a465638eb9441b6b78b901",
+      "bytes": 9323,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/orientation-tour.mjs",
+      "version": "100644:742f1e53551bb7c3505239736e0fece9e6f2e1b1",
+      "sha256": "13f6da4b69f374a001d2912bcd29eb34042b8057e99b93b3b165cff8e1d98784",
+      "bytes": 7777,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/shift-choices.mjs",
+      "version": "100644:38319534bf4106bd96c40193b357e58cd75c7f22",
+      "sha256": "2db7b5ff519d348970b1c81ff81555f44c77406b6d8d539a52ce8d7c28bb68e2",
+      "bytes": 2538,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "520d988cefd0725c5883d29f9314ea1e1639ce5a",
+        "date": "2026-12-16",
+        "subject": "Light up Juniper with five stall upgrades, three playable shifts and school market souvenirs"
+      },
+      "reviewScope": "Preset controls, hidden selects/fine-tune fields and state refresh; no backend or persistence in this module.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "playable-3d/waterfront-shift.mjs",
+      "version": "100644:f79ad1361c681483af5a209e54a0d1712cc2eb46",
+      "sha256": "6a5fc596cb1fb4be8cf9532208713d4c3174c09ce1e5aa6fe6ef410b1e465152",
+      "bytes": 14127,
+      "group": "market",
+      "introducedOrLastChanged": {
+        "commit": "520d988cefd0725c5883d29f9314ea1e1639ce5a",
+        "date": "2026-12-16",
+        "subject": "Light up Juniper with five stall upgrades, three playable shifts and school market souvenirs"
+      },
+      "reviewScope": "Existing Market/learning/navigation integration; exact source/syntax and full unit plus native Studio/Portfolio regressions. No claim every route or real service has acceptance.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "shop/index.html",
+      "version": "100644:6d653fbf308a0468e66251165d13590b0a631892",
+      "sha256": "3516d91cf858be56d507da4e0cb08664e6a7bea4bc0f6f0f9d073d54874b7200",
+      "bytes": 24246,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Entry/auth/dashboard copy or feedback-script removal; exact source/syntax and relevant entry/negative privacy checks. Real account/backend controls not certified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "shop/shop.js",
+      "version": "100644:075dca9e91dde7f6d715fd32bf8329698da9346b",
+      "sha256": "9fad1c3fbbf96c7bf4c7fa16a85eb6f0cae3786d7b1b89bad3838cabe505af4f",
+      "bytes": 36586,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Remove optional image upload/payload; existing text moderation retained. No backend access-control certification.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "src/services/feedback-widget.js",
+      "version": "100644:47af5af3e4ee4d6dd1d9088fbc3dc994be66e422",
+      "sha256": "e4fff9829dc9d06e96f0be6f6dbc1835c535961620a5a1a9c7db0e9a9d0c50ad",
+      "bytes": 29923,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "5bb4aa13f10749b67588a5e2a033bd1194e0449b",
+        "date": "2026-12-14",
+        "subject": "Remove student feedback launcher and shop photo submissions, retain session controls"
+      },
+      "reviewScope": "Teacher-page/server-user/profile restriction, rechecked on submission. Fictional negative identity tests pass; deployed cross-school permissions remain unverified.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    },
+    {
+      "path": "tests/unit/waterfront-shift.test.mjs",
+      "version": "100644:fa448a7adbd63e968a90ce21fa8a01b91a8d0f2d",
+      "sha256": "25808852ff1191409ef90a2efd22c9328e554a29c42db0ddbc30acf53c2b57bb",
+      "bytes": 3512,
+      "group": "pages-privacy",
+      "introducedOrLastChanged": {
+        "commit": "3c265cd8a0e0c19103339fb196779eda62277627",
+        "date": "2026-12-07",
+        "subject": "Welcome students to Juniper’s Kitchen, anchor Perth to the river and guide walking with photos and bubbles"
+      },
+      "reviewScope": "Current-main fixture version; final candidate separately repairs canvas/texture/camera harness drift without relaxing original camera assertions.",
+      "releaseDisposition": "Product review pending; no receipt granted by structural/source evidence"
+    }
+  ]
+}
