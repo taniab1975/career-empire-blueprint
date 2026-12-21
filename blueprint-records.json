@@ -40341,6 +40341,29 @@
           "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
           "supersededRecord": null,
           "designApproval": "Requested immediate seat response"
+        },
+        {
+          "id": "CE-CHANGE-20261221-195",
+          "title": "Brief the crew · One counter or two service points?",
+          "date": "2026-12-21",
+          "owner": "Codex Night Markets reviewer",
+          "source": "Tania requested a clearer distinction between adding a sign and moving pickup.",
+          "status": "ready-for-publication",
+          "rationale": "The sign and queue choices could sound like the same action.",
+          "implementation": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+          "testing": "In a focused Chrome fixture using the actual dialog functions and evaluator, all three choices at 1280 and 390 gave distinct replies and the same results as before. The counts below show phone customers finding pickup, walk-ups reaching the counter and bags ready.",
+          "deployment": "Publish and verify the exact briefing review.",
+          "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
+          "evidence": [
+            "docs/production/crew-briefing-195.md"
+          ],
+          "domain": "Night Markets",
+          "dependencies": [
+            "CE-CHANGE-20261221-194"
+          ],
+          "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
+          "supersededRecord": null,
+          "designApproval": "Requested explicit pickup options"
         }
       ],
       "sessionStart": [
@@ -51235,6 +51258,22 @@
         "validatedBy": "Codex technical applicability reviewer",
         "approvedBy": "Codex technical scope only. No institutional acceptance.",
         "naRationale": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+        "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
+      },
+      {
+        "id": "WA-EV-BRIEF-20261221",
+        "title": "Brief the crew · One counter or two service points?",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex source reviewer",
+        "location": "docs/production/crew-briefing-195.md",
+        "sha256": "101f63cb9994657d3e35b17ef353f4dd75835f20aabf4d77e40d115ce27abd60",
+        "validationDate": "2026-12-21",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex technical applicability reviewer",
+        "approvedBy": "Codex technical scope only. No institutional acceptance.",
+        "naRationale": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
         "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
       }
     ],
@@ -122438,6 +122477,480 @@
             "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
             "evidence": [
               "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to world."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          }
+        ]
+      },
+      {
+        "changeId": "CE-CHANGE-20261221-195",
+        "title": "Brief the crew · One counter or two service points?",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+        "before": "The sign and queue choices could sound like the same action.",
+        "after": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+        "source": "Tania requested a clearer distinction between adding a sign and moving pickup.",
+        "owner": "Codex Night Markets reviewer",
+        "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex Night Markets reviewer",
+          "scope": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+          "rationale": "Only authored prompts and replies change. No extra data is recorded.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "The wording change preserves existing data arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "locations": "The wording change preserves existing locations arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "accessCountries": "The wording change preserves existing accessCountries arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "providers": "The wording change preserves existing providers arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "lifecycle": "The wording change preserves existing lifecycle arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "encryption": "The wording change preserves existing encryption arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "logging": "The wording change preserves existing logging arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "identity": "The wording change preserves existing identity arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "isolation": "The wording change preserves existing isolation arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "privacySafety": "The wording change preserves existing privacySafety arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "applicability": "The wording change preserves existing applicability arrangements. No new fields, permissions, sharing, storage or services are introduced.",
+            "verification": "In a focused Chrome fixture using the actual dialog functions and evaluator, all three choices at 1280 and 390 gave distinct replies and the same results as before. The counts below show phone customers finding pickup, walk-ups reaching the counter and bags ready."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/crew-briefing-195.md In a focused Chrome fixture using the actual dialog functions and evaluator, all three choices at 1280 and 390 gave distinct replies and the same results as before. The counts below show phone customers finding pickup, walk-ups reaching the counter and bags ready."
+            }
+          ],
+          "reviewedBy": "Codex Night Markets reviewer",
+          "reviewedAt": "2026-12-21",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex technical scope only. No institutional acceptance.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-21",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-BRIEF-20261221",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "WA public schools retains existing consent and school review obligations. No new device or service data processing.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-21",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-BRIEF-20261221",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "CEWA Catholic schools retains existing consent and school review obligations. No new device or service data processing.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "playable-3d/night-market.js": "100644:91335e013ddc8cc61f6287534f66e4d9fef068a1",
+            "playable-3d/release-manifest.json": "100644:cea0f40f3c46046243c17d141a527004a314c8e1"
+          }
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "checked-unchanged",
+            "action": "Existing start remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to start."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "checked-unchanged",
+            "action": "Existing roadmap remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to roadmap."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Tania requested a clearer distinction between adding a sign and moving pickup.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Tania requested a clearer distinction between adding a sign and moving pickup."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "checked-unchanged",
+            "action": "Existing protocol remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to protocol."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Add this review and applicability evidence to the reader.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Add this review and applicability evidence to the reader."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Publish and verify the exact briefing review.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-21",
+              "method": "Publish and verify the exact briefing review."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Existing decisions remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to decisions."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Bound both the Market dialogue and release manifest to their staged versions.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Bound both the Market dialogue and release manifest to their staged versions."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "In a focused Chrome fixture using the actual dialog functions and evaluator, all three choices at 1280 and 390 gave distinct replies and the same results as before. The counts below show phone customers finding pickup, walk-ups reaching the counter and bags ready.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "In a focused Chrome fixture using the actual dialog functions and evaluator, all three choices at 1280 and 390 gave distinct replies and the same results as before. The counts below show phone customers finding pickup, walk-ups reaching the counter and bags ready."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Preserve the original Festival base 34c6ab2e0b5932a6ffc0e2a0752563a85fffedcd",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Preserve the original Festival base 34c6ab2e0b5932a6ffc0e2a0752563a85fffedcd"
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "security",
+            "disposition": "checked-unchanged",
+            "action": "Existing security remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to security."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Existing teacher remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to teacher."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "Existing media remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to media."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "assets",
+            "disposition": "checked-unchanged",
+            "action": "Existing assets remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to assets."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Show the current stall layout and three specific changes.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Show the current stall layout and three specific changes."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Existing buildings remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to buildings."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "checked-unchanged",
+            "action": "Existing avatars remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to avatars."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "Existing world remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-195"
+            ],
+            "owner": "Codex Night Markets reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/crew-briefing-195.md"
             ],
             "verification": {
               "result": "passed",
