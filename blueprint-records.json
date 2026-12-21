@@ -40325,11 +40325,11 @@
           "date": "2026-12-21",
           "owner": "Codex Archon implementation reviewer",
           "source": "Tania requested immediate seat selection, Blueprint review, publication and live desktop and phone verification.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "An early tap was lost while the game module loaded.",
           "implementation": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
           "testing": "With the story module held back in Chrome, the previous page missed four first activations. The candidate opened on all four. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation.",
-          "deployment": "Publish and verify the exact seat review.",
+          "deployment": "Verified public review bytes and both layouts at f17df745aef4a497907676962aee2de84826229d",
           "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
           "evidence": [
             "docs/production/archon-seat-194.md"
@@ -121984,7 +121984,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
         "before": "An early tap was lost while the game module loaded.",
         "after": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
@@ -122182,8 +122182,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact seat review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at f17df745aef4a497907676962aee2de84826229d",
             "records": [
               "CE-CHANGE-20261221-194"
             ],
@@ -122193,9 +122193,9 @@
               "docs/production/archon-seat-194.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-21",
-              "method": "Publish and verify the exact seat review."
+              "method": "Verified public review bytes and both layouts at f17df745aef4a497907676962aee2de84826229d"
             },
             "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
           },
