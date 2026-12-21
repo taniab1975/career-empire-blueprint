@@ -40318,6 +40318,29 @@
           "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
           "supersededRecord": null,
           "designApproval": "Existing Festival candidate"
+        },
+        {
+          "id": "CE-CHANGE-20261221-194",
+          "title": "Archon opens seat choices on the first click or tap",
+          "date": "2026-12-21",
+          "owner": "Codex Archon implementation reviewer",
+          "source": "Tania requested immediate seat selection, Blueprint review, publication and live desktop and phone verification.",
+          "status": "ready-for-publication",
+          "rationale": "An early tap was lost while the game module loaded.",
+          "implementation": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+          "testing": "With the story module held back in Chrome, the previous page missed four first activations. The candidate opened on all four. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation.",
+          "deployment": "Publish and verify the exact seat review.",
+          "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
+          "evidence": [
+            "docs/production/archon-seat-194.md"
+          ],
+          "domain": "Night Markets",
+          "dependencies": [
+            "CE-CHANGE-20261220-193"
+          ],
+          "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
+          "supersededRecord": null,
+          "designApproval": "Requested immediate seat response"
         }
       ],
       "sessionStart": [
@@ -51197,6 +51220,22 @@
         "approvedBy": "Codex scoped applicability approval; no institutional policy/legal attestation",
         "naRationale": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable. No transfer of ownership or licence of student work occurs through these local counters. The change adds no provider-held copy or central retrieval service. No account closure endpoint is added or modified. Local clearing is separate from server deletion. The patch creates no provider archive or backup job. There is no new hosted dataset for bulk handover on service closure. No new provider deletion attestation or remote control over browser storage is introduced. No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review. No new registration or age gate. Existing account rules remain in force. No change to parental or account authorisation mechanisms.",
         "remediation": "Reassess each affected item on data/server/policy/deployment changes or expiry."
+      },
+      {
+        "id": "WA-EV-SEAT-20261221",
+        "title": "Archon opens seat choices on the first click or tap",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex source reviewer",
+        "location": "docs/production/archon-seat-194.md",
+        "sha256": "2d83b90f3c40ecbc4d050aab8bd4b32bec752b5592cd1dc2e4be73487a8b5478",
+        "validationDate": "2026-12-21",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex technical applicability reviewer",
+        "approvedBy": "Codex technical scope only. No institutional acceptance.",
+        "naRationale": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+        "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
       }
     ],
     "packApproval": null,
@@ -121932,6 +121971,480 @@
               "method": "A removable dragon print appears at Home Base."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          }
+        ]
+      },
+      {
+        "changeId": "CE-CHANGE-20261221-194",
+        "title": "Archon opens seat choices on the first click or tap",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+        "before": "An early tap was lost while the game module loaded.",
+        "after": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+        "source": "Tania requested immediate seat selection, Blueprint review, publication and live desktop and phone verification.",
+        "owner": "Codex Archon implementation reviewer",
+        "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex Archon implementation reviewer",
+          "scope": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+          "rationale": "Only the time at which local controls become interactive changes. No data flow or content changes.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "No new personal information or score is collected by the seat selector.",
+            "locations": "Existing device state and room service are unchanged.",
+            "accessCountries": "No new cross-border access route is added.",
+            "providers": "Existing hosting and match service remain unchanged.",
+            "lifecycle": "The view switches in memory without creating a saved seat.",
+            "encryption": "No changes to any storage or transport protection.",
+            "logging": "No new event logging, analytics or tracking.",
+            "identity": "The local choice does not create an account or authenticate a user.",
+            "isolation": "Existing player and room boundaries remain unchanged.",
+            "privacySafety": "Existing authored introduction and role choices only. No new communication.",
+            "applicability": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+            "verification": "With the story module held back in Chrome, the previous page missed four first activations. The candidate opened on all four. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/archon-seat-194.md With the story module held back in Chrome, the previous page missed four first activations. The candidate opened on all four. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation."
+            }
+          ],
+          "reviewedBy": "Codex Archon implementation reviewer",
+          "reviewedAt": "2026-12-21",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex technical scope only. No institutional acceptance.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-21",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-SEAT-20261221",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "WA public schools retains existing consent and school review obligations. No new device or service data processing.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-21",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-SEAT-20261221",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "CEWA Catholic schools retains existing consent and school review obligations. No new device or service data processing.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "modules/archon-careers/hosted/index.html": "100644:d5ce11f843eb0b247da8ef76e23a7de26606f7c5",
+            "playable-3d/release-manifest.json": "100644:f38d6627a38a07772f0203179016a4a709027b78"
+          }
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "checked-unchanged",
+            "action": "Existing start remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to start."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "checked-unchanged",
+            "action": "Existing roadmap remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to roadmap."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Tania requested immediate seat selection, Blueprint review, publication and live desktop and phone verification.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Tania requested immediate seat selection, Blueprint review, publication and live desktop and phone verification."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "checked-unchanged",
+            "action": "Existing protocol remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to protocol."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Add this review and applicability evidence to the reader.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Add this review and applicability evidence to the reader."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Publish and verify the exact seat review.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-21",
+              "method": "Publish and verify the exact seat review."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Existing decisions remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to decisions."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Bound both the lobby HTML and release manifest to their staged versions.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Bound both the lobby HTML and release manifest to their staged versions."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "With the story module held back in Chrome, the previous page missed four first activations. The candidate opened on all four. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "With the story module held back in Chrome, the previous page missed four first activations. The candidate opened on all four. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Preserve the original Festival base 34c6ab2e0b5932a6ffc0e2a0752563a85fffedcd",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Preserve the original Festival base 34c6ab2e0b5932a6ffc0e2a0752563a85fffedcd"
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "security",
+            "disposition": "checked-unchanged",
+            "action": "Existing security remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to security."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Existing teacher remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to teacher."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Move the introduction and seat controls into the lobby HTML. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "Existing media remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to media."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "assets",
+            "disposition": "checked-unchanged",
+            "action": "Existing assets remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to assets."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Show seat choices immediately and indicate loading until room controls are ready.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Show seat choices immediately and indicate loading until room controls are ready."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Existing buildings remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to buildings."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "checked-unchanged",
+            "action": "Existing avatars remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to avatars."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "Existing world remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-194"
+            ],
+            "owner": "Codex Archon implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 21 files.",
+            "evidence": [
+              "docs/production/archon-seat-194.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-21",
+              "method": "Checked all two paths for changes to world."
+            },
+            "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
           }
         ]
       }
