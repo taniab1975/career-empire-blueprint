@@ -40348,11 +40348,11 @@
           "date": "2026-12-21",
           "owner": "Codex Night Markets reviewer",
           "source": "Tania requested a clearer distinction between adding a sign and moving pickup.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "The sign and queue choices could sound like the same action.",
           "implementation": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
           "testing": "In a focused Chrome fixture using the actual dialog functions and evaluator, all three choices at 1280 and 390 gave distinct replies and the same results as before. The counts below show phone customers finding pickup, walk-ups reaching the counter and bags ready.",
-          "deployment": "Publish and verify the exact briefing review.",
+          "deployment": "Verified public review bytes and both layouts at f4e71520a932609aec75a8303d56271c236f7150",
           "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
           "evidence": [
             "docs/production/crew-briefing-195.md"
@@ -122497,7 +122497,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
         "before": "The sign and queue choices could sound like the same action.",
         "after": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
@@ -122695,8 +122695,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact briefing review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at f4e71520a932609aec75a8303d56271c236f7150",
             "records": [
               "CE-CHANGE-20261221-195"
             ],
@@ -122706,9 +122706,9 @@
               "docs/production/crew-briefing-195.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-21",
-              "method": "Publish and verify the exact briefing review."
+              "method": "Verified public review bytes and both layouts at f4e71520a932609aec75a8303d56271c236f7150"
             },
             "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
           },
