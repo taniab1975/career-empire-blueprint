@@ -4,7 +4,7 @@ CE-CHANGE-20261221-196
 
 A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.
 
-Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules.
+Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. Four recovery tests initially failed because their isolated context omitted the two newly supplied Studio functions. The additional test file now supplies both and asserts their identity. No runtime code or prior assertions were changed after the initial review. All 475 unit tests passed on rerun and all six game simulations and the Passport passed. The manifest covers 459 hashes and 119 modules.
 
 ## What a student sees
 
@@ -83,3 +83,5 @@ playable-3d/release-manifest.json — 100644:363725a0f4b160e5f9ed9bec39b8a03a40e
 playable-3d/studio-awards.mjs — 100644:6533e9b9b2337badd383b40448f3e322c06a5a62
 
 playable-3d/studio-progress.mjs — 100644:b5b9dc2548d1c0041e3a5c5455e08682caae05df
+
+tests/unit/runtime-recovery.test.mjs — 100644:73e1af92b2237bee4758b9e79e3c6f6e203c9b63

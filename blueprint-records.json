@@ -40371,11 +40371,11 @@
           "date": "2026-12-22",
           "owner": "Codex Market technical reviewer",
           "source": "Tania asked for an explicit game upgrade, immediate character customisation and a compact playable Passport. Juniper needs an ending tied to the actual outcome.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "Paid shift results omitted Studio and game layouts could lose Passport styling.",
           "implementation": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
-          "testing": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules.",
-          "deployment": "Publish the scoped review and compare served bytes.",
+          "testing": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. Four recovery tests initially failed because their isolated context omitted the two newly supplied Studio functions. The additional test file now supplies both and asserts their identity. No runtime code or prior assertions were changed after the initial review. All 475 unit tests passed on rerun and all six game simulations and the Passport passed. The manifest covers 459 hashes and 119 modules.",
+          "deployment": "Verified the served review at 21746c26d3f4abfe0539e4d16d11ca545f219700",
           "nextAction": "Use guarded release receipts, run hosted checks and verify the live game.",
           "evidence": [
             "docs/production/initiative-upgrades-196.md"
@@ -51307,7 +51307,7 @@
         "applicability": "applicable",
         "owner": "Codex exact-source technical reviewer",
         "location": "docs/production/initiative-upgrades-196.md",
-        "sha256": "91a8eb553cfc72a21f1369550753b1ab88ac56403bdc45f3e2df2f7372f76629",
+        "sha256": "839cd3fe7e873cb30bb44ee2df4cfef473ef13dc01d90636a68953da44ad8612",
         "validationDate": "2026-12-22",
         "validatedBy": "Codex Market technical reviewer",
         "validUntil": "2027-01-20",
@@ -51322,7 +51322,7 @@
         "applicability": "not-applicable",
         "owner": "Codex current-source applicability reviewer",
         "location": "docs/production/initiative-upgrades-196.md",
-        "sha256": "91a8eb553cfc72a21f1369550753b1ab88ac56403bdc45f3e2df2f7372f76629",
+        "sha256": "839cd3fe7e873cb30bb44ee2df4cfef473ef13dc01d90636a68953da44ad8612",
         "validationDate": "2026-12-22",
         "validatedBy": "Codex Market technical reviewer",
         "validUntil": "2027-01-20",
@@ -123025,7 +123025,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
         "before": "Paid shift results omitted Studio and game layouts could lose Passport styling.",
         "after": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
@@ -123284,14 +123284,14 @@
             "isolation": "The existing game storage namespace and active Juniper practice key are used. Admin preview remains separate. The character roster stays gated by exploration. No permission or authentication step is changed.",
             "privacySafety": "No new identifier, storage key, contact, written response or analytics event. The availability of cosmetics changes with earned practice only.",
             "applicability": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
-            "verification": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules."
+            "verification": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. Four recovery tests initially failed because their isolated context omitted the two newly supplied Studio functions. The additional test file now supplies both and asserts their identity. No runtime code or prior assertions were changed after the initial review. All 475 unit tests passed on rerun and all six game simulations and the Passport passed. The manifest covers 459 hashes and 119 modules."
           },
           "controlIds": [],
           "evidenceIds": [],
           "tests": [
             {
               "result": "passed",
-              "evidence": "docs/production/initiative-upgrades-196.md Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules."
+              "evidence": "docs/production/initiative-upgrades-196.md Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. Four recovery tests initially failed because their isolated context omitted the two newly supplied Studio functions. The additional test file now supplies both and asserts their identity. No runtime code or prior assertions were changed after the initial review. All 475 unit tests passed on rerun and all six game simulations and the Passport passed. The manifest covers 459 hashes and 119 modules."
             }
           ],
           "reviewedBy": "Codex Market technical reviewer",
@@ -123345,7 +123345,8 @@
             "playable-3d/noodle-arcade/passport.js": "100644:667f4e2d14d355ecd1e1bdb53abfa9b425d23ba1",
             "playable-3d/release-manifest.json": "100644:363725a0f4b160e5f9ed9bec39b8a03a40e6265a",
             "playable-3d/studio-awards.mjs": "100644:6533e9b9b2337badd383b40448f3e322c06a5a62",
-            "playable-3d/studio-progress.mjs": "100644:b5b9dc2548d1c0041e3a5c5455e08682caae05df"
+            "playable-3d/studio-progress.mjs": "100644:b5b9dc2548d1c0041e3a5c5455e08682caae05df",
+            "tests/unit/runtime-recovery.test.mjs": "100644:73e1af92b2237bee4758b9e79e3c6f6e203c9b63"
           }
         },
         "targets": [
@@ -123357,14 +123358,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to start."
+              "method": "Checked all 14 paths for changes to start."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123376,14 +123377,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to roadmap."
+              "method": "Checked all 14 paths for changes to roadmap."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123395,7 +123396,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123414,14 +123415,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to protocol."
+              "method": "Checked all 14 paths for changes to protocol."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123433,7 +123434,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123446,20 +123447,20 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish the scoped review and compare served bytes.",
+            "disposition": "updated",
+            "action": "Verified the served review at 21746c26d3f4abfe0539e4d16d11ca545f219700",
             "records": [
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-22",
-              "method": "Publish the scoped review and compare served bytes."
+              "method": "Verified the served review at 21746c26d3f4abfe0539e4d16d11ca545f219700"
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123471,52 +123472,52 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to decisions."
+              "method": "Checked all 14 paths for changes to decisions."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
           {
             "surface": "sources",
             "disposition": "updated",
-            "action": "Bound 13 reviewed paths to their staged Git versions.",
+            "action": "Bound 14 reviewed paths to their staged Git versions.",
             "records": [
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Bound 13 reviewed paths to their staged Git versions."
+              "method": "Bound 14 reviewed paths to their staged Git versions."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
           {
             "surface": "build",
             "disposition": "updated",
-            "action": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules.",
+            "action": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. Four recovery tests initially failed because their isolated context omitted the two newly supplied Studio functions. The additional test file now supplies both and asserts their identity. No runtime code or prior assertions were changed after the initial review. All 475 unit tests passed on rerun and all six game simulations and the Passport passed. The manifest covers 459 hashes and 119 modules.",
             "records": [
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules."
+              "method": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. Four recovery tests initially failed because their isolated context omitted the two newly supplied Studio functions. The additional test file now supplies both and asserts their identity. No runtime code or prior assertions were changed after the initial review. All 475 unit tests passed on rerun and all six game simulations and the Passport passed. The manifest covers 459 hashes and 119 modules."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123528,7 +123529,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123547,7 +123548,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123566,14 +123567,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to teacher."
+              "method": "Checked all 14 paths for changes to teacher."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123585,7 +123586,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123604,14 +123605,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to media."
+              "method": "Checked all 14 paths for changes to media."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123623,7 +123624,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123642,7 +123643,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123661,14 +123662,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to buildings."
+              "method": "Checked all 14 paths for changes to buildings."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           },
@@ -123680,7 +123681,7 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
@@ -123699,14 +123700,14 @@
               "CE-CHANGE-20261221-196"
             ],
             "owner": "Codex Market technical reviewer",
-            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 14 files.",
             "evidence": [
               "docs/production/initiative-upgrades-196.md"
             ],
             "verification": {
               "result": "passed",
               "date": "2026-12-22",
-              "method": "Checked all 13 paths for changes to world."
+              "method": "Checked all 14 paths for changes to world."
             },
             "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           }
