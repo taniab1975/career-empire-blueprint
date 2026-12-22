@@ -40364,6 +40364,29 @@
           "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
           "supersededRecord": null,
           "designApproval": "Requested explicit pickup options"
+        },
+        {
+          "id": "CE-CHANGE-20261221-196",
+          "title": "Initiative earns more choice in Avatar Studio",
+          "date": "2026-12-22",
+          "owner": "Codex Market technical reviewer",
+          "source": "Tania asked for an explicit game upgrade, immediate character customisation and a compact playable Passport. Juniper needs an ending tied to the actual outcome.",
+          "status": "ready-for-publication",
+          "rationale": "Paid shift results omitted Studio and game layouts could lose Passport styling.",
+          "implementation": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+          "testing": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules.",
+          "deployment": "Publish the scoped review and compare served bytes.",
+          "nextAction": "Use guarded release receipts, run hosted checks and verify the live game.",
+          "evidence": [
+            "docs/production/initiative-upgrades-196.md"
+          ],
+          "domain": "Night Markets",
+          "dependencies": [
+            "CE-CHANGE-20261221-195"
+          ],
+          "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
+          "supersededRecord": null,
+          "designApproval": "Requested Studio and Passport upgrades"
         }
       ],
       "sessionStart": [
@@ -51275,6 +51298,37 @@
         "approvedBy": "Codex technical scope only. No institutional acceptance.",
         "naRationale": "Clarify the three Shift 3 starting plans and give Mara a distinct response to each. Preserve evaluation, rewards, images, saves and the Archon fix. Refresh the manifest.",
         "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
+      },
+      {
+        "id": "WA-EV-UPGRADES-IMPL-20261223",
+        "title": "Initiative earns more choice in Avatar Studio IMPL",
+        "purpose": "implementation",
+        "status": "PASS—VERIFIED",
+        "applicability": "applicable",
+        "owner": "Codex exact-source technical reviewer",
+        "location": "docs/production/initiative-upgrades-196.md",
+        "sha256": "91a8eb553cfc72a21f1369550753b1ab88ac56403bdc45f3e2df2f7372f76629",
+        "validationDate": "2026-12-22",
+        "validatedBy": "Codex Market technical reviewer",
+        "validUntil": "2027-01-20",
+        "approvedBy": "Codex bounded technical implementation approval only; no institutional or external-assessor acceptance",
+        "remediation": "Invalidate on changed bound source, data flow or scope; keep actual DET/CEWA school and backend controls separately unverified."
+      },
+      {
+        "id": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+        "title": "Initiative earns more choice in Avatar Studio APPLICABILITY",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex current-source applicability reviewer",
+        "location": "docs/production/initiative-upgrades-196.md",
+        "sha256": "91a8eb553cfc72a21f1369550753b1ab88ac56403bdc45f3e2df2f7372f76629",
+        "validationDate": "2026-12-22",
+        "validatedBy": "Codex Market technical reviewer",
+        "validUntil": "2027-01-20",
+        "approvedBy": "Codex scoped applicability approval; no institutional policy/legal attestation",
+        "naRationale": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable. No transfer of ownership or licence of student work occurs through these local counters. The change adds no provider-held copy or central retrieval service. No account closure endpoint is added or modified. Local clearing is separate from server deletion. The patch creates no provider archive or backup job. There is no new hosted dataset for bulk handover on service closure. No new provider deletion attestation or remote control over browser storage is introduced. No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review. No new registration or age gate. Existing account rules remain in force. No change to parental or account authorisation mechanisms.",
+        "remediation": "Reassess each affected item on data/server/policy/deployment changes or expiry."
       }
     ],
     "packApproval": null,
@@ -122958,6 +123012,703 @@
               "method": "Checked all two paths for changes to world."
             },
             "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
+          }
+        ]
+      },
+      {
+        "changeId": "CE-CHANGE-20261221-196",
+        "title": "Initiative earns more choice in Avatar Studio",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+        "before": "Paid shift results omitted Studio and game layouts could lose Passport styling.",
+        "after": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+        "source": "Tania asked for an explicit game upgrade, immediate character customisation and a compact playable Passport. Juniper needs an ending tied to the actual outcome.",
+        "owner": "Codex Market technical reviewer",
+        "nextAction": "Use guarded release receipts, run hosted checks and verify the live game.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [
+            "DSE1",
+            "DSE13",
+            "DSE14",
+            "DAT5",
+            "COM16",
+            "DSE11",
+            "ACC11",
+            "DSE2",
+            "DAT1",
+            "DAT2",
+            "DAT3",
+            "DAT4",
+            "DAT7",
+            "DAT8",
+            "COM17",
+            "ACC9",
+            "ACC10"
+          ],
+          "waControlChecks": [
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DSE1",
+              "scope": "The existing per-run or account practice mask also reads the active Juniper bonus flags. Only the five derived bits are banked. The Passport reuses existing flags, stamps and reward data.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DSE13",
+              "scope": "No new identifier, storage key, contact, written response or analytics event. The availability of cosmetics changes with earned practice only.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DSE14",
+              "scope": "The existing game storage namespace and active Juniper practice key are used. Admin preview remains separate. The character roster stays gated by exploration. No permission or authentication step is changed.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT5",
+              "scope": "Persistent browser records survive until site storage is cleared. Clearing removed the synthetic record. Account deactivation does not establish device deletion. Standalone Passport state uses tab storage and existing standalone scores can persist.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "COM16",
+              "scope": "The six activities address Year 12 Careers and Employability students practising initiative with teacher guidance.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DSE11",
+              "scope": "The new activities use authored workplace scenarios and local rewards. No advertising, public feed or new chat facility appears in the change.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "ACC11",
+              "scope": "The Passport creates no account or browsable user directory. Rewards are read locally for the active profile.",
+              "implementationVerified": true,
+              "status": "PASS—VERIFIED",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DSE2",
+              "scope": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No change to the institutional classification policy. Treat profile-linked preferences as potentially identifiable.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT1",
+              "scope": "No transfer of ownership or licence of student work occurs through these local counters.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No transfer of ownership or licence of student work occurs through these local counters.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT2",
+              "scope": "The change adds no provider-held copy or central retrieval service.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "The change adds no provider-held copy or central retrieval service.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT3",
+              "scope": "No account closure endpoint is added or modified. Local clearing is separate from server deletion.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No account closure endpoint is added or modified. Local clearing is separate from server deletion.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT4",
+              "scope": "The patch creates no provider archive or backup job.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "The patch creates no provider archive or backup job.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT7",
+              "scope": "There is no new hosted dataset for bulk handover on service closure.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "There is no new hosted dataset for bulk handover on service closure.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "DAT8",
+              "scope": "No new provider deletion attestation or remote control over browser storage is introduced.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No new provider deletion attestation or remote control over browser storage is introduced.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "COM17",
+              "scope": "No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No terms or privacy policy is introduced or amended. Child-friendly school notices still require separate review.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "ACC9",
+              "scope": "No new registration or age gate. Existing account rules remain in force.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No new registration or age gate. Existing account rules remain in force.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "questionId": "ACC10",
+              "scope": "No change to parental or account authorisation mechanisms.",
+              "implementationVerified": false,
+              "status": "N-A",
+              "evidenceId": "WA-EV-UPGRADES-APPLICABILITY-20261223",
+              "naRationale": "No change to parental or account authorisation mechanisms.",
+              "naApprovedBy": "Codex Market technical reviewer"
+            }
+          ],
+          "waEvidenceIds": [
+            "WA-EV-UPGRADES-IMPL-20261223",
+            "WA-EV-UPGRADES-APPLICABILITY-20261223"
+          ],
+          "owner": "Codex Market technical reviewer",
+          "scope": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+          "rationale": "Updated use of existing device progress and optional visual rewards require data lifecycle and student safety review.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "yes",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "yes",
+            "logging": "no",
+            "student-safety": "yes"
+          },
+          "answers": {
+            "data": "The existing per-run or account practice mask also reads the active Juniper bonus flags. Only the five derived bits are banked. The Passport reuses existing flags, stamps and reward data.",
+            "locations": "Persistent browser records survive until site storage is cleared. Clearing removed the synthetic record. Account deactivation does not establish device deletion. Standalone Passport state uses tab storage and existing standalone scores can persist.",
+            "accessCountries": "No new cross-border transfer or remote access route in the reviewed code.",
+            "providers": "No provider added. Existing static hosting and Archon services retained.",
+            "lifecycle": "Persistent browser records survive until site storage is cleared. Clearing removed the synthetic record. Account deactivation does not establish device deletion. Standalone Passport state uses tab storage and existing standalone scores can persist.",
+            "encryption": "Existing browser storage and transport unchanged. No device encryption claim.",
+            "logging": "No new production logs or analytics service. Game scores stay in browser storage.",
+            "identity": "No new registration or age gate. Existing account rules remain in force.",
+            "isolation": "The existing game storage namespace and active Juniper practice key are used. Admin preview remains separate. The character roster stays gated by exploration. No permission or authentication step is changed.",
+            "privacySafety": "No new identifier, storage key, contact, written response or analytics event. The availability of cosmetics changes with earned practice only.",
+            "applicability": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+            "verification": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/initiative-upgrades-196.md Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules."
+            }
+          ],
+          "reviewedBy": "Codex Market technical reviewer",
+          "reviewedAt": "2026-12-22",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex scoped implementation review of the local Festival changes only. School and backend approval remain separate.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "sector": "WA public schools",
+              "scope": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+              "status": "reviewed",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223",
+              "sources": [
+                "DET Students Online procedures 3.5"
+              ],
+              "conclusion": "WA public schools retains existing school approvals and consent obligations for device progress. No new provider.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "validationDate": "2026-12-22",
+              "validUntil": "2027-01-20",
+              "reviewer": "Codex Market technical reviewer",
+              "sector": "CEWA Catholic schools",
+              "scope": "A short animated result shows the crew and customer outcome with static text and reduced motion support. Finishing here, taking a new duty and independent transfer are distinct choices. A paid shift now links the initiative behaviours practised to an Avatar Studio upgrade. Choose a hairstyle after one, work outfits after three and the full wardrobe after five. The eight named characters still require exploration. The existing five-bit practice record includes earned bonus duties. The Passport tracks six stamps separately from ten rewards. Grey tiles lead to practice. Earned tiles show colour and a tick.",
+              "status": "reviewed",
+              "evidenceId": "WA-EV-UPGRADES-IMPL-20261223",
+              "sources": [
+                "CEWA Information Stewardship v2 and Privacy 1.7"
+              ],
+              "conclusion": "CEWA Catholic schools retains existing school approvals and consent obligations for device progress. No new provider.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "playable-3d/app.js": "100644:9dd6fcf746d8d453c4255779278c71282b0d0398",
+            "playable-3d/festival-host.mjs": "100644:f3ad265cf0673303b78ecfb47455448e1d173804",
+            "playable-3d/guest-shell.mjs": "100644:febab92d3e7a81ee1fc3f7bfb9b7d50a7755f9bb",
+            "playable-3d/index.html": "100644:9145303df17ecb0cb503e08af6996f68c6bf4e5a",
+            "playable-3d/night-market.css": "100644:73fb38f82e363579043d68bee564837e68bcf967",
+            "playable-3d/night-market.js": "100644:08d9cfa3143bcfe321da6f979e4d0e2f40eccabe",
+            "playable-3d/noodle-arcade/games.mjs": "100644:87112cf8b957c36d7523d835e00912dce1586172",
+            "playable-3d/noodle-arcade/index.html": "100644:f043fb0c23f9b5ab981060de65b257dd1617d260",
+            "playable-3d/noodle-arcade/passport.css": "100644:0c2cd9ab0b9078cdbada6a9b721f737a69945e17",
+            "playable-3d/noodle-arcade/passport.js": "100644:667f4e2d14d355ecd1e1bdb53abfa9b425d23ba1",
+            "playable-3d/release-manifest.json": "100644:363725a0f4b160e5f9ed9bec39b8a03a40e6265a",
+            "playable-3d/studio-awards.mjs": "100644:6533e9b9b2337badd383b40448f3e322c06a5a62",
+            "playable-3d/studio-progress.mjs": "100644:b5b9dc2548d1c0041e3a5c5455e08682caae05df"
+          }
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "checked-unchanged",
+            "action": "Existing start remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to start."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "checked-unchanged",
+            "action": "Existing roadmap remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to roadmap."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Tania asked for an explicit game upgrade, immediate character customisation and a compact playable Passport. Juniper needs an ending tied to the actual outcome.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Tania asked for an explicit game upgrade, immediate character customisation and a compact playable Passport. Juniper needs an ending tied to the actual outcome."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "checked-unchanged",
+            "action": "Existing protocol remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to protocol."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Add the review and evidence to the published record.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Add the review and evidence to the published record."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Publish the scoped review and compare served bytes.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-22",
+              "method": "Publish the scoped review and compare served bytes."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Existing decisions remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to decisions."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Bound 13 reviewed paths to their staged Git versions.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Bound 13 reviewed paths to their staged Git versions."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Chrome at 1280 and 390 verified shift completion, direct Studio entry, a hairstyle change and save. Synthetic paid and unpaid saves exercised tiers, the exploration boundary and cumulative progress. Ten direct reward routes and the three-stamp display passed across both widths. Both widths exercised a corrected queue, trusted crew handoff, supervisor retry, transfer prompt and safe exit using the market component with fictional state. The table-only exit was tested at 390. These checks verify behaviour, not motivation. The manifest covers 459 hashes and 119 modules."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Restore the reviewed game base through a separate change if required.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Restore the reviewed game base through a separate change if required."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "security",
+            "disposition": "updated",
+            "action": "The existing game storage namespace and active Juniper practice key are used. Admin preview remains separate. The character roster stays gated by exploration. No permission or authentication step is changed.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "The existing game storage namespace and active Juniper practice key are used. Admin preview remains separate. The character roster stays gated by exploration. No permission or authentication step is changed."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Existing teacher remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to teacher."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "The Passport opens from Markets, offers six choices and returns via the existing menu.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "The Passport opens from Markets, offers six choices and returns via the existing menu."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "Existing media remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to media."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "assets",
+            "disposition": "updated",
+            "action": "Reuses five posters and the existing dragon image. System symbols and CSS draw faces, meals and sequential lights. No new media downloads.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Reuses five posters and the existing dragon image. System symbols and CSS draw faces, meals and sequential lights. No new media downloads."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Restores the six-card grid and adds ten reward tiles with earned and available states.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Restores the six-card grid and adds ten reward tiles with earned and available states."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Existing buildings remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to buildings."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "updated",
+            "action": "Unlocks earned Dress ups without requiring unrelated exploration. Named characters keep the photo requirement.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Unlocks earned Dress ups without requiring unrelated exploration. Named characters keep the photo requirement."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "Existing world remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261221-196"
+            ],
+            "owner": "Codex Market technical reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the 13 files.",
+            "evidence": [
+              "docs/production/initiative-upgrades-196.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-22",
+              "method": "Checked all 13 paths for changes to world."
+            },
+            "nextAction": "Use guarded release receipts, run hosted checks and verify the live game."
           }
         ]
       }
