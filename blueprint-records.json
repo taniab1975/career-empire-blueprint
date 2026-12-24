@@ -40465,11 +40465,11 @@
           "date": "2026-12-24",
           "owner": "Codex Festival implementation reviewer",
           "source": "Tania approved Wok Catch, requested publication and asked to explore combination rules for Game 3.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "The second Passport entry launched Wok Stack.",
           "implementation": "Replace the main Passport Wok Stack entry with Wok Catch. Preserve prior stamps, gold, the transfer challenge and Dinner Rush. Record Connect as design exploration only.",
           "testing": "Local Chrome at 390 and 1280 completed all four untimed rounds, saved medals and equipped a finish. At 390, 1280 and 1366 the Passport, prior stamps, pause, return, Dinner Rush, transfer and benefits worked. Touch emulation only. No classroom or physical phone evidence.",
-          "deployment": "Publish and verify the exact Wok Catch review.",
+          "deployment": "Verified public review bytes and both layouts at f53f82097189a4828dd0755aeaf970135d127fa9",
           "nextAction": "Verify the guarded game release, hosted checks and live routes separately.",
           "evidence": [
             "docs/production/wok-catch-200.md"
@@ -125271,7 +125271,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Replace the main Passport Wok Stack entry with Wok Catch. Preserve prior stamps, gold, the transfer challenge and Dinner Rush. Record Connect as design exploration only.",
         "before": "The second Passport entry launched Wok Stack.",
         "after": "Replace the main Passport Wok Stack entry with Wok Catch. Preserve prior stamps, gold, the transfer challenge and Dinner Rush. Record Connect as design exploration only.",
@@ -125472,8 +125472,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact Wok Catch review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at f53f82097189a4828dd0755aeaf970135d127fa9",
             "records": [
               "CE-CHANGE-20261224-200"
             ],
@@ -125483,9 +125483,9 @@
               "docs/production/wok-catch-200.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-24",
-              "method": "Publish and verify the exact Wok Catch review."
+              "method": "Verified public review bytes and both layouts at f53f82097189a4828dd0755aeaf970135d127fa9"
             },
             "nextAction": "Verify the guarded game release, hosted checks and live routes separately."
           },
