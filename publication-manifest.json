@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-24T08:15:41.847Z",
+  "generatedAt": "2026-12-24T08:18:36.050Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "4ae25b3ef484540cf2a56c5675f5d8038b974f4ff99aa2b175caee0f2c171d27",
+  "recordSha256": "f11338b0c929955960d8c312d343a67c0ccf639260cce15a7f1c099249d83067",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "4ae25b3ef484540cf2a56c5675f5d8038b974f4ff99aa2b175caee0f2c171d27"
+      "sha256": "f11338b0c929955960d8c312d343a67c0ccf639260cce15a7f1c099249d83067"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -3953,13 +3953,13 @@
   },
   "reader199": {
     "date": "2026-12-24",
-    "status": "ready-for-publication",
+    "status": "complete",
     "changeId": "CE-CHANGE-20261224-199",
     "decisions": [
       "V2-D24",
       "V2-D25"
     ],
-    "base": "fc1ab1939509dc8ae7b5273abbfd448b8af2822c",
+    "base": "663a8d8524e27c844740e7475d7eb0caef11d2fa",
     "scope": "Phase Walkthroughs and four learning environments under V2-D25. Festival 197 retained.",
     "entry": "production/game-framework.html#environments",
     "template": "production/module-template.html",
