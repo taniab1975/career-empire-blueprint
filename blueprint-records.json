@@ -40394,11 +40394,11 @@
           "date": "2026-12-24",
           "owner": "Codex Archon implementation reviewer",
           "source": "Tania requested immediate seat selection, Blueprint review, publication and live desktop and phone verification.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "A partial HTML response could expose the seat control before its listener.",
           "implementation": "Mount the existing seat button from an inert template only after binding its local action, including when the HTML arrives in separate pieces. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
           "testing": "A partial document test paused delivery immediately before the lobby script. The former page missed the first action at all four widths. The revised page only exposed the button with its action bound. First inputs changed the lobby state at all four widths. A second Chrome test held the story module and checked actual visible controls. Mouse at 1280 × 720, Enter at 1366 × 768, portrait touch at 390 × 844 and landscape touch at 844 × 390 also passed replay, delayed module completion and solo practice. Touch uses browser emulation.",
-          "deployment": "Publish and verify the exact seat review.",
+          "deployment": "Verified public review bytes and both layouts at e57ffedecc05629a548b852f3a703d3abc7018b8",
           "nextAction": "Verify the published source record, run game CI and check the deployed lobby.",
           "evidence": [
             "docs/production/archon-seat-197.md"
@@ -123762,7 +123762,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Mount the existing seat button from an inert template only after binding its local action, including when the HTML arrives in separate pieces. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
         "before": "A partial HTML response could expose the seat control before its listener.",
         "after": "Mount the existing seat button from an inert template only after binding its local action, including when the HTML arrives in separate pieces. Keep Create and Join unavailable until the existing match code can accept input. Update the release manifest. Existing film, posters, camera, match service, seat storage and learning rules stay in place.",
@@ -123960,8 +123960,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact seat review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at e57ffedecc05629a548b852f3a703d3abc7018b8",
             "records": [
               "CE-CHANGE-20261224-197"
             ],
@@ -123971,9 +123971,9 @@
               "docs/production/archon-seat-197.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-24",
-              "method": "Publish and verify the exact seat review."
+              "method": "Verified public review bytes and both layouts at e57ffedecc05629a548b852f3a703d3abc7018b8"
             },
             "nextAction": "Verify the published source record, run game CI and check the deployed lobby."
           },
