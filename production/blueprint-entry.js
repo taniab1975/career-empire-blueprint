@@ -9,7 +9,7 @@ const phase=/^(?:[0-9]|1[01])$/.test(q.get('phase'))?q.get('phase'):'1';
 const routes=[['The Big Picture','?view=picture'],['Teach the Program',teacher],['Design the Games',designer]];
 if(!['teacher','designer','picture','challenge'].includes(view)&&(view||location.hash||q.has('topic'))){
  const links=document.createElement('nav');links.className='ce-switch';links.setAttribute('aria-label','Blueprint reading paths');
- links.innerHTML='<a href="./production/game-framework.html">Master game framework</a><a href="./production/module-template.html">Module template</a><a href="./">Blueprint home</a><span style="color:white">Reference · dated reviews reflect earlier releases</span><a href="?view=teacher">Teach the Program</a><a href="?view=picture">The Big Picture</a><a href="?view=designer">Design the Games</a>';
+ links.innerHTML='<a href="?view=blueprint&amp;topic=year#year">Phase Walkthroughs</a><a href="./production/game-framework.html">Master game framework</a><a href="./production/module-template.html">Module template</a><a href="./">Blueprint home</a><span style="color:white">Reference · dated reviews reflect earlier releases</span><a href="?view=teacher">Teach the Program</a><a href="?view=picture">The Big Picture</a><a href="?view=designer">Design the Games</a>';
  document.body.prepend(links);
  const script=document.createElement('script');script.type='module';script.src=main.dataset.reader;document.head.append(script);
  return;
@@ -17,7 +17,7 @@ if(!['teacher','designer','picture','challenge'].includes(view)&&(view||location
 document.documentElement.classList.add('ce-path');
 const base='https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/';
 const market=base+'playable-3d/?experience=night-market&marketReturn=1';
-const top='<header><a class="ce-logo" href="./">Career Empire <span>Blueprint</span></a><nav aria-label="Reading path"><a href="./production/game-framework.html">Master game framework</a><a href="./production/module-template.html">Module template</a>'+routes.map(([name,path])=>'<a href="'+path+'&phase='+phase+'" '+(view&&path==='?view='+view?'aria-current="page"':'')+'>'+name+'</a>').join('')+'</nav></header>';
+const top='<header><a class="ce-logo" href="./">Career Empire <span>Blueprint</span></a><nav aria-label="Reading path"><a href="?view=blueprint&amp;topic=year#year">Phase Walkthroughs</a><a href="./production/game-framework.html">Master game framework</a><a href="./production/module-template.html">Module template</a>'+routes.map(([name,path])=>'<a href="'+path+'&phase='+phase+'" '+(view&&path==='?view='+view?'aria-current="page"':'')+'>'+name+'</a>').join('')+'</nav></header>';
 const render=(title,body)=>{
  document.title=title+' · Career Empire Blueprint';
  main.innerHTML=top+'<main>'+body+'</main><footer>Year 12 Careers and Employability <a href="'+archive+'">Reference library &amp; earlier reviews ↗</a></footer>';
@@ -43,7 +43,7 @@ if(view==='picture'){
  <details><summary>Purposeful digital learning</summary><p>Use technology where it makes learning more effective or possible, not merely more entertaining. Keep students doing the thinking. Each digital activity must justify its added value, cognitive effort, curriculum purpose, independent demonstration and durable-learning check. Offline learning, teacher-led instruction and real-world transfer remain central.</p><div class="ce-links"><a href="?view=designer&phase=1&alignment=1#design-alignment">See the mandatory design alignment checklist</a><a href="https://www.education.gov.au/download/20853/digital-detox/46397/document/pdf">Read A Digital Detox</a></div></details>
  <details><summary>How the world connects</summary><p>Students arrive on campus, explore workplaces and take on roles. In the Markets, the kitchen lets them test decisions, Notes helps them find the words, Arcade offers short practice and Portfolio connects learning to their lives. Students can move between these as needed.</p><p>Personal rewards, unlocked opportunities and shared improvements make progress visible. Judge learning separately through the student’s actions and explanations.</p></details></section></div>
  <aside><section><h2>Follow one topic</h2><div class="ce-links"><a href="?view=teacher&phase=1">Teach Initiative</a><a href="?view=designer&phase=1">See how the games support it</a></div></section>
- <section><h2>Explore further</h2><div class="ce-links"><a href="?view=blueprint&topic=year#year">Year map and curriculum</a><a href="?view=overview#overview">World and project overview</a><a href="?view=source-documents#library">Sources and decisions</a></div></section></aside></div>`);
+ <section><h2>Explore further</h2><div class="ce-links"><a href="?view=blueprint&topic=year#year">Phase Walkthroughs and curriculum</a><a href="?view=overview#overview">World and project overview</a><a href="?view=source-documents#library">Sources and decisions</a></div></section></aside></div>`);
  return;
 }
 const sequence=`<section><h2>After the challenge</h2>
@@ -106,7 +106,7 @@ async function programme(){
  const num=stage.phase, info=lessons[num],night=num===1;
  const options=[...new Set(stages.map(s=>s.unit))].map(unit=>'<optgroup label="'+unit+'">'+stages.filter(s=>s.unit===unit).map(s=>'<option value="'+s.phase+'" '+(s===stage?'selected':'')+'>'+String(s.phase).padStart(2,'0')+' · '+s.title+'</option>').join('')+'</optgroup>').join('');
  const title=night?'Night Markets · Initiative':stage.title;
- const strip='<div class="ce-picker"><label for="ce-phase">Programme of learning</label><select id="ce-phase">'+options+'</select></div>';
+ const strip='<div class="ce-links"><a href="?view=blueprint&amp;topic=year&amp;phase='+encodeURIComponent(stage.id)+'#year">Open this phase walkthrough</a><a href="./production/game-framework.html#environments">Learning environments</a><a href="./production/module-template.html#evidence">Evidence record</a></div><div class="ce-picker"><label for="ce-phase">Programme of learning</label><select id="ce-phase">'+options+'</select></div>';
  const change=()=>document.getElementById('ce-phase').onchange=e=>location.assign('?view='+view+'&phase='+e.target.value);
  return {stage,num,info,night,strip,title,change,review:data.programmeReview};
 }

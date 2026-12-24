@@ -3,9 +3,25 @@
 ## First application · entry and outcome map
 Year 12 Careers and Employability, Unit 3, Enterprising behaviours. Check the [module brief](module-template.html) and [master checklist](game-framework.html#checklist) when changing this application.
 
-- CEM12-U3-EB-01 | the concept of initiative
-- CEM12-U3-EB-02 | ways to show initiative at work, including the five behaviours below
-- CEM12-U3-EB-03 | benefits of using initiative in the workplace, including the three benefits below
+[Phase 01 walkthrough](../?view=blueprint&topic=year&phase=J0#year) · [Teach Initiative](../?view=teacher&phase=1) · [Design and review](../?view=designer&phase=1&alignment=1#design-alignment) · [Independent check](#independent)
+
+## Coverage across Initiative
+
+Apply the [four environments](game-framework.html#environments) to the concept, five ways to show initiative at work ([CEM12-U3-EB-02](../?view=blueprint&topic=CEM12-U3-EB-02#CEM12-U3-EB-02)) and three workplace benefits ([CEM12-U3-EB-03](../?view=blueprint&topic=CEM12-U3-EB-03#CEM12-U3-EB-03)). This is a planning map. Each of the first three environments covers the set across activities. A single game or shift can specialise. Examples are design targets. Delivery and learning require separate verification.
+
+| Syllabus item | Night Markets experience | Arcade practice | Notes and teaching |
+| --- | --- | --- | --- |
+| [CEM12-U3-EB-01](../?view=blueprint&topic=CEM12-U3-EB-01#CEM12-U3-EB-01) · the concept of initiative | Notice a need beyond assigned work | Distinguish initiative from routine work | Define initiative and contrast examples |
+| [CEM12-U3-EB-02.d1](../?view=blueprint&topic=CEM12-U3-EB-02.d1#CEM12-U3-EB-02.d1) · being proactive | Act before a queue builds | Spot an unprompted action | Contrast anticipating with following instructions |
+| [CEM12-U3-EB-02.d2](../?view=blueprint&topic=CEM12-U3-EB-02.d2#CEM12-U3-EB-02.d2) · identifying ways to improve current work practices | Trial a clearer pickup point | Match a change to a problem | Explain how a process improves |
+| [CEM12-U3-EB-02.d3](../?view=blueprint&topic=CEM12-U3-EB-02.d3#CEM12-U3-EB-02.d3) · vocalising your opinions | Raise a concern with Mara | Choose a constructive suggestion | Model a reasoned opinion |
+| [CEM12-U3-EB-02.d4](../?view=blueprint&topic=CEM12-U3-EB-02.d4#CEM12-U3-EB-02.d4) · helping fellow workers | Assist a busy packer | Identify who received help | Distinguish helping from taking over |
+| [CEM12-U3-EB-02.d5](../?view=blueprint&topic=CEM12-U3-EB-02.d5#CEM12-U3-EB-02.d5) · seeking more responsibilities | Ask to lead packing | Recognise a request for more responsibility | Explain permissions and limits |
+| [CEM12-U3-EB-03.d1](../?view=blueprint&topic=CEM12-U3-EB-03.d1#CEM12-U3-EB-03.d1) · increased empowerment and recognition | Receive credit and a say in setup | Find evidence of decision-making power | Explain recognition and autonomy |
+| [CEM12-U3-EB-03.d2](../?view=blueprint&topic=CEM12-U3-EB-03.d2#CEM12-U3-EB-03.d2) · increased efficiency | Compare time for equal orders | Identify a fair time comparison | Explain equal output with fewer resources |
+| [CEM12-U3-EB-03.d3](../?view=blueprint&topic=CEM12-U3-EB-03.d3#CEM12-U3-EB-03.d3) · to create work opportunities (for example, promotion) | Trace an invitation to a worker’s idea | Distinguish an interview from a promotion | Explain an opportunity without promising a job |
+
+**Portfolio across all rows.** Choose a real event at school, work or in the community. Use STAR plus review. Which of these behaviours did you actually use? Who benefited, if anyone? What evidence do you have? Describe a surprise, an uncertain result or a change you would try next. One honest example is enough for reflection. Never require every behaviour or benefit in a single story.
 
 The first task is to prepare three tables. Observe what the student notices without prompting. After the shift, ask who benefited and why. Teach the precise terms, then change the workplace. Use a real example in Portfolio only when it was actually experienced.
 
@@ -13,7 +29,9 @@ The first task is to prepare three tables. Observe what the student notices with
 
 Festival 197 is the verified live baseline at game revision 236202962c1853ff872137658d9f7fb273d14ed1. The published game retains Wok Stack, Juniper, the Passport, Studio rewards, camera and immediate Archon entry. All 303 browser cases and 459 file identities passed. Learner motivation, physical phones and independent transfer remain separate evidence questions.
 
-**Ripple is an approved first prototype.** It has been tested locally and opened in Edge. It reuses the existing Mara, Sam and two customer models, the twilight waterfront and rivalry gate art. Its original shift, bag-sorting and Sam-led variations explore the effects of one decision on others. It has no production acceptance or live replacement status. Keep the existing Wok Stack trials and earned progress.
+**Wok Stack stays in the arcade.** Practise linking actions and evidence to benefits in short rounds. Compare drills with drills. Counter Rush rehearses explanation and Archon rehearses evaluation and justification. These higher-order skills still benefit from repetition.
+
+**Ripple is an approved first prototype.** Its proposed role is a complementary Night Markets experience alongside Juniper. Rewind to compare consequences for Sam and the team. The fixed answer positions in the local trial allowed both routes to be completed without reading. Treat the diamonds as practice feedback. No relocation, replacement or release is authorised. It has been tested locally and opened in Edge. It reuses the existing Mara, Sam and two customer models, the twilight waterfront and rivalry gate art. Its original shift, bag-sorting and Sam-led variations explore the effects of one decision on others. It has no production acceptance or live replacement status. Keep the existing Wok Stack trials and earned progress.
 
 **Local restoration.** A frustrated customer who finds collection can smile and eat once service is complete. If Sam greets arrivals and two bags are still waiting, show that trade-off. If a player sorts the bags, Sam can keep packing and acknowledge the help. Resolve unfinished orders, queues, lights and crew celebration according to the outcome actually achieved. These are noodle-bar scenes. They do not change the town preset or spend class funds.
 
@@ -44,7 +62,7 @@ For each review, record the current mechanic, the easiest way to win without und
 ### First review · Wok Stack
 All four modes awarded a practice stamp to a player choosing the first enabled pan. In Benefits the player missed every first attempt. Gold stayed unearned. Keep the stamp as evidence of participation. Compare grouping outcomes across workplaces with asking a worker for evidence. Ask students to explain why the same change can give a worker more say, save the team time and create an opportunity, without implying that promotion is guaranteed. Check unaided transfer at the bike workshop. The comparison is local and the replacement decision remains open.
 
-### Wok Stack · observation sheet
+## Wok Stack · observation sheet
 
 Use the local two-version Wok Stack comparison. Offer A first to some students and B first to others. Compare first attempts separately because both versions reuse examples. Keep existing rewards unchanged. Do not collect names or record student audio.
 
@@ -130,7 +148,7 @@ Apply E01–E05 alongside D01–D05 and A01–A14. Preserve modelling, social co
 
 - Juniper · Retain and improve closure. Compare a table-only finish, mixed result, corrected setup and supervisor success. The next duty is optional. Ask who benefited before discussing cosmetics. Use real experiences only in Portfolio.
 - Concentration · Retain for five behaviours. If location memory alone wins, check a new example after the board disappears before inferring recall.
-- Wok Stack · Redesign candidate. The current Guided stamp is achievable without benefits. Investigate benefit evidence first. Keep existing stamps. No replacement approved.
+- Wok Stack · Arcade drill under review. The current Guided stamp is achievable without benefits. Investigate benefit evidence first. Keep existing stamps. No replacement approved.
 - Dinner Rush · Retain provisionally for fluent discrimination. Compare with an untimed unfamiliar case. Fold into Wok or retire if speed merely measures reading.
 - Market Invaders / Defend the Quay · Retain only if deliberate restraint against plausible routine tasks improves discrimination. Replace the targeting mechanic if motor skill dominates.
 - Counter Rush · Retain construction if removing the tiles still permits an independent explanation. Retire the repeated selection step if it duplicates Wok.
@@ -186,9 +204,9 @@ Add a small locked Teacher instructions button beside the four Market choices. I
 
 ## Four ways to train, one independent performance
 - Notes · coaching | Read the student glossary, learn the concept, unpack the command verb and practise sentence structure. Model one answer, fade support, then write independently. Keep a personal revision copy.
-- Arcade · drills | Practise recall, discrimination, reproduction and explanation through play. Each title must train a different skill. End with what was practised, what improved and what to revisit.
+- Arcade · drills | Recall and reinforce the concept, five behaviours and three benefits in short rounds. Practise discrimination, reproduction and explanation through play. Each title must train a different skill. End with what was practised, what improved and what to revisit.
 - Juniper’s Kitchen · scratch match | Notice, act within authority, seek permission for changes, observe consequences and recover. A player can help one person without changing a work practice. Moving a sign after being told to do it does not establish initiative.
-- Portfolio · match review | Reflect on a real event at school, work or in the community. What did I do? What worked, what didn’t and what would I try next time?
+- Portfolio · match review | Reflect on a real event at school, work or in the community. Use STAR plus review. What did I do? What changed, if anything? What would I try next time?
 Assessment is competition day. Judge an independent response against the task. Scores, playtime, recognitions and exported PDFs alone cannot establish authorship or mastery.
 
 ## Worked example · same initiative, different context

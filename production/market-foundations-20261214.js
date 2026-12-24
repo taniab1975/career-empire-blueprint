@@ -101,14 +101,16 @@
     for(const line of lines){
      if(!line.trim())continue;
      if(line.startsWith('|')){
-      if(line===lines.find(l=>l.startsWith('|')))make('a',section,'Read the table in Initiative Markets').href='./production/markets-design.html'+(heading.startsWith('V2-D24')?'#purpose-map':'');
+      if(line===lines.find(l=>l.startsWith('|')))make('a',section,'Read the table in Initiative Markets').href='./production/markets-design.html'+(heading.startsWith('V2-D24')?'#purpose-map':heading.startsWith('Coverage across')?'#coverage':heading.startsWith('Wok Stack')?'#independent':'');
       continue;
      }
      if(!line.startsWith('- ')){
       const para=make('p',section,'');
       for(const part of line.split(/(\[[^\]]+\]\([^)]+\))/)){
        const linkPart=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-       if(linkPart&&/^(https:\/\/|[a-z0-9-]+\.html)/.test(linkPart[2]))make('a',para,linkPart[1]).href=linkPart[2].startsWith('https:')?linkPart[2]:'./production/'+linkPart[2];
+       if(linkPart&&linkPart[2].startsWith('../?view='))make('a',para,linkPart[1]).href=linkPart[2].slice(3);
+       else if(linkPart&&linkPart[2].startsWith('#'))make('a',para,linkPart[1]).href='./production/markets-design.html'+linkPart[2];
+       else if(linkPart&&/^(https:\/\/|[a-z0-9-]+\.html)/.test(linkPart[2]))make('a',para,linkPart[1]).href=linkPart[2].startsWith('https:')?linkPart[2]:'./production/'+linkPart[2];
        else para.append(document.createTextNode(part.replaceAll('**','')));
       }
       continue;
@@ -133,6 +135,12 @@
   }).catch(()=>{body.textContent='The plan could not load. Open Initiative Markets in the master framework.'});
  }
  function mount(){
+  const preview=document.querySelector('#overview .guide-actions .guide-secondary');
+  if(preview && !preview.dataset.phaseLink){
+   preview.dataset.phaseLink='true';
+   preview.href='?view=blueprint&topic=year#year';
+   preview.firstChild.textContent='Phase Walkthroughs ';
+  }
   const phase = document.querySelector('#year #phase-1');
   if(!phase || phase.querySelector('#market-foundations')) return;
   const overview = phase.querySelector('.phase-overview');

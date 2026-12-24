@@ -10,6 +10,27 @@ The shared framework owns the rules for motivation, evidence, access, progressio
 
 When a module uncovers a rule that would help a second topic, propose it here once. Record its origin, affected systems, evidence and approvals. Check a second context. After approval, update the shared rule and link to it from each module. Retain the original example and dated evidence locally. If the finding only works in one story, keep it there.
 
+## Four learning environments
+
+Choose the environment by what students need to do now. Students can enter, leave and revisit without a required order. A teacher can start with a safe challenge, pause for reflection and teaching, then invite a fresh application.
+
+| Environment | Student experience | Design check |
+| --- | --- | --- |
+| Experiential learning | Discover a need, solve a meaningful problem, try an approach and see what changes for people. | Can a learner try another decision, compare human consequences and recover safely? Debrief before naming the learning. |
+| Arcade | Recall, reinforce, practise and develop fluency in short, sharp, repeatable rounds. A drill can rehearse explaining or defending a decision. | Minimise reading unrelated to the skill. Vary examples and positions, limit guessing and respond immediately. Reward accurate reasoning and improvement. Give a satisfying finish, meaningful challenge and a voluntary reason to return. |
+| Notes | Learn explicitly through precise terms, explanation, examples and non-examples. Study a worked response, practise with support and then respond independently. | Can the learner put the model away and explain a new case in their own words? |
+| Portfolio | Apply learning to a real experience the student owns. Use STAR plus review. Describe the Situation, Task, Actions and Results, then set a goal or reflect on what to try next. | Include only relevant actual behaviours. What evidence supports the result? An unintended effect, no observable benefit or uncertainty is valid. Keep simulations separate. |
+
+### Five questions for one design decision
+
+1. Curriculum content — Which syllabus item and exact outcome are we working towards?
+2. Learning environment — Is the student discovering, rehearsing, studying or reflecting on lived experience?
+3. Mechanic — What must they actually do to succeed, and could they bypass that thinking?
+4. Motivation — What makes the effort worthwhile and the ending satisfying?
+5. Independent evidence — What can the student do later in a fresh context without the scaffold?
+
+Record the answers once in the [module brief](module-template.html#entry-modes). Use [A07](#A07) to check the fit. See the [Initiative coverage map](markets-design.html#coverage) for a worked application.
+
 ## Why a player might care
 
 Choose a primary motive and a supporting one if it adds something. Ask what the student actually wanted to do. Treat the following as hypotheses to test.
@@ -115,7 +136,7 @@ This is the cross-topic review gate, not a new curriculum sequence or a second b
 - A04 · Growth mindset, autonomy, competence and relatedness | Provide genuine choice, respectful feedback that names effective strategies, alternatives and retry, meaningful progression and opportunities to help or learn with others. Normalise uncertainty and mistakes; never shame, force competition, overpromise outcomes or praise effort without improvement. Success nurtures hope is a guiding aspiration, not a promise of impact.
 - A05 · Cognitive demand and durable learning | Use worked examples/clear instructions where needed, purposeful visual cues and manageable cognitive load; fade hints, retrieve without prompts, space retrieval, interleave/distinguish similar concepts, explain cause/effect and test unfamiliar contexts. Require the student's own assessment-quality response matching the command verb, topic, context and structure. Calibrate challenge, not answer exposure.
 - A06 · Authentic agency, consequences and safety | Actions have meaningful visible consequences, evidence and plausible alternatives or trade-offs. Let students decide within role/safety boundaries, including choosing not to act, asking permission, suitable help and normal competent work. Play all primary branches, decoys, mistakes and recovery, changed circumstances and return paths. No dead ends, forced initiative or pay penalty for not earning a badge.
-- A07 · Mechanic–learning match and anti-guessing | Name the cognitive demand for this topic and require the player to use it. Test plausible distractors, rewards for correct restraint, meaningful first attempts, fresh delayed recurrence with shuffled wording/options, strategic optional hints, recovery, peer evidence rather than popularity and unaided recall. Thinking must beat random clicks or reading speed; redesign or replace mechanics if it does not.
+- A07 · Mechanic–learning match and anti-guessing | Does the mechanic suit the learning environment? Test whether the repeated action serves discovery, practice, explicit learning or authentic reflection. Name the cognitive demand for this topic and require the player to use it. Test plausible distractors, rewards for correct restraint, meaningful first attempts, fresh delayed recurrence with shuffled wording/options, strategic optional hints, recovery, peer evidence rather than popularity and unaided recall. Thinking must beat random clicks or reading speed; redesign or replace mechanics if it does not.
 - A08 · Engagement, progression and replay | Apply immediate satisfaction, anticipation, competence, agency, recovery, social connection and meaningful progression. Match the gameplay loop to the purpose; include appropriate rivalry/cooperation, personal best/comeback and surprises where they add value. Consider optional daily challenge, optional rivalries, collections, community projects, secret celebrations, personal bests, comeback awards, friend challenges and shared celebrations across the suite, not obligatory decorations in every game. Observe voluntary replay, thoughtful choices and confusion separately from learning. Answer E01–E05 separately for each mode.
 
 ## Engagement · motivation and endings

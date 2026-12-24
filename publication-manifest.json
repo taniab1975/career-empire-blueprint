@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-24T06:18:12.784Z",
+  "generatedAt": "2026-12-24T08:15:41.847Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "26778970885d32abb89e1794cf02a4b481e43502daa7685efdf8d85a1c741309",
+  "recordSha256": "4ae25b3ef484540cf2a56c5675f5d8038b974f4ff99aa2b175caee0f2c171d27",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "26778970885d32abb89e1794cf02a4b481e43502daa7685efdf8d85a1c741309"
+      "sha256": "4ae25b3ef484540cf2a56c5675f5d8038b974f4ff99aa2b175caee0f2c171d27"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2162,7 +2162,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "52dac81cf55afa5c73402abf2fa7244e6f4bbd382959e79da992cf850794a3f7"
+      "sha256": "a6af144d09d315266bad29ecbad65339db8f14ea59da2a2c8fe66d9397800f32"
     },
     {
       "path": "playable-3d/app.js",
@@ -2478,7 +2478,7 @@
     },
     {
       "path": "production/blueprint-entry.js",
-      "sha256": "59b4666d73c6d1a390623286307a0b4811b54d37336c487c316f04aa97d63764"
+      "sha256": "beb6dcaa8b0b4d80b87a5aab5e07c5ac46d8ab74c12113f046de515e6cee4cfc"
     },
     {
       "path": "production/blueprint-publication-20261012.html",
@@ -2906,7 +2906,7 @@
     },
     {
       "path": "production/market-foundations-20261214.js",
-      "sha256": "a9562700cac1c1af46d7b366cf4b1a408e59d3f1b3cf674d9a7e3283efd723d6"
+      "sha256": "4058998c4944fb9fea687839b69ea0b9b428d5de712a7d9e4878d12a5fb5eb61"
     },
     {
       "path": "production/market-storyboard-20261024.html",
@@ -2918,7 +2918,7 @@
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "21144904ec9b346ecf295f36e1b6500bbaebb2a1abc1a3ce17b6b6a582a42c0b"
+      "sha256": "560c3b601b5cbd6d07c60491ee99941b9e9cb4e061fa87aaa6b054f3ca985d38"
     },
     {
       "path": "production/markets-entrance-initiative-20261111.html",
@@ -3726,7 +3726,7 @@
     },
     {
       "path": "production/learning-philosophy.html",
-      "sha256": "2a99658f4ac91289c251d0551f6fe02c668d5398544cb302b6a91b4afed96c2b"
+      "sha256": "2cd5fe1781a9010b4f1fc70e46d76e0600371fdec3d37cbca3d8fa969d54f037"
     },
     {
       "path": "production/learning-philosophy.md",
@@ -3734,27 +3734,27 @@
     },
     {
       "path": "production/game-framework.html",
-      "sha256": "57e45454d468ebe21f07b063733b44b1187326c3b652a88981a7c564f3b4477e"
+      "sha256": "13e5e21bf41fa1aa33eb314bb3b4a44b992240349d653f4633c5f2acce33de51"
     },
     {
       "path": "production/game-framework.md",
-      "sha256": "5b391b0b4ebbd4ae36ec33ce96a87fa12b4e50e619d4ca08eeff504fbde98123"
+      "sha256": "d25cfd927aff17aa2230f5cb6403261a8b35dbd46a6a13790ef13b96982d2ec7"
     },
     {
       "path": "production/module-template.html",
-      "sha256": "336cb4b8db9ef6de461fad6242f5db9070359da57520cac09745bacb509e04a3"
+      "sha256": "8adff9c577947779f89dc275a3be571710e1acf80349876a72cbc068f41f4814"
     },
     {
       "path": "production/module-template.md",
-      "sha256": "b01ff137bdc3c36e79d1bb886a0fadb43d243eae127c82cb24644552d598fd3d"
+      "sha256": "58465c7b16368ddc0d67d7ac7edfdba4885a6b24d4b0e86357bb1e86a3b7d7b3"
     },
     {
       "path": "production/markets-design.html",
-      "sha256": "5b9dfb3e5fe6869f476334be82b153eb2ea12d13f95254d1c9578f9014350ffc"
+      "sha256": "bc6adee44139d8ac2faed7a66c2b153e1b0e0ef3a44ef169251597c68681fcdc"
     },
     {
       "path": "production/framework-198.html",
-      "sha256": "1370c0d15c98f45cb25504346f2fa64ff59de97866de2610cffdfd6c006b3bb1"
+      "sha256": "48eb99e576945bbea5a98bfd4d2187195709745877c538da702b374aacbbb770"
     },
     {
       "path": "production/framework-198.md",
@@ -3950,5 +3950,19 @@
     "entry": "production/game-framework.html#checklist",
     "template": "production/module-template.html",
     "application": "production/markets-design.html#purpose-map"
+  },
+  "reader199": {
+    "date": "2026-12-24",
+    "status": "ready-for-publication",
+    "changeId": "CE-CHANGE-20261224-199",
+    "decisions": [
+      "V2-D24",
+      "V2-D25"
+    ],
+    "base": "fc1ab1939509dc8ae7b5273abbfd448b8af2822c",
+    "scope": "Phase Walkthroughs and four learning environments under V2-D25. Festival 197 retained.",
+    "entry": "production/game-framework.html#environments",
+    "template": "production/module-template.html",
+    "application": "production/markets-design.html#coverage"
   }
 }

@@ -25,7 +25,15 @@ Make a working copy for one curriculum topic. Replace the bracketed prompts. Kee
 
 ## 03 · Choose entry modes
 
+Use the [four learning environments and five design questions](game-framework.html#environments). In the [Phase Walkthroughs](../?view=blueprint&topic=year#year), locate the relevant phase. Record [phase ID and link], [teacher guide], [evidence location] and [owner].
+
 Keep one outcome map. Use only the routes that earn a place. Specify a start, exit, resume point and next action for each. Students can revisit an entry without following a forced sequence.
+
+Repeat this row for each exact outcome. Check coverage across the module. Leave a reason for a gap and keep actual delivery separate from planned work.
+
+| Outcome ID | Experience | Arcade | Notes | Portfolio | Independent evidence |
+| --- | --- | --- | --- | --- | --- |
+| [ID] | [Decision] | [Skill rehearsed] | [Explanation] | [If relevant to lived experience] | [Fresh task and timing] |
 
 - Experience | [Simulation, practical task or role-play. What happens if the learner chooses differently?]
 - Arcade | [One thinking task per game, distinct from every other activity. Omit a game when practice adds no value.]
@@ -37,6 +45,7 @@ Keep one outcome map. Use only the routes that earn a place. Specify a start, ex
 
 Repeat this section for each game. Give it one primary purpose. Compare with existing games before commissioning another.
 
+- Environment fit | [Which environment? Why does this action fit it? What would a mismatch look like? Check against A07.]
 - Name and purpose | [Game, outcome ID and one thing the student should think through to play well]
 - Decision | [What can the player see? What alternatives are credible? What changes immediately and what consequence becomes clear at the end?]
 - Mechanic | [Recall without cues, discriminate plausible alternatives, construct an explanation or defend a trade-off. Explain why this action requires that thinking.]
