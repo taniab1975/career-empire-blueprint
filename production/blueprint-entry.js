@@ -4,12 +4,12 @@
 const q=new URLSearchParams(location.search),view=q.get('view'),main=document.getElementById('root');
 const teacher='?view=teacher',designer='?view=designer',archive='?view=overview#overview';
 
-const plan=k=>'?view=blueprint&topic=year&marketPlan='+k+'#year';
+const plan=k=>({template:'./production/module-template.html',vtcs:'./production/module-template.html#vtcs',tracker:'./production/module-template.html#tracker'})[k]||'?view=blueprint&topic=year&marketPlan='+k+'#year';
 const phase=/^(?:[0-9]|1[01])$/.test(q.get('phase'))?q.get('phase'):'1';
 const routes=[['The Big Picture','?view=picture'],['Teach the Program',teacher],['Design the Games',designer]];
 if(!['teacher','designer','picture','challenge'].includes(view)&&(view||location.hash||q.has('topic'))){
  const links=document.createElement('nav');links.className='ce-switch';links.setAttribute('aria-label','Blueprint reading paths');
- links.innerHTML='<a href="./">Blueprint home</a><span style="color:white">Reference · dated reviews reflect earlier releases</span><a href="?view=teacher">Teach the Program</a><a href="?view=picture">The Big Picture</a><a href="?view=designer">Design the Games</a>';
+ links.innerHTML='<a href="./production/game-framework.html">Master game framework</a><a href="./production/module-template.html">Module template</a><a href="./">Blueprint home</a><span style="color:white">Reference · dated reviews reflect earlier releases</span><a href="?view=teacher">Teach the Program</a><a href="?view=picture">The Big Picture</a><a href="?view=designer">Design the Games</a>';
  document.body.prepend(links);
  const script=document.createElement('script');script.type='module';script.src=main.dataset.reader;document.head.append(script);
  return;
@@ -17,7 +17,7 @@ if(!['teacher','designer','picture','challenge'].includes(view)&&(view||location
 document.documentElement.classList.add('ce-path');
 const base='https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/';
 const market=base+'playable-3d/?experience=night-market&marketReturn=1';
-const top='<header><a class="ce-logo" href="./">Career Empire <span>Blueprint</span></a><nav aria-label="Reading path">'+routes.map(([name,path])=>'<a href="'+path+'&phase='+phase+'" '+(view&&path==='?view='+view?'aria-current="page"':'')+'>'+name+'</a>').join('')+'</nav></header>';
+const top='<header><a class="ce-logo" href="./">Career Empire <span>Blueprint</span></a><nav aria-label="Reading path"><a href="./production/game-framework.html">Master game framework</a><a href="./production/module-template.html">Module template</a>'+routes.map(([name,path])=>'<a href="'+path+'&phase='+phase+'" '+(view&&path==='?view='+view?'aria-current="page"':'')+'>'+name+'</a>').join('')+'</nav></header>';
 const render=(title,body)=>{
  document.title=title+' · Career Empire Blueprint';
  main.innerHTML=top+'<main>'+body+'</main><footer>Year 12 Careers and Employability <a href="'+archive+'">Reference library &amp; earlier reviews ↗</a></footer>';
@@ -59,7 +59,9 @@ const sequence=`<section><h2>After the challenge</h2>
  function alignmentPanel(raw,night){
   const sections=[
    ['Purposeful digital learning','Five questions · purposeful digital learning','D01–D05'],
-   ['Design alignment','All design principles · acceptance checks','A01–A14'],
+   ['Design alignment','Design principles','A01–A08'],
+   ['Engagement','Motivation and endings','E01–E05'],
+   ['Design alignment continued','Feedback and verification','A09–A14'],
    ['Review evidence','Record evidence · definition of done','Every change'],
    ...(night?[['Initiative alignment baseline','Initiative · preliminary alignment review','Open checks']]:[])
   ];
@@ -72,15 +74,15 @@ const sequence=`<section><h2>After the challenge</h2>
     const [name,...details]=line.slice(2).split(' | ');
     return '<p><b>'+alignmentEscape(name)+'</b> '+alignmentEscape(details.join(' | '))+'</p>';
    }).join('');
-   return '<details '+((i===0||q.get('alignment')==='1'&&i===3)?'open':'')+'><summary>'+alignmentEscape(label)+' · '+alignmentEscape(tag)+'</summary>'+rows+'</details>';
+   return '<details '+((i===0||q.get('alignment')==='1'&&i===5)?'open':'')+'><summary>'+alignmentEscape(label)+' · '+alignmentEscape(tag)+'</summary>'+rows+'</details>';
   }).join('');
-  return '<section id="design-alignment" style="scroll-margin-top:110px"><h2>Design alignment checklist</h2><p>Required before design, during development and at review. Every applicable principle needs a decision and evidence. A design on paper is not a passed playtest or learning outcome.</p>'+html+'<div class="ce-links"><a href="./production/markets-design.md">Full authored design and checklist ↗</a><a href="'+plan('template')+'">Reusable topic release template</a></div></section>';
+  return '<section id="design-alignment" style="scroll-margin-top:110px"><h2>Design alignment checklist</h2><a href="./production/game-framework.html#checklist">Master game-design checklist</a> · <a href="./production/markets-design.html#purpose-map">Eight Initiative learning purposes</a><p>Required before design, during development and at review. Every applicable principle needs a decision and evidence. A design on paper is not a passed playtest or learning outcome.</p>'+html+'<div class="ce-links"><a href="./production/markets-design.md">Full authored design and checklist ↗</a><a href="'+plan('template')+'">Reusable topic release template</a></div></section>';
  }
 
 const standards=`<section><h2>Design the learning first</h2><p>Choose the curriculum point and the independent performance you want to see. Use Initiative as the worked example. Change the setting and mechanics to suit the skill.</p>
 <details><summary>From theory to a game decision</summary><p>For self-efficacy, give the player a manageable first success. Show a peer strategy if needed. Make the consequence visible, name the effective action and allow a retry with fewer cues.</p><p>At the stall, pay the agreed wage for competent work. Show the queue changing when a player helps. On replay, change the cue and see whether they act independently.</p></details>
 <details><summary>Choose a mechanic and test it</summary><p>Use fast retrieval for recall, plausible near misses for discrimination and competing priorities for judgement. Give each game one clear job. Check whether random tapping or speed alone can win.</p><p>Animate the consequence where the decision happened. Offer recovery after a mistake and a fair comeback in competitive play. Keep individual feedback, game rewards and shared world upgrades distinct.</p><p>Ask a student to explain the same idea somewhere new. Record what they did, what help they used and what still needs teacher judgement.</p></details>
-<div class="ce-links"><a href="${plan('template')}">Use the six-step topic template</a><a href="${plan('checklist')}">Game strategies, rewards and delivery checks</a><a href="${plan('vtcs')}">Design an independent question</a></div></section>`;
+<div class="ce-links"><a href="${plan('template')}">Use the module template</a><a href="${plan('checklist')}">Game strategies, rewards and delivery checks</a><a href="${plan('vtcs')}">Design an independent question</a></div></section>`;
 const lessons=[
 ['Explore the campus, choose a character and try the picture clues.','Introduce the course, the six employability skill families and how to get help. Allow a ready-made character.','Can students find a destination, return and explain one thing they want to learn?'],
 ['A new worker meets Mara, sets up three tables and notices a queue at Juniper’s Kitchen. Students can revisit the same idea in Notes and Arcade.','Start with the off-screen challenge. After reflection, teach the concept, five ways to show initiative and three benefits.','Ask for an example of going beyond an assigned job. Change the context and ask who benefits and why.'],
@@ -119,7 +121,8 @@ async function teaching(){
 async function designing(){
  const {stage,num,night,strip,title,change,review}=await programme();
  const text=await window.ceMarketPlan;
- const alignment=alignmentPanel(text,night);
+ const framework=await fetch('./production/game-framework.md',{cache:'no-cache'}).then(r=>r.ok?r.text():'');
+ const alignment=alignmentPanel(framework+(night?'\n'+text:''),night);
  const scrollAlignment=()=>{if(q.get('alignment')==='1'||location.hash==='#design-alignment')requestAnimationFrame(()=>document.getElementById('design-alignment')?.scrollIntoView({block:'start'}));};
  if(!night){
   render('Game design',strip+heading('GAME DESIGNER   /   PHASE '+String(num).padStart(2,'0'),title,stage.purpose)+'<div class="ce-columns"><div>'+standards+alignment+'<section><h2>Design brief</h2><p>'+stage.decision+'</p><p>'+stage.product+'</p></section></div><aside><h2>Review needed</h2><p>This phase has a programme outline. Its current build and classroom checks have yet to be reconciled.</p><div class="ce-links"><a href="?view=teacher&phase='+num+'">Teaching guide for this phase</a><a href="?view=delivery#delivery">Whole-game development history</a><a href="?view=designer&phase=1">Night Markets checks</a></div></aside></div>');

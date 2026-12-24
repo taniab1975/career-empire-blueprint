@@ -1,37 +1,149 @@
-# Career Empire · Year 12 design principles
+# Initiative Markets · First application
 
-## Purposeful digital learning · mandatory five-question gate
-The digital experience is a catalyst for learning, not the entire learning experience. Before adding or retaining a digital activity, answer these five questions with concrete evidence; apply them to simulations, arcade games, Notes, Portfolio, EST Prep and teacher-facing tools when relevant. Prefer direct instruction, physical practice, conversation or paper when those serve the goal better. Use the shortest useful digital experience; retain necessary accessibility and assistive technology. The Australian Government's report A Digital Detox (https://www.education.gov.au/download/20853/digital-detox/46397/document/pdf), informs this design principle; it does not certify Career Empire or impose a blanket digital-use limit.
-- D01 · Why is this activity better delivered digitally? | Identify the added value (safe repeatable simulation, observable consequences, adaptive practice, specific feedback or accessibility) and compare it with a non-digital alternative. If no advantage, use the alternative or shorten the digital component.
-- D02 · What cognitive effort is required from the student? | Name what the learner must notice, retrieve, discriminate, predict, decide, explain, justify or create. Test that clicking, copying, cue dependence, speed or AI doing the thinking cannot substitute for it.
-- D03 · What knowledge or capability is being developed? | State the exact SCSA item, meaningful student outcome, command verb and content depth. Map every mechanic and prompt to a purpose or remove unnecessary friction.
-- D04 · How will students demonstrate learning independently of the technology? | Provide an individually authored explanation, oral demonstration, paper response or authentic action in a fresh setting, without game cues or answer-generating assistance; retain agreed access adjustments.
-- D05 · How will we measure whether the learning has endured? | Plan a baseline, immediate independent check and a spaced later retrieval/transfer check with varied wording or context. Record the rubric, timing, support and results separately from engagement. Do not infer endurance from completion, time, reward or one correct answer.
+## First application · entry and outcome map
+Year 12 Careers and Employability, Unit 3, Enterprising behaviours. Check the [module brief](module-template.html) and [master checklist](game-framework.html#checklist) when changing this application.
 
-## Design alignment · mandatory acceptance criteria for every change
-This is the cross-topic review gate, not a new curriculum sequence or a second blueprint. The existing Year 12 syllabus map, decisions, teaching sequence, game strategies and detailed visual/reward specifications remain authoritative. Use the following stable IDs at design, implementation and review. Explain relevant choices with evidence; non-applicable is a reasoned disposition, not an automatic pass. A cosmetic or technical fix may have a narrow scope, but must still protect applicable learning and experience requirements.
-- A01 · Curriculum fidelity and depth | Trace exact applicable SCSA version, IDs, nested requirements, sources and student glossary; teach meaning, examples/non-examples, benefits, command verbs and VTCS with correct context. Verify the content is unchanged or better, not just linked. Student wording and shortened labels retain recognisable syllabus stem words; full wording remains accessible.
-- A02 · Purpose, experience and transfer | Show the three-phase cycle: safe unlabelled hands-on challenge, reflection and explicit teaching, then authentic real-world application (Make a Difference). Use the four complementary entry modes purposefully; when readiness/safety requires, model first. Preserve opportunities for spontaneous noticing, ordinary competent work, boundaries, reflection, fresh retry and independent application; never turn discovery into an answer-labelled tutorial or make struggle compulsory.
-- A03 · Social cognitive theory and career self-efficacy | Link mastery experiences, relatable modelling, specific credible encouragement and a safe emotional climate to the learner's belief in a particular career capability. Start with achievable meaningful success, progress in complexity and fade scaffolds; show how a learner's own strategy and choices produce the result. Ask what they now believe they can do and check what they actually can do; neither confidence nor badges alone proves competence.
-- A04 · Growth mindset, autonomy, competence and relatedness | Provide genuine choice, respectful feedback that names effective strategies, alternatives and retry, meaningful progression and opportunities to help or learn with others. Normalise uncertainty and mistakes; never shame, force competition, overpromise outcomes or praise effort without improvement. Success nurtures hope is a guiding aspiration, not a promise of impact.
-- A05 · Cognitive demand and durable learning | Use worked examples/clear instructions where needed, purposeful visual cues and manageable cognitive load; fade hints, retrieve without prompts, space retrieval, interleave/distinguish similar concepts, explain cause/effect and test unfamiliar contexts. Require the student's own assessment-quality response matching the command verb, topic, context and structure. Calibrate challenge, not answer exposure.
-- A06 · Authentic agency, consequences and safety | Actions have meaningful visible consequences, evidence and plausible alternatives or trade-offs. Let students decide within role/safety boundaries, including choosing not to act, asking permission, suitable help and normal competent work. Play all primary branches, decoys, mistakes and recovery, changed circumstances and return paths. No dead ends, forced initiative or pay penalty for not earning a badge.
-- A07 · Mechanic–learning match and anti-guessing | Each game trains a distinct skill: Concentration association/recall; Wok Stack retrieval/categorisation; Defend the Quay discrimination/restraint; Careers Archon explanation/justification/evaluation; Counter Rush independent construction (implemented; independent learning validation pending). Test plausible distractors, rewards for correct restraint, meaningful first attempts, fresh delayed recurrence with shuffled wording/options, strategic optional hints, recovery, peer evidence rather than popularity and unaided recall. Thinking must beat random clicks or reading speed; redesign or replace mechanics if it does not.
-- A08 · Engagement and replay | Apply immediate satisfaction, anticipation, competence, agency, recovery, social connection and meaningful progression. Match the gameplay loop to the purpose; include appropriate rivalry/cooperation, personal best/comeback and surprises where they add value. Consider optional daily challenge, Market Rivalry, Market Legends, community projects, secret celebrations, personal bests, comeback awards, friend challenges and festival across the suite, not obligatory decorations in every game. Observe voluntary replay, thoughtful choices and confusion separately from learning.
-- A09 · Feedback, celebrations and visual polish | Audit opening/invitation, hover, selection, correct/incorrect, combination, special ability, final challenge, victory and results as applicable. Provide responsive physical movement/impact, character reactions, sound and concise explanatory feedback; joyful first-time badge animation and persistent grey-to-colour progress must reflect the behaviour actually evidenced. Misses get useful feedback and recovery rather than punishment. Show what improved, the reward and a clear next step. Prefer original coherent world art, expressive characters, atmosphere and readable purposeful signage; no filler or blocking spectacle. Respect mute/reduced motion and accessibility.
-- A10 · Three-level rewards and shared world | Trace action-level feedback/recognition, game-level outcome/unlock/personal best and Career Empire-level progression where appropriate. Preserve earnings for agreed work, separate learning evidence from rewards and simulated gross/tax/net from personal/class funds; use approved economy and single-count rules. Meaningful upgrades and inclusive shared aims (not public academic ranking) must be fair; keep unapproved persisted accounts/class pooling explicitly planned. No manipulative streaks or rewards for guessing.
-- A11 · Student journey, accessibility and teacher pickup | Clear goal and next action, uncluttered layout, no unnecessary scroll at school laptop sizes, consistent visual language, feedback near action, obvious safe exit/return/resume and optional learning support. Test keyboard, touch, zoom, captions, contrast, labels not colour alone, reduced motion and school-device responsiveness. Teacher brief, neutral projector, observation/debrief, explicit instruction, offline alternative, answer guide, independent check and real-life Portfolio prompt should be easy to pick up. Keep scaffolds for students who need them.
-- A12 · Evidence and assessment integrity | Separate access, engagement, opportunity, assisted practice, independent performance and transfer for each individual syllabus requirement. Use the same item IDs in student My Life and authorised teacher view, retain evidence/support level, offer next actions, distinguish unknown from not achieved, preserve Privacy/IT approval, guest/session boundaries and teacher judgement. Real-life Portfolio examples are not simulated records. Test duplicates, reset/resume, guest isolation, data minimisation and role access with fictional fixtures; no named tracking before approval.
-- A13 · Technical and design regression | Test affected actual flows on desktop/mobile and relevant school devices, all branches (including hint, wrong, exit, revisit, recovery, pay and completion), accessibility, feedback/reward state, old saved-state compatibility and unrelated approved features. Measure timing/performance where affected. Compare visuals and behaviour with approved reference and exact tested source; record failures and untested conditions. Do not claim a passing build is classroom effectiveness.
-- A14 · Independent application, efficacy and review | Specify independent new-context task and rubric, spaced post-check (e.g. next lesson and later in the unit), optional task-specific confidence before/after, and teacher observation of what changed in an authentic context. Evaluate the learning outcome, not merely game activity. Use evidence to revise, including when confidence rises but competence does not. Do not fabricate learner evidence.
+- CEM12-U3-EB-01 | the concept of initiative
+- CEM12-U3-EB-02 | ways to show initiative at work, including the five behaviours below
+- CEM12-U3-EB-03 | benefits of using initiative in the workplace, including the three benefits below
 
-## Review evidence · reusable record and definition of done
-Use this single checklist in every topic and design change; the detailed topic delivery checklist below remains the execution backlog. Review at brief, prototype, regression/playtest and classroom evaluation. Carry unchanged checked requirements forward only when the tested version/scope and reason are supplied; re-open a row when its dependencies change. Do not silently waive failed or untested items.
-- Brief | Topic / SCSA items; change scope and impact; intended learner outcome; exact blueprint principles/decisions; D01–D05 answers; affected A01–A14 IDs; design decision and rationale; explicit non-digital alternative; known constraints.
-- Per requirement | ID · expected observable behaviour · relevant artifact/route/file/commit · test method and result · disposition (Pass / Partial / Fail / Not tested / Not applicable with reason) · owner / next action. Distinguish design specified, implemented, playtested and classroom evidence. Record actual test version, date and device, not just a checkmark.
-- Release gate | No design or learning feature is marked aligned or complete unless all applicable design and release requirements have evidence or are explicitly recorded as unresolved; blocking failures or missing essential evidence prevent a ready/complete claim. Scope-only prototypes may proceed under an explicit review label. Separate source check, live deployment, teacher acceptance and learning evaluation; no promise of pedagogical efficacy before learner evidence. Record deviations and seek Tania's decision on material compromises.
-- Close and continue | Post a concise alignment receipt with the relevant IDs, actual evidence, gaps and next action in the existing project change/workflow record or PR. Link the topic delivery checklist and update only the supported statuses. For a repair, rerun the impacted tests and document why unaffected criteria remain unchanged. Unresolved items are carried forward, not lost between chats.
-- Sources retained | Game design criteria - all curriculum areas (15 December 2026), Career-Empire-Topic-Planner (15 December 2026), syllabus-first learning principles (21 October 2026), existing curriculum, decision/visual registers and individual game strategies; Australian Government A Digital Detox adds D01–D05. Use the original documents and decisions, not just this summary.
+The first task is to prepare three tables. Observe what the student notices without prompting. After the shift, ask who benefited and why. Teach the precise terms, then change the workplace. Use a real example in Portfolio only when it was actually experienced.
+
+## Current delivery and Ripple
+
+Festival 197 is the verified live baseline at game revision 236202962c1853ff872137658d9f7fb273d14ed1. The published game retains Wok Stack, Juniper, the Passport, Studio rewards, camera and immediate Archon entry. All 303 browser cases and 459 file identities passed. Learner motivation, physical phones and independent transfer remain separate evidence questions.
+
+**Ripple is an approved first prototype.** It has been tested locally and opened in Edge. It reuses the existing Mara, Sam and two customer models, the twilight waterfront and rivalry gate art. Its original shift, bag-sorting and Sam-led variations explore the effects of one decision on others. It has no production acceptance or live replacement status. Keep the existing Wok Stack trials and earned progress.
+
+**Local restoration.** A frustrated customer who finds collection can smile and eat once service is complete. If Sam greets arrivals and two bags are still waiting, show that trade-off. If a player sorts the bags, Sam can keep packing and acknowledge the help. Resolve unfinished orders, queues, lights and crew celebration according to the outcome actually achieved. These are noodle-bar scenes. They do not change the town preset or spend class funds.
+
+[Play the live Markets](https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/playable-3d/?experience=sunday-markets) · [Studio and Passport record](initiative-upgrades-196.html) · [Archon record](archon-seat-197.html)
+
+## V2-D24 · Confirmed learning purposes · 24 December 2026
+
+Tania approved these eight purposes for Initiative Markets. They guide the review of each experience against Year 12 Unit 3 Enterprising behaviours, CEM12-U3-EB-01 to 03. The purpose of each experience stays fixed when its mechanics change. Earlier proposals and historical reviews remain evidence of the design process.
+
+| Experience | Primary learning purpose | What to look for |
+| --- | --- | --- |
+| Juniper | Experience and demonstrate initiative | Notice a need without a prompt, act within authority and describe who benefited. |
+| Concentration | Remember the five behaviours | Recall the five behaviours with the cards hidden. Check recall again after a delay. |
+| Wok Stack | Understand the three benefits and their relationship to behaviours | Connect one action to several possible benefits. Identify supporting evidence in another workplace. |
+| Dinner Rush | Retrieve and discriminate between concepts fluently | Distinguish a behaviour, a benefit and a routine duty in mixed orders. Check accuracy before adding pressure. |
+| Market Invaders | Recognise initiative and distinguish it from plausible alternatives | Select the extra step, leave routine work alone and explain a close call. |
+| Counter Rush | Construct an independent explanation | Explain a new situation, action and consequence without tiles, a model or answer options. |
+| Archon | Evaluate, justify and defend decisions | Compare two plausible actions, cite evidence, defend the choice and respond to a challenge. |
+| Avatar Studio | Experience the personal benefits of increased autonomy and recognition | Identify what earned recognition and exercise the new choice. Check that students can explain the connection. |
+
+The five behaviours are being proactive, identifying ways to improve current work practices, vocalising your opinions, helping fellow workers and seeking more responsibilities. The three benefits are increased empowerment and recognition, increased efficiency and creating work opportunities. A single behaviour can lead to several benefits. Ask what actually changed before assigning a benefit.
+
+### Review sequence
+Work through one experience at a time. Begin with Wok Stack, then Concentration, Dinner Rush, Market Invaders and Counter Rush. Keep Juniper, Archon and Avatar Studio as reference points and verify their handoffs throughout. Students keep their choice of entry and can stop after a completed experience.
+
+For each review, record the current mechanic, the easiest way to win without understanding, the proposed change and an independent check in a fresh context. Apply D01–D05, A01–A14 and E01–E05. Compare the result with the baseline before deciding to retain, redesign, replace or retire a mechanic. Preserve earned progress. Separate technical checks, observed student motivation and evidence of learning.
+
+### First review · Wok Stack
+All four modes awarded a practice stamp to a player choosing the first enabled pan. In Benefits the player missed every first attempt. Gold stayed unearned. Keep the stamp as evidence of participation. Compare grouping outcomes across workplaces with asking a worker for evidence. Ask students to explain why the same change can give a worker more say, save the team time and create an opportunity, without implying that promotion is guaranteed. Check unaided transfer at the bike workshop. The comparison is local and the replacement decision remains open.
+
+### Wok Stack · observation sheet
+
+Use the local two-version Wok Stack comparison. Offer A first to some students and B first to others. Compare first attempts separately because both versions reuse examples. Keep existing rewards unchanged. Do not collect names or record student audio.
+
+| Check | Observation to record |
+| --- | --- |
+| E01 Start | What did the student notice first? Record any help needed to start. |
+| E02 Continue | After a mismatch, did they use evidence, guess, ask for help or stop? |
+| E03 Finish | Before any reward cue, ask who benefited and how. Record the specific detail they used. |
+| E04 Improve | Give the bike workshop case without options. Next lesson use a different occupation. Note independent, prompted or absent reasoning. |
+| E05 Choose | Offer another case, another game or an exit with progress safe. Record the choice and reason. A satisfied finish counts. |
+
+Delayed prompt to read aloud without answer options
+
+> At a theatre, Ash suggests separating prepaid tickets from new sales. The manager credits Ash and lets them organise the desk. Staff handle the same audience in eight fewer minutes. Ash is invited to interview for a paid shift leader role. What did Ash do? What changed for Ash and the team? Which details support each claim?
+
+Teacher check after the response. Ash identified an improvement. Credit and control show empowerment and recognition. Time saved shows efficiency. An interview is a work opportunity. It does not establish that Ash was promoted. Accept equivalent reasoning in the student’s own words. Check the reverse case by dropping the interview sentence and asking what can still be claimed.
+
+Compare A, B and existing practice on correct independent links, unsupported claims, help used and chosen next steps. If a student can complete a version by position or repeated tapping, record that weakness. Keep participation and demonstrated understanding separate. A design decision needs observed evidence. Do not convert these prompts into a graded test.
+
+## Initiative alignment baseline · 17 and 23 December 2026
+Historical review of the earlier release. Read the current status above before relying on these observations.
+Engagement review · 23 December 2026 · A08 and E01–E05
+Source review of game 34c6ab2e0b5932a6ffc0e2a0752563a85fffedcd. Each row describes a design opportunity and a risk to test. All 35 student experience checks remain untested with learners. Proposed changes below are for trial only.
+- Juniper’s Kitchen | E01 Start — A customer with a ready notification needs help. The player can make a promise and follow through with Mara.
+- E02 Continue | Changing a sign, pickup point or Sam’s job changes three outcomes. The effect on packing is easy to overlook.
+- E03 Finish | Full practice pay is available with any badge count. A resolved customer problem gives the shift a human ending.
+- E04 Improve | The default plan produces 0/4 successful pickups, 2/2 walk-ups and 6/6 packed bags. Greeting alone gives 4/4, 2/2 and 4/6. An approach-path pickup sign with Sam packing gives 4/4, 2/2 and 6/6.
+- E05 Progression | Shift 2 offers trusted crew duties and Shift 3 offers supervision. The existing completion menu places review and extra practice before the next challenge. After supervision the options can still present Shift 3 like a new task. Make the final ending unmistakable and label repeats as optional.
+- Juniper’s ending · proposed | Show the result of the actual decision first. For a successful approach sign, let a phone customer peel away before the queue and show Sam packing the last bag. Mara can say “They found pickup on their own. Sam got all six bags packed.” If Sam greeted and only four bags were packed, show two waiting and acknowledge both effects. For tables alone, thank the player for readying three tables. Keep pay and the crew pass intact in every earned ending.
+- Progression · proposed | Offer the next available duty alongside Finish here. After supervision, close with a crew acknowledgement and offer Make a difference for transfer to a real setting. Keep Notes, badges, replay and the band available as optional extras. Keep the required teaching sequence accessible and distinguish completing the shift from demonstrating the curriculum independently.
+- Green criteria · test with students | E01 Notice a need before being told the answer. E02 Follow a choice through to its visible impact. E03 Explain who benefited or what remains without opening the rewards panel. E04 Propose one better move or predict the effect of a changed constraint. E05 Identify that the shift is complete and choose to stop or move on without fearing a lost reward. Check tables only, partial success, full success, improved retry and final supervision. Record observed evidence separately for each criterion.
+
+- Concentration | E01 Start — An unfinished set and a rival chef invite the first pair.
+- E02 Continue | Remembering an exposed card gives a reason to watch the rival’s turn. A player can still win by location alone.
+- E03 Finish | Three pairs win the round. The separate phrase challenge gives a second kind of success.
+- E04 Improve | Fresh examples for missed pairs and first-try phrase recall expose the difference between remembering a position and knowing the words.
+- E05 Return | Rematches and a daily option support rivalry. A repeat board can reward familiarity.
+- Next test | Offer a rematch using examples for the same terms in new positions. Check whether the player can recall a phrase and give a fitting example after the cards disappear.
+
+- Wok Stack | E01 Start — A waiting customer turns a category choice into serving someone.
+- E02 Continue | Five orders, visible tips and correction keep each attempt short. Repeated answer choices can cue recognition.
+- E03 Finish | A completed service and receipt distinguish first tries from supported answers.
+- E04 Improve | Fresh retries and Beyond the market shift the emphasis towards applying the idea in another workplace.
+- E05 Return | Personal records and five clean transfer answers give a target. A perfect record can exhaust that target.
+- Next test | Let players choose one troublesome distinction for their next order. Ask for the term before showing lanes, then allow help. Check an unfamiliar example without lane cues.
+
+- Dinner Rush | E01 Start — The rival kitchen gives familiar orders immediate stakes.
+- E02 Continue | Streaks, critics and the rival score sustain tension. Reading speed can dominate the decision even with pause and practice available.
+- E03 Finish | Finishing with a bowl earns the stamp. Beating the rival earns a separate distinction.
+- E04 Improve | The recap separates clean, assisted and missed orders. Seeing the correct answer may leave the original misconception intact.
+- E05 Return | A comeback or rematch is attractive to a close loser. Repeated heavy losses may discourage another attempt.
+- Next test | Offer one untimed variation of a missed order before a rematch. Compare first-try accuracy at the same pace and see whether a player who lost chooses to retry.
+
+- Market Invaders · Defend the Quay | E01 Start — Defending the quay and awakening a dragon give restraint a visible purpose.
+- E02 Continue | Waves invite rapid responses. Leaving routine decoys untouched also earns recognition.
+- E03 Finish | The dragon finale resolves the threat. The clean-decoy goal recognises judgement beyond simply winning.
+- E04 Improve | Recognition practice and routine retries can reveal over-selection. A player might also ignore a decoy by chance.
+- E05 Return | Ranks and a flawless defence invite return, though a new colour alone asks little of an experienced player.
+- Next test | Replay one deliberately ignored task alongside a near-identical proactive action. Ask what changed about who gave the instruction. Check a new pair without moving targets.
+
+- Counter Rush | E01 Start — An unfinished ticket invites the player to complete a chain of cause and effect.
+- E02 Continue | Three tile builds lead to private writing. The move from selecting to writing is the point most likely to interrupt play.
+- E03 Finish | Four completed tickets close the shift. The final self-check depends on the learner’s judgement.
+- E04 Improve | Undo, targeted feedback and a fresh answer without a model support independence. A self-report cannot confirm the causal link.
+- E05 Return | A clean self-check contributes to Passport progress. Once collected, the same sequence has less to offer.
+- Next test | Offer a new customer whose problem changes the outcome of the same action. Ask the player to explain why in their own words. Check the link again on paper next lesson.
+
+- Careers Archon | E01 Start — A territory contest gives a reason to defend an answer. Solo Critic offers immediate entry without a group.
+- E02 Continue | Duels, verdicts and territory effects make decisions consequential. Waiting for a turn may leave observers disengaged.
+- E03 Finish | A match result or three solo verdicts complete the goal. A visible restaurant upgrade reflects control of territory.
+- E04 Improve | Adjudicator reasons make comparison possible. Selecting a supplied solo verdict is easier than defending one independently.
+- E05 Return | Switching roles, improving a verdict or staging a comeback gives a different reason to return.
+- Next test | Keep the accepted board and duel rules. Have observers privately choose the decisive evidence before the verdict, then swap roles. Check whether a losing player can improve a justification in a new case.
+
+- Shared Passport | Each mode offers a stamp and a further challenge. After all six stamps, hide reward prompts in a comparison session and offer a genuine choice to stop. Ask which problem, person or skill would bring players back. Keep every earned item. A voluntary exit after a satisfying finish counts as a valid outcome.
+- Evidence and limits | Reviewed playable-3d/night-market.js and night-market-agency.js, noodle-arcade/games.mjs, passport.js and defend-the-quay/game.js, plus modules/archon-careers/hosted/index.html. Ran the queue evaluator across all 48 plans. Ten met its effectiveness rule. Full browser playthroughs, multiplayer, accessibility and classroom transfer remain open.
+- Next review | Game designer checks the transitions above. Teacher offers a choice of replay, another mode or leaving, records one reason in the student’s words and checks one unaided new workplace case next lesson. For each E item record mode, version, observation, judgement and next change. Keep the earlier baseline below for comparison.
+
+### Working decision · 23 December 2026
+The 23 December design discussion informed the shared framework. The original project evidence and recovery instructions remain in the release log.
+
+Apply E01–E05 alongside D01–D05 and A01–A14. Preserve modelling, social cognitive theory, self-efficacy and delayed unaided transfer. Use urgency and scarcity only for credible workplace constraints. A student can finish without loss or anxiety. Keep one visible consequence attached to the decision that caused it.
+
+- Juniper · Retain and improve closure. Compare a table-only finish, mixed result, corrected setup and supervisor success. The next duty is optional. Ask who benefited before discussing cosmetics. Use real experiences only in Portfolio.
+- Concentration · Retain for five behaviours. If location memory alone wins, check a new example after the board disappears before inferring recall.
+- Wok Stack · Redesign candidate. The current Guided stamp is achievable without benefits. Investigate benefit evidence first. Keep existing stamps. No replacement approved.
+- Dinner Rush · Retain provisionally for fluent discrimination. Compare with an untimed unfamiliar case. Fold into Wok or retire if speed merely measures reading.
+- Market Invaders / Defend the Quay · Retain only if deliberate restraint against plausible routine tasks improves discrimination. Replace the targeting mechanic if motor skill dominates.
+- Counter Rush · Retain construction if removing the tiles still permits an independent explanation. Retire the repeated selection step if it duplicates Wok.
+- Archon · Retain the current board, camera and adjudication. Check individual reasoning by having observers identify decisive evidence before hearing the verdict.
+- Avatar Studio · Retain earned autonomy and recognition. Ask what the player did to earn a choice. Customisation alone cannot establish learning.
+
+### Wok Stack · comparative trial design, no change to play
+Use one shift with three real consequences and then change industries. Hold vocabulary, reading load and rewards constant. The current three-lane quiz is the baseline. Limited-space sorting rewards sequencing and may be solved by colour. Hidden pairing rewards position. Interpreting an ambiguous request builds perspective but risks testing reading. Grouping by evidence best targets classification, provided players cannot sort by occupation or keywords. Compare the two strongest options before choosing.
+
+- A · Give players three mixed tickets per workplace. Rebuild the evidence for recognition, efficiency and work opportunities across workplaces. Keep the workplace art identical across outcomes. Let players move any ticket before serving. Show the consequence of each completed group and invite revision where evidence conflicts.
+- B · A new worker says “They thanked me. Does that mean I got promoted?” Choose which evidence to ask for, then show the worker what changed. Credit the distinction between recognition and a new opportunity. Acknowledge genuinely overlapping outcomes rather than guessing one intended answer.
+- E01 · Observe whether an unfinished order or a worker’s question elicits an independent start. E02 · Watch whether feedback prompts a reasoned correction. E03 · Ask which person benefited and how before points appear. E04 · Use an unfamiliar library, workshop or clinic without cues and compare explanations. E05 · With rewards already earned, offer another case, a different activity or a safe exit. Record the voluntary choice and reason separately from performance.
+- Decision · Alternate A/B order. Record anonymous examples of the evidence used, help needed and misclassifications. Prefer the version that supports independent explanations on a delayed new case and voluntary engagement. If neither improves on the baseline, keep the useful benefits practice and remove duplication from the proposal. No claim of student validation.
 
 ## Initiative alignment baseline · 17 December 2026
 Preliminary retrospective, not a sign-off. Reviewed the Blueprint and selected repository source at game revision 00451120b4a5b0dc2ca7e4a464dc33327ca7974e (16 December: proactive customer checks and routes to remaining badges), together with Tania's playtest feedback and original game criteria. No end-to-end run, student data or classroom trial was performed for this review. Keep previous delivery tasks open.
@@ -61,45 +173,16 @@ Add a small locked Teacher instructions button beside the four Market choices. I
 - Alternatives from the original lesson discussion | Move a tennis ball five metres without touching it directly. Or try The Great Rescue, retrieving five objects from a marked zone without entering it. Introduce a fragile item partway through. These are options, not extra compulsory activities.
 - Reflect before the reveal | What did you notice? What did someone do without being asked? Whose contribution was easy to miss? What changed for someone else? What did you do when the plan failed? Allow individual thinking time before discussion.
 - Reveal and replay | Connect specific evidence to the five ways and three benefits. Distinguish helping without prompting from following directions. Invite another attempt with a changed constraint, then move into Juniper’s Kitchen. Practise language in Arcade and Notes. The real school challenge can support a Portfolio reflection if the student describes their own action.
-- Teacher pack for every topic | Prepare a private run sheet, neutral learner brief, setup and alternatives, observation cues, reflective prompts, reveal slide with glossary links, replay variation, digital handoff and independent check. Provide explicit instruction first whenever safety or prerequisite knowledge requires it.
+- Teacher pack | Use the module template for the staff run sheet, alternatives and evidence plan.
 
 ## EST Prep · VTCS and the student glossary
-Use the existing GTCEM Question Decoder across the course. Workplace and career development are two possible contexts. Never limit the context picker to a fixed pair, assume every question needs a scenario or force a glossary word into every answer.
-- V · Verb | What thinking is required? Check the command-word guide. Preserve multiple verbs, exclusions, quantities and any request for an example.
-- T · Topic | What course concept is being examined? Link the relevant syllabus item and the student glossary definition. A term can be the topic in one question and the context in another.
-- C · Context | Who is involved? What situation, goal, time frame, industry, perspective or condition matters? What evidence must be used? Highlight the exact words in the question or stimulus. Read the relevant student glossary entries before deciding how the answer must change. Allow several cues or no extra context.
-- S · Structure | Plan the required number of distinct points, links, examples and judgements. Match the response to this task and its marking key. A sentence scaffold is support, never a universal marks formula.
-- Student glossary | Reuse EST Prep’s 30-term bank and its plain-language checks. Include career adaptability, professional risk, work environment, skills shortage, diversity, lifelong learning and other relevant terms. Keep the command-word glossary separate. Ask students to put a term into their own words, then use it in a different question.
-- SCSA sample 1 · Q1 and Q2 | Benjamin’s proposed relocation supplies evidence for a professional-risk explanation. The initiative question shifts from the concept to two ways at work, then discussion of one workplace benefit. Teach students to recognise when the task changes even though the topic stays the same.
-- SCSA sample 2 · Q1 and Q2 | Axel’s injury changes how he might plan a career. Levi’s changed household costs and temporary rent pressure matter when explaining a financial strategy. Generic definitions alone miss the person’s circumstances.
-- SCSA sample 2 · Q3 and Q4 | Amelia’s career goal directs how to use occupation information. The megatrend task excludes one example in one part and makes it central to the next. Re-read the constraints for each part.
-- 2021 Career and Enterprise EST · Q2(c), Q3(b) and Q4(b) | A graph must inform advice for a Year 12 student over a five-year horizon. In another question, both strategies must fit the unexpected event the student described in part (a). In a third, explain the benefit to employees specifically. Look for evidence, time horizon, earlier answers and whose perspective matters.
-- 2022 Career and Enterprise EST · Q1 and Q5(b) | The industry choice attracts zero marks yet both employability strategies must suit it. Later, each selected career competency needs its own example of how someone could track progress. Build linked prompts that retain the learner’s first choice through each follow-up.
-- Design rule for linked tasks | Carry the selected scenario or earlier answer into the next prompt. Ask whether each reason and example fits that choice. Give feedback on a correct concept applied to the wrong person or situation. Allow a valid alternative evidenced by the student. Flag open explanations for human judgement when the system cannot verify them.
-- Older comparison | The 2016 Career and Enterprise sample Q2 changes the chosen job between parts and distinguishes skills from attributes. Use it for question design only. The current course and marking key govern content.
-- Original practice pair | A new employee volunteers to learn unfamiliar ordering software. Explain how this supports career adaptability. Now explain how it could help a team facing a skills shortage. In the first answer link learning to adjusting to change. In the second explain how training another team member helps cover a gap.
-- Acceptance test | Keep the verb and topic constant and swap the context. If an unchanged generic answer earns full credit on both, check the item and rubric. Include a context-free control. Have students explain which words changed their answer and why.
-The 2021 and 2022 examples come from earlier Career and Enterprise ESTs. The CEMGT and 2016 examples are SCSA samples. Use older tasks for question structure, never as predictions of current assessed content. Practice variations are teacher-authored. Check the current selected content and marking guidance before assessment preparation.
+[Use the course method and original assessment examples](module-template.html#vtcs). Ask students to explain the impact of one action in two different workplaces. Require evidence specific to each setting.
 
 ## Progress tracker · one curriculum map, two views
-Use My Life → My Progress for the student map and extend the existing teacher dashboard with the same item IDs. Keep My Work, the real-life Portfolio and development checks distinct. Show the map after the experience and reflection. For a returning learner, make it available from each entry without interrupting play. Show a small inline update and a persistent tick or symbol. Each curriculum point has its own history, and learners can open it to see what they did and what to try next.
-- Student view | Begin with readable grey outlines. Add a labelled symbol and colour for a meaningful attempt. Deepen the colour for an independent correct response. Add a bold outline and a transfer symbol when the learner connects it correctly in a fresh context. Never rely on colour alone. Reveal what a status means on tap, focus or click.
-- Nine separate rows | Use one stable ID for the concept, one for each of the five ways and one for each of the three benefits. Tag each opportunity with the exact item it checks. Completing a game never fills every row. A single example may address multiple points only when the evidence supports each one.
-- Evidence | Opening a page records access only. Count an actual attempt as practice. Distinguish recognition, unaided recall, explanation, simulation and transfer. Store support used, corrections and first attempts separately. A hint or corrected retry cannot count as independent. A fresh context needs a new task and an accurate link, not a repeated click. Keep teacher verification separate.
-- Hints | Offer one optional next move based on the gap. “Have you tried explaining who benefits?” “Can you recall this without the cards?” “What would change for a new employee?” Link to the exact activity. Fade scaffolds and allow a skip. Never reveal the solution before the first experience.
-- Teacher view | Mirror the same item IDs, colours, labels and evidence rules. Show class coverage and individual detail for authorised teachers. Filter by item, VTCS context, activity and level of support. Separate no opportunity, unattempted, assisted, independent and transfer. A missing record is unknown, never a zero. Offer a next teaching action.
-- Engagement panel | Separate opportunities offered, active participation, repeat visits, meaningful attempts, completion and optional active time from evidence of understanding. Ignore idle time, menu visits and duplicate reward events. Treat patterns as prompts for a conversation. A slow reader or quiet contributor can still demonstrate strong understanding.
-- Privacy and storage | Pilot with session-only state and fictional teacher examples. Use no background device saves or named reporting in the pilot. Once IT approves the infrastructure, define classroom access, retention and deletion before synchronising. Share only the minimum authorised event data. Never infer mastery from points, time, PDF exports or self-reports.
-- Event contract | Use a unique event ID, syllabus version, item ID, activity and task ID, verb, context tags, response mode, support, result and evidence source. Keep raw reflections outside analytics. Count each event once. Protect the best supported evidence while showing recent difficulty separately. Map changed syllabus IDs explicitly.
+[Shared tracker rules](module-template.html#tracker) apply to the five behaviours and three benefits. Keep the Passport and practice review apart from the teacher’s judgement of an independent explanation.
 
-## Reusable release template · every curriculum point
-- 0 · Alignment gate | Answer D01–D05 and map A01–A14 in the Review evidence record before design; repeat on changed implementation and before claiming delivery complete.
-- 1 · Map | Record the syllabus version, item ID, wording, student glossary links, command verbs, possible contexts, misconceptions, assessment evidence and reviewed sources.
-- 2 · Experience | Write the teacher-only guide and neutral brief. Identify a genuine opportunity, an ordinary competent response and a recovery route. Plan observation, reflection, the curriculum reveal and a second attempt.
-- 3 · Practise | Define the distinct job of each relevant entry. Provide a worked model, a retrieval drill and a fresh application. Reuse existing games where they fit. Do not commission a game solely to fill a slot.
-- 4 · Check | Include a VTCS example, a changed context, an independent question, an answer guide and a misconception-specific hint. Specify what cannot be inferred from clicks or completion.
-- 5 · Track | Bind each activity to evidence events and next-step links. Test student and teacher views using the same fixtures. Document which outcomes need teacher judgement and how to support absent learners.
-- 6 · Release | Complete the alignment record with test results and unresolved items; check safe access, privacy, keyboard and touch, contrast, reduced motion, session clearing and teacher permissions. Test enjoyment and independent transfer separately. Record evidence before marking delivery complete.
+## Reusable release template · use the common module brief
+[Start a new topic](module-template.html) using the shared model. Initiative supplies a worked example.
 
 ## Four ways to train, one independent performance
 - Notes · coaching | Read the student glossary, learn the concept, unpack the command verb and practise sentence structure. Model one answer, fade support, then write independently. Keep a personal revision copy.
@@ -123,7 +206,8 @@ Rotate the context while holding the action and verb steady. Then vary the workp
 
 ## Give each arcade game a distinct purpose
 - Concentration | Associate exact terms, definitions and examples. A rival remembers missed pairs. Matched cards share a colour only after success. Finish with a phrase recalled without card cues.
-- Wok Stack | Retrieve and categorise ways and benefits. Build combinations as ingredients fall, bowls fill and music grows. Fade colour prompts. Offer a competition mode after untimed practice.
+- Wok Stack | Connect actions to evidence of the three benefits. Check a new workplace without clues. Ingredient combinations and timing remain design options only.
+- Dinner Rush | Mix behaviour, outcome and evidence prompts. Give feedback on accuracy before fluency and offer an untimed comparison.
 - Defend the Quay | Distinguish initiative from routine work under manageable pressure. Reward correctly ignoring distractors as well as catching valid targets. Revisit misses in a fresh wave.
 - Careers Archon | Explain, justify and evaluate responses through a territory duel. Reward a critic who identifies evidence and context. A popular answer is not automatically correct. Check peer-visible text before sharing.
 - Counter Rush · construction mode implemented; learning validation pending | Build an answer from ingredients. The verb sets the recipe, the context changes the ending. Select a benefit, arrange action and cause, then supply the outcome. Fade phrase tiles to independent recall. Animate the kitchen while students think.
@@ -136,17 +220,21 @@ Counter Rush earns a place only if students can construct a better response afte
 - Endorsement | Ask a peer or critic to select the evidence that supports a judgement. A vote alone cannot validate accuracy. Offer an individual route if a peer is unavailable.
 - Replay | Give students a reason to care in five seconds, five minutes and the next visit. Offer strategy, a comeback, an optional common challenge or a result classmates can compare without sharing answers. Avoid public academic rankings, punitive streak loss and random financial rewards.
 
-## Reward at three levels and build the class world
-- Question | A responsive tap, flip or impact, a short sound, a character reaction and one useful learning cue. Show tips only where the economy permits. Make success and recovery distinct.
-- Game | Tie anticipation and victory to the game’s own identity. A growing crowd, a finished service, an awakened dragon or a transformed business should tell the player what they achieved.
-- Career Empire | Extend the existing community-tax design in V2-D04. Show gross simulated earnings, community tax, personal net pay and the contribution to the class treasury. Keep personal avatar purchases separate from class spending.
-- Existing foundation | The practice ledger example shows $20 gross, $2 fictional community tax and $18 net. This illustrates a transaction. It does not set a universal tax rate or show a live shared class balance.
-- Shared ambition | Classes compete to improve their own world from Disrepair through Growth to Flourishing. Let students decide between upgrades such as repairing the stage, lighting the bridge, installing a cinema or opening a precinct. Reveal the result visibly and unlock new activities.
-- Fair competition | Compare progress against class-size-adjusted targets. Test allowances for absences and unequal access. Give every student a way to contribute. Keep individual results private. Trial these rules before locking them in.
-- Pilot boundary | Use a clearly labelled simulated treasury during the account-free pilot. Actual pooling, comparison and spending need approved class membership, access controls and teacher oversight. Set eligible earnings, rates, costs and voting rules before rollout. Count each earning once.
+## How the five rewards appear in the Markets
+The original Question, Game and Career Empire examples follow the [shared reward rules](game-framework.html#rewards). Here is how a learner sees them.
+
+- Action | A tap, flip, impact or corrected choice gets a visible response and a short learning cue. A glowing icon acknowledges an evidenced action. Respect mute.
+- Game | A crowd grows, a service ends, a dragon wakes or a business changes. Stamps, recipes, rivalry, a personal best, a comeback and grey-to-colour progress communicate practice.
+- Module | Completing a shift can open Trusted Crew and then Rush Supervisor. Preserve a satisfying stop and a real-world transfer route. A crew pass and practice certificate recognise participation.
+- Personal | The worked shift shows $20 gross, $2 community tax and $18 net. The student can keep the pay and try earned hairstyles, outfits, colours and frames. A Home Base print and purchases belong to personal progress.
+- Shared world | Tax illustrates a contribution. A repaired stage, lit bridge, cinema or precinct is a possible class investment. Class-size adjustments, absences and competition rules need approval. A simulated treasury does not establish live pooled funding.
+
 Use the market’s established Perth waterfront art, distinct stall identities, music and expressive characters. Make the next move clear, keep the play area visible and test keyboard, touch, mute, reduced motion and school laptop performance.
 
 ## Delivery checklist
+- [x] V2-D24 · Eight learning purposes approved and recorded. Each experience still requires its own evidence.
+- [ ] Dinner Rush · Compare mixed orders with untimed accuracy. Check that speed does not reward guessing.
+- [ ] Avatar Studio · Check who earned each choice, whether the student recognises the benefit and whether a saved change reaches the playable character.
 These are development checks. A working link confirms availability only. Classroom evidence is still required for learning claims.
 - [x] 1 · Record the design principles | Four entry purposes, the discovery sequence, contextual training, five game roles and the existing class economy are documented in Phase 01.
 - [x] 1a · Specify a repeatable topic template | The teacher launch, student glossary, VTCS checks and mirrored tracking rules are documented. The tracker preview uses fictional evidence.
@@ -157,10 +245,11 @@ These are development checks. A working link confirms availability only. Classro
 - [ ] 2 · Build the shared feedback and reward system | Demonstrate question, game and world feedback in one playable round. Verify correct, missed, recovered and replayed responses, privacy, sound, motion and single-count rewards.
 - [ ] 3 · Validate Counter Rush redesign · construction mode implemented | Test a visual concept and playable order with two contexts. Compare a fresh unaided explanation with the old multiple-choice exercise.
 - [ ] 4a · Review Concentration · available | Check that students can supply a missing phrase after the cards disappear.
-- [ ] 4b · Review Wok Stack · available | Test benefit categorisation without colour cues or a timer.
+- [ ] 4b · Review Wok Stack · available | Compare grouping and interviewing against the first-enabled-pan baseline. Test a new workplace without clues or a timer.
 - [ ] 4c · Review Defend the Quay · available | Verify that selective restraint beats indiscriminate tapping.
 - [ ] 4d · Review Careers Archon · available | Check that critics judge reasons and context, and verify moderation before peer display.
 - [ ] 5 · Review Juniper’s Kitchen · shift available | Play through competent-only work, unprompted action, a permission boundary, missed opportunity and recovery. Verify wages and the debrief for each. The current ending suggests a simulated Portfolio entry. Keep the shift in practice notes and invite a real-life example instead.
-- [ ] 5a · Complete the Initiative alignment audit | Use D01–D05 and A01–A14. Run every Juniper branch, check all five stem labels and earned recognition, accessibility/return/retry/pay, notes/arcade/portfolio mapping and the new-context learning checks. Record evidence and untested items by exact game revision, not by checklist count.
+- [ ] 5a · Complete the Initiative alignment audit | Use D01–D05, A01–A14 and E01–E05. Run every Juniper branch, check all five stem labels and earned recognition, accessibility/return/retry/pay, notes/arcade/portfolio mapping and the new-context learning checks. Record evidence and untested items by exact game revision, not by checklist count.
+- [ ] 5b · Test engagement and endings | Run E01–E05 separately for Juniper’s Kitchen and each of the six Passport modes. Record both successful and unsuccessful attempts. Check closure for finite shifts and voluntary return for repeatable practice.
 - [ ] 6 · Refine Notes and Portfolio | Check guest storage and clearing across Arcade and Notes, including persistent arcade scores. Test VTCS, glossary support, changes of person, constraint, stimulus and context, independent writing and real-life-only Portfolio evidence.
 - [ ] 7 · Playtest enjoyment and learning | Observe unprompted replay, confusion and guessing. Compare independent explanations before, immediately after and later in an unfamiliar setting. Separate engagement from learning outcomes.

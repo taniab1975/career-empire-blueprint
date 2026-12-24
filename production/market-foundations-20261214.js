@@ -20,7 +20,7 @@
    out.replaceChildren();
    make('p',out,'Student · '+evidence[i]);
    const grid=make('div',out,'','mp-points');
-   labels.forEach((s,j)=>{let n=j===7?i:j===1?2:j===4?1:0;
+   labels.forEach((s,j)=>{const n=j===7?i:j===1?2:j===4?1:0;
     const cell=make('div',grid,'','mp-step level'+n);
     make('b',cell,s);make('span',cell,stages[n]);
    });
@@ -85,8 +85,9 @@
     const jump=({'Teacher instructions':'teacher','EST Prep':'vtcs','Progress tracker':'tracker','Reusable release template':'template','Delivery checklist':'checklist'})[heading.split(' · ')[0]];
     if(jump){
      const a=make('a',plan.querySelector('.mp-nav'),({teacher:'Teacher launch',vtcs:'EST · VTCS',tracker:'Tracker demo',template:'Topic template',checklist:'Checklist'})[jump]);
-     a.href='?view=blueprint&topic=year&marketPlan='+jump+'#year';
-     a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();section.open=true;section.scrollIntoView({block:'start'});summary.focus({preventScroll:true})};
+     const shared={template:'module-template.html',tracker:'module-template.html#tracker',vtcs:'module-template.html#vtcs'}[jump];
+     a.href=shared?'./production/'+shared:'?view=blueprint&topic=year&marketPlan='+jump+'#year';
+     a.onclick=e=>{if(shared||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();section.open=true;section.scrollIntoView({block:'start'});summary.focus({preventScroll:true})};
      if(link===jump)target=section;
     }
     if(jump==='tracker')example(section,make);
@@ -99,7 +100,19 @@
     let next=true;
     for(const line of lines){
      if(!line.trim())continue;
-     if(!line.startsWith('- ')){make('p',section,line);continue}
+     if(line.startsWith('|')){
+      if(line===lines.find(l=>l.startsWith('|')))make('a',section,'Read the table in Initiative Markets').href='./production/markets-design.html'+(heading.startsWith('V2-D24')?'#purpose-map':'');
+      continue;
+     }
+     if(!line.startsWith('- ')){
+      const para=make('p',section,'');
+      for(const part of line.split(/(\[[^\]]+\]\([^)]+\))/)){
+       const linkPart=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+       if(linkPart&&/^(https:\/\/|[a-z0-9-]+\.html)/.test(linkPart[2]))make('a',para,linkPart[1]).href=linkPart[2].startsWith('https:')?linkPart[2]:'./production/'+linkPart[2];
+       else para.append(document.createTextNode(part.replaceAll('**','')));
+      }
+      continue;
+     }
      const tick=line.startsWith('- [x]'),open=line.startsWith('- [ ]');
      const [name,detail]=line.slice(tick||open?6:2).split(' | ');
      const row=make('p',section,'','mp-row'+(tick?' mp-done':open&&next?' mp-next':''));
@@ -109,15 +122,15 @@
     }
     if(tasks.length){
      make('p',section,'Design and delivery are checked separately. Update the shared record after each check has evidence. Public readers can view progress.');
-     const edit=make('a',section,'Update checklist on GitHub');
-     edit.href='https://github.com/taniab1975/career-empire-blueprint/edit/main/production/markets-design.md';
+     const edit=make('a',section,'View Initiative design and evidence');
+     edit.href='./production/markets-design.html';
      const view=make('a',plan.querySelector('.mp-links'),'Development checklist');
      view.href='?view=blueprint&topic=year&marketPlan=checklist#year';
      if(link==='checklist')target=section;
     }
    }
    if(target){target.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:'start'}))}
-  });
+  }).catch(()=>{body.textContent='The plan could not load. Open Initiative Markets in the master framework.'});
  }
  function mount(){
   const phase = document.querySelector('#year #phase-1');
