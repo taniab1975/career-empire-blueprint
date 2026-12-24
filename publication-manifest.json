@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-24T06:15:25.142Z",
+  "generatedAt": "2026-12-24T06:18:12.784Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "08434e8ffd858a54cd7442edaf7ccf7e3514eb634f3931eaac7f1f5b3bb40a5c",
+  "recordSha256": "26778970885d32abb89e1794cf02a4b481e43502daa7685efdf8d85a1c741309",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "08434e8ffd858a54cd7442edaf7ccf7e3514eb634f3931eaac7f1f5b3bb40a5c"
+      "sha256": "26778970885d32abb89e1794cf02a4b481e43502daa7685efdf8d85a1c741309"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -3939,13 +3939,13 @@
   },
   "framework198": {
     "date": "2026-12-24",
-    "status": "ready-for-publication",
+    "status": "complete",
     "changeId": "CE-CHANGE-20261224-198",
     "decisions": [
       "V2-D24",
       "V2-D25"
     ],
-    "base": "9d9d366e0b7bfbbad79c994c9be70d9c2d501fbc",
+    "base": "87bb01ea9b6d54ca62367c5edfb15c81c0fd1157",
     "scope": "Public reader and master plan only. Festival 197 retained.",
     "entry": "production/game-framework.html#checklist",
     "template": "production/module-template.html",
