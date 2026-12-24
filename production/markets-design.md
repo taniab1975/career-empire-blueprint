@@ -25,21 +25,125 @@ Apply the [four environments](game-framework.html#environments) to the concept, 
 
 The first task is to prepare three tables. Observe what the student notices without prompting. After the shift, ask who benefited and why. Teach the precise terms, then change the workplace. Use a real example in Portfolio only when it was actually experienced.
 
+## V2-D26 · Confirmed Initiative Arcade design · 24 December 2026
+
+Remember → Recognise → Connect → Defend. Students may enter anywhere. Use short, repeatable drills across the concept, all five behaviours and all three benefits. Practise accuracy before fluency in every game. Keep Juniper’s Kitchen for experiential learning, Notes for coaching, Portfolio for real STAR evidence and Avatar Studio for earned autonomy.
+
+| Game | Student question | Evidence of improvement |
+| --- | --- | --- |
+| 1 · Remember · Concentration | Can I remember it? | Reproduce terms without cards after separate five-behaviour, three-benefit and example rounds. Include the concept of initiative. |
+| 2 · Recognise · Wok Catch | Can I spot it? | Detect initiative, reject plausible routine actions and distinguish similar behaviours or benefits in unfamiliar examples. Count misses and false alarms separately. |
+| 3 · Connect · mechanic open | Can I explain why? | Link action, change and benefit for a specific person or workplace. Reverse the question and explain a fresh outcome without supplied phrases. |
+| 4 · Defend · Careers Archon | Can I prove it? | Evaluate competing claims and justify a judgement using evidence and context. |
+
+Give immediate feedback, revisit mistakes in new examples and finish with what improved and what to practise next. Reward independent accuracy and recovery. Keep an untimed route. This decision reorganises the six arcade roles in V2-D24. Existing titles, stamps, assets and saves remain available. Any migration needs a separate decision.
+
+### Game 2 · Wok Catch · confirmed under V2-D27
+
+Tania selected free movement and requested a continuous progression stage. Wok Catch is confirmed as the recognition game in V2-D26. The local Rewards Edition is the design reference. Concentration reconstructs phrases. Wok Catch asks the player to recognise matching terms or examples and reject plausible alternatives. Keep extended workplace decisions in Juniper.
+
+Use a mouse, touch or four arrows to intercept food with the wok rim. Each phrase carries a dumpling, prawn, mushroom, broccoli or egg. Randomise ingredients independently of the answer. Toss successful catches into the wok. Show the misconception after a wrong catch. Avoid awarding accuracy simply for moving or parking the wok.
+
+- 1 · Five behaviours | Five pairs distinguish initiative from routine duties.
+- 2 · Three benefits | Three pairs distinguish a benefit from a behaviour.
+- 3 · Spot the example | Eight changing targets cover all five behaviours and all three benefits. Choose evidence for the named target.
+- 4 · Festival rush | Optional continuous challenge. Begin with two phrases, increase to three after two good catches and reserve four for Rush on larger screens. Distinguish ten initiative actions from eight distractors. No credit for expired phrases. Report false catches separately.
+
+### Wok Catch · rewards and evidence
+
+- Action | Start each round and replay with an empty wok. Each correct catch adds that ingredient to the wok. On success, heat the wok, toss exactly what the player caught and serve it to the guest. Allow immediate reward collection and skip the animation for reduced motion. Build streaks with consecutive correct catches. A live dish badge, catch count and next goal replace the progress dots. Keep Untimed and reduced motion available.
+- Game | Grey for unplayed, bronze for an attempt, silver for clearing and gold for a perfect dish. Keep earned tiers. Serve the finished dish before showing rewards. Track personal bests by pace.
+- Module | Award the local core stamp for three silver or better dishes. Festival rush is optional. Keep existing Passport stamps and saves. Check legacy mapping before release.
+- Personal | Earn and equip wok finishes and trails. Show the chosen finish during play and service. No automatic grant to the live wardrobe or wallet.
+- Shared world | The illustrated stall improves with each new clear. The tip ledger is a local simulation. No approved rate, tax change or persistent class transaction.
+
+Visual register · Reuse the Elizabeth Quay backdrop and original Night Markets cast models. Che, Hannah, Cerys and Mara appear at service. Use Blender-rendered portraits, dumpling, prawn, mushroom, broccoli, egg and all six wok finishes. Archive the noodle layer. Only caught food appears in the pan. Frame both stalls at narrow widths. Keep the earlier trials as evidence.
+
+The current thresholds are trial settings. Compare recognition with and without movement. Check voluntary replay and immediate and delayed explanation in a fresh workplace. No badge certifies mastery.
+
+Tania approved the complete Wok Catch Rewards Edition design under V2-D27, including the empty wok, collected ingredients and cooking handoff. Reference SHA-256 56606417d468683442225b8ee2ed1b46af0105aa8f417ae174a14f74caae762e. Publication was requested separately after design approval.
+
+### Game 3 · Connect · combination and causal reasoning review
+
+Brief only under V2-D26 and V2-D27. The leading question is whether recombining evidence lets a student explain why an outcome changes. No theme, mechanic, assets, build or reward policy selected. Review against the [master checklist](game-framework.html#checklist) and [Initiative coverage](#coverage). All rows below are partial at brief stage. Student response, accessibility and implementation remain untested. Design review owner is the Initiative team. Teacher judgement is needed for independent explanations.
+
+Compare the discovery loop in [Little Alchemy 2](https://play.google.com/store/apps/details?id=com.recloak.littlealchemy2) with the responsive recombination in [Storyteller](https://play.google.com/store/apps/details?id=com.netflix.NGP.Storyteller). Free mixing invites curiosity but exhaustive trials work. Arranging supplied phrases invites grammar shortcuts. A hybrid is worth testing if one discovery becomes a useful input for the next decision and changing one condition can break the chain. Compare against a simple spoken explanation with cards.
+
+**Thought experiment.** Sam proposes a shared stock board. Combine that board with updates at every withdrawal. The result is a reliable count. Use that result to remove a repeat count before ordering. Same accuracy in less time supports increased efficiency. Change updates to once a week while stock keeps moving. The board still exists but cannot replace today's count. Ask the player to repair that link. Keep the proposal and switch the target to increased empowerment and recognition. The team credits Sam and gives Sam authority over the process. A new paid inventory role would support a work opportunity. Neither follows automatically from faster counting. These are example facts, never a fixed recipe for a behaviour.
+
+| Gate | Proposed test and failure condition |
+| --- | --- |
+| D01 | Compare instant replay with swapping a single paper card. Prefer paper if it prompts equal explanation with less friction. |
+| D02 | Predict the effect, combine, inspect what changed and repair or reverse. Rapid exhaustive pairing must not earn independent credit. |
+| D03 | Explain initiative under CEM12-U3-EB-01, vary all five behaviours under 02.d1–d5 and link evidence to benefits under 03.d1–d3. Check full terminology against the coverage table. |
+| D04 | Give an unseen workplace orally or on paper. Remove game choices and accept independently justified alternatives with access adjustments. |
+| D05 | Before practice, immediately after and next lesson, use different contexts. Score the specific action, intervening change, beneficiary and justified benefit separately. Record help and voluntary replay separately. |
+| A01 | Map each example to coverage above. Include routine work and check that a benefit is evidenced, never promised. |
+| A02 | Keep this a short drill between experience and independent use. Juniper owns live decisions, Notes provides modelling and Portfolio records real STAR evidence. |
+| A03 | Offer an optional model, fade it, then compare a confidence prediction with the fresh explanation. |
+| A04 | Allow another route, undo, help or an optional peer explanation. Check that a struggling student can recover. |
+| A05 | One short change at a time. Reverse direction, then remove prompts. Test reading load and delayed retrieval. |
+| A06 | Respect role authority and plausible alternatives. Allow insufficient evidence. Check that a student can distinguish recognition from a job offer. |
+| A07 | Try random combinations, keyword matching and position shortcuts. Reject the design if a player can clear the reasoning challenge that way. |
+| A08 | Test voluntary replay on a changed goal and compare it with simple sequencing. No compulsory timer. |
+| A09 | Show the actual changed link immediately. A stale count should still require a recount. Check that the player knows what to repair. |
+| A10 | Explore visible change, a solved challenge, Passport progress, a personal choice and a shared contribution. No values or integrations approved. Avoid rewarding repeated guesses. |
+| A11 | Test short phrases, keyboard and tap equivalents, zoom, reduced motion, easy exit and resume. Provide paper swaps and teacher prompts. |
+| A12 | Keep hints, assisted wins, independent evidence and transfer separate. No named recording or automatic grading of open explanations. |
+| A13 | Future checks only if authorised. Exercise wrong routes, alternatives, replay, hints, saves and reward duplication on school devices and phone layouts. |
+| A14 | Compare baseline and fresh explanations using D05. Teacher checks later real-world application and accepts defensible causes beyond the suggested answer. |
+| E01 | Start with a puzzle a learner wants to fix. Can they make the first move unaided? |
+| E02 | Let the discovered result become the next input. Do they predict what to try next? |
+| E03 | Reveal who benefits. Can they describe the payoff before any badge appears? |
+| E04 | Change one fact and invite a repair. Do they revise a reason or merely cycle through combinations? |
+| E05 | Offer a clean stop or a reverse puzzle with a different benefit. Observe voluntary return. |
+
+### Connect rules · design exploration only
+
+**Proposed challenge.** Achieve an outcome with two decisions, then keep it working when one fact changes. One intervention is available at a time. It can be swapped freely. Each result can be reused. Start with visible evidence, no timer, arbitrary recipe, forced typing or penalty for exploring. Keep the original action visible across both decisions.
+
+1. Predict. Sam suggests a shared stock board. Choose what will keep it useful. Updating every withdrawal and delivery keeps the count current if the opening count was accurate. Assigning someone to report weekly gives a dated snapshot. Both create a useful result.
+2. Reuse. Combine the current count with today's reorder decision to avoid recounting unchanged stock. A weekly snapshot can inform a trend report but leaves today's quantity uncertain. Show the actual consequence before naming the benefit.
+3. Repair. Someone takes supplies without logging them. Which link broke? Recount the affected bin and log the correction, or keep relying on the board and risk a shortage. A recount costs time today. It protects accuracy. Do not award efficiency unless the evidence shows time or resources saved at equivalent quality.
+4. Reverse. Keep Sam's suggestion. Aim for recognition instead. Crediting Sam at the team meeting supports recognition. Delegating control of stock checks supports empowerment. Offering a new paid role supports work opportunities. Accept multiple supported explanations and allow insufficient evidence.
+5. Transfer. With no options shown, ask how a coworker's suggestion of a shared booking calendar could reduce duplicated calls, who benefits and when the change would fail. Accept speech or writing. A human judges the reason. Keep this separate from the short game.
+
+**Paper comparison, not a learner trial.** Free mixing lets a player enumerate pairs until something lights up. Arranging a supplied sentence can be solved from grammar. Reusing a result and changing a fact makes the player reconsider whether the same result still holds. This is the leading proposal. It adds reading and can still be brute-forced. Prefer a simpler card swap if students cannot explain more independently.
+
+**Guessing tests.** Keep trial combinations reversible. Give every plausible outcome a specific consequence. Award discovery once. Give no extra reward for tapping through every combination. Ask for a prediction before showing feedback on a fresh variation. Keep first attempts separate from repairs and hints. Rotate positions, vary wording and include cases where leaving the chain alone is correct. With three equally likely choices at each of two independent steps, blind first-pass success is 1 in 9. With repeated feedback eventual completion can approach certainty. This illustration assumes one correct choice per step. Never reject a valid alternative to preserve those odds.
+
+**Decision test.** Compare free mixing, sequencing and repair with equivalent content in different orders. Watch for guessing, voluntary replay, reading friction and whether students can explain the broken link unaided. Use the same fresh explanation rubric immediately and next lesson. No theme, reward amounts or build approved.
+
+### Earlier Game 3 shortlist
+
+
+Students explain how an action changes work and why that matters for a person or workplace. Reverse the task from a stated benefit. Keep rounds short and language focused. No mechanic selected.
+
+- First test | Arrange a short causal sequence and repair a missing link. [Storyteller](https://play.google.com/store/apps/details?id=com.netflix.NGP.Storyteller) demonstrates recombining panels and seeing the resulting story. Use phrase tiles instead of repeating Juniper’s workplace experience.
+- Alternatives | [Little Alchemy 2](https://play.google.com/store/apps/details?id=com.recloak.littlealchemy2) combines elements to discover outcomes. Test for blind combinations. [Flow Free](https://play.google.com/store/apps/details?id=com.bigduckgames.flow) rewards path planning. Check whether students can bypass meaning using position or colour.
+- Independent check | Keep the action fixed, change the requested benefit and remove the word bank. Ask what changed, for whom and why. Accept other defensible links. A supplied sequence alone cannot establish independent explanation.
+
+### Earlier Game 2 research
+
+Prioritise recognising the decisive difference. Compare two versions of the same action with a single changed cue, then test a single unfamiliar case. A second option is to act on genuine targets and deliberately pass plausible distractors. Track both false alarms and missed targets. Compare unaided first moves, accuracy on new cases and voluntary replay after rewards. Vary position, character and setting. Do not let colour, speed, keywords or repeated tapping solve the drill.
+
+Mechanic references only. [Differences](https://play.google.com/store/apps/details?id=com.easybrain.find.the.difference) isolates a change. [Fruit Ninja](https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjafree) rewards restraint. [Subway Surfers](https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf) combines anticipation with movement. [Connections](https://www.nytimes.com/games/connections) uses competing meanings. [Duolingo](https://play.google.com/store/apps/details?id=com.duolingo) varies short practice tasks. Popularity does not establish classroom effectiveness. Catch or Pass was selected after this comparison.
+
 ## Current delivery and Ripple
 
-Festival 197 is the verified live baseline at game revision 236202962c1853ff872137658d9f7fb273d14ed1. The published game retains Wok Stack, Juniper, the Passport, Studio rewards, camera and immediate Archon entry. All 303 browser cases and 459 file identities passed. Learner motivation, physical phones and independent transfer remain separate evidence questions.
+Festival 197 was verified as the pre-replacement baseline at game revision 236202962c1853ff872137658d9f7fb273d14ed1. That version retained Wok Stack, Juniper, the Passport, Studio rewards, camera and immediate Archon entry. All 303 browser cases and 459 file identities passed. Learner motivation, physical phones and independent transfer remain separate evidence questions.
 
-**Wok Stack stays in the arcade.** Practise linking actions and evidence to benefits in short rounds. Compare drills with drills. Counter Rush rehearses explanation and Archon rehearses evaluation and justification. These higher-order skills still benefit from repetition.
+**Wok Catch replaces the main Wok Stack slot under [review 200](wok-catch-200.html).** Preserve old stamps and gold, Dinner Rush and the separate Beyond the market challenge. Three core silver dishes earn the stamp and three core gold dishes earn the star. See the release record for deployment status. V2-D26 assigns benefit explanations to Game 3. Practise linking actions and evidence to benefits in short rounds. Compare drills with drills. Counter Rush rehearses explanation and Archon rehearses evaluation and justification. These higher-order skills still benefit from repetition.
 
-**Ripple is an approved first prototype.** Its proposed role is a complementary Night Markets experience alongside Juniper. Rewind to compare consequences for Sam and the team. The fixed answer positions in the local trial allowed both routes to be completed without reading. Treat the diamonds as practice feedback. No relocation, replacement or release is authorised. It has been tested locally and opened in Edge. It reuses the existing Mara, Sam and two customer models, the twilight waterfront and rivalry gate art. Its original shift, bag-sorting and Sam-led variations explore the effects of one decision on others. It has no production acceptance or live replacement status. Keep the existing Wok Stack trials and earned progress.
+**Ripple is parked for comparison with Juniper.** Its proposed role is a complementary Night Markets experience alongside Juniper. Rewind to compare consequences for Sam and the team. The fixed answer positions in the local trial allowed both routes to be completed without reading. Treat the diamonds as practice feedback. No relocation, replacement or release is authorised. It has been tested locally and opened in Edge. It reuses the existing Mara, Sam and two customer models, the twilight waterfront and rivalry gate art. Its original shift, bag-sorting and Sam-led variations explore the effects of one decision on others. It has no production acceptance or live replacement status. Keep the existing Wok Stack trials and earned progress.
 
 **Local restoration.** A frustrated customer who finds collection can smile and eat once service is complete. If Sam greets arrivals and two bags are still waiting, show that trade-off. If a player sorts the bags, Sam can keep packing and acknowledge the help. Resolve unfinished orders, queues, lights and crew celebration according to the outcome actually achieved. These are noodle-bar scenes. They do not change the town preset or spend class funds.
 
 [Play the live Markets](https://emmanuel-ict-support.github.io/GTCEM-Career-Empire/playable-3d/?experience=sunday-markets) · [Studio and Passport record](initiative-upgrades-196.html) · [Archon record](archon-seat-197.html)
 
-## V2-D24 · Confirmed learning purposes · 24 December 2026
+## V2-D24 · Original learning purposes · 24 December 2026
 
-Tania approved these eight purposes for Initiative Markets. They guide the review of each experience against Year 12 Unit 3 Enterprising behaviours, CEM12-U3-EB-01 to 03. The purpose of each experience stays fixed when its mechanics change. Earlier proposals and historical reviews remain evidence of the design process.
+Tania approved these eight purposes for Initiative Markets. They guide the review of each experience against Year 12 Unit 3 Enterprising behaviours, CEM12-U3-EB-01 to 03. V2-D26 above now governs the Arcade line-up and review order. Earlier proposals and historical reviews remain evidence of the design process.
 
 | Experience | Primary learning purpose | What to look for |
 | --- | --- | --- |
@@ -55,7 +159,7 @@ Tania approved these eight purposes for Initiative Markets. They guide the revie
 The five behaviours are being proactive, identifying ways to improve current work practices, vocalising your opinions, helping fellow workers and seeking more responsibilities. The three benefits are increased empowerment and recognition, increased efficiency and creating work opportunities. A single behaviour can lead to several benefits. Ask what actually changed before assigning a benefit.
 
 ### Review sequence
-Work through one experience at a time. Begin with Wok Stack, then Concentration, Dinner Rush, Market Invaders and Counter Rush. Keep Juniper, Archon and Avatar Studio as reference points and verify their handoffs throughout. Students keep their choice of entry and can stop after a completed experience.
+Work through one experience at a time. Game 2 design is confirmed. Start the Game 3 explanation review. Prior Wok Stack and other six-game reviews below are historical comparisons. Keep Juniper, Archon and Avatar Studio as reference points and verify their handoffs throughout. Students keep their choice of entry and can stop after a completed experience.
 
 For each review, record the current mechanic, the easiest way to win without understanding, the proposed change and an independent check in a fresh context. Apply D01–D05, A01–A14 and E01–E05. Compare the result with the baseline before deciding to retain, redesign, replace or retire a mechanic. Preserve earned progress. Separate technical checks, observed student motivation and evidence of learning.
 
@@ -223,6 +327,7 @@ Same action, different question. A worker notices a bottleneck, proposes a separ
 Rotate the context while holding the action and verb steady. Then vary the workplace, fade word banks and require a fresh unaided response. These are teaching examples, not additional syllabus outcomes or official marking keys.
 
 ## Give each arcade game a distinct purpose
+These six historical assignments describe the baseline for comparison with V2-D26.
 - Concentration | Associate exact terms, definitions and examples. A rival remembers missed pairs. Matched cards share a colour only after success. Finish with a phrase recalled without card cues.
 - Wok Stack | Connect actions to evidence of the three benefits. Check a new workplace without clues. Ingredient combinations and timing remain design options only.
 - Dinner Rush | Mix behaviour, outcome and evidence prompts. Give feedback on accuracy before fluency and offer an untimed comparison.
@@ -250,6 +355,8 @@ The original Question, Game and Career Empire examples follow the [shared reward
 Use the market’s established Perth waterfront art, distinct stall identities, music and expressive characters. Make the next move clear, keep the play area visible and test keyboard, touch, mute, reduced motion and school laptop performance.
 
 ## Delivery checklist
+- [x] V2-D26 · Four Initiative Arcade roles confirmed.
+- [ ] Priority · Compare Game 3 mechanics using a fresh unaided explanation and voluntary replay. Older title-specific trials below are parked.
 - [x] V2-D24 · Eight learning purposes approved and recorded. Each experience still requires its own evidence.
 - [ ] Dinner Rush · Compare mixed orders with untimed accuracy. Check that speed does not reward guessing.
 - [ ] Avatar Studio · Check who earned each choice, whether the student recognises the benefit and whether a saved change reaches the playable character.
