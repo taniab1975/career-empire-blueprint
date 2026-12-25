@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-24T11:53:55.923Z",
+  "generatedAt": "2026-12-25T00:10:09.898Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "c970cb0e469029ffe2f373e15cc2be11ccaf9a8623dc306414e06a42a80fb47f",
+  "recordSha256": "2389f6e3928e445a3e7db6e37be47e9301ce49dbae8cdcd8209d379342952b74",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "c970cb0e469029ffe2f373e15cc2be11ccaf9a8623dc306414e06a42a80fb47f"
+      "sha256": "2389f6e3928e445a3e7db6e37be47e9301ce49dbae8cdcd8209d379342952b74"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2918,7 +2918,7 @@
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "fadfe07c7b2a406e9cb7d4c808c82c19b1d1cc963a7dd99a8e0aeed3c808d1fc"
+      "sha256": "31751bfcd22e963399e6d432b0c75479c8fbc7be41560b1de9f7b2e5b97a4993"
     },
     {
       "path": "production/markets-entrance-initiative-20261111.html",
@@ -3750,7 +3750,7 @@
     },
     {
       "path": "production/markets-design.html",
-      "sha256": "1928a8e4a4f3eb3c0d59ffa08cd821f0c941dd7d19a6f011414812cb3d249dca"
+      "sha256": "74d2593202a215d6ba52b7747f173c89d86e3f411c77c5bf6bc50b9bbc5c770f"
     },
     {
       "path": "production/framework-198.html",
@@ -3767,6 +3767,14 @@
     {
       "path": "production/wok-catch-200.html",
       "sha256": "6450f6c83d5ff0fe5a7aa93ad1aae9ca60279600707d7d556afa99e485e67e26"
+    },
+    {
+      "path": "production/concentration-201.md",
+      "sha256": "3d5fc0dd45b744e4cd0eb5028f8f5752c83362a9f4773d148f2d0ec7a640916c"
+    },
+    {
+      "path": "production/concentration-201.html",
+      "sha256": "ce4f78a363f39dd2479a17dc081865129aefec55f91fb2d84d325e9af671a170"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",

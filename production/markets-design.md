@@ -114,6 +114,20 @@ Compare the discovery loop in [Little Alchemy 2](https://play.google.com/store/a
 
 **Decision test.** Compare free mixing, sequencing and repair with equivalent content in different orders. Watch for guessing, voluntary replay, reading friction and whether students can explain the broken link unaided. Use the same fresh explanation rubric immediately and next lesson. No theme, reward amounts or build approved.
 
+### One active combination · proposed comparison
+
+Keep one working result between moves. Swaps and undo are free. A move cap penalises exploration, while a supply budget risks testing resource management. A single space only adds strategy if two plausible results compete and the next goal is visible. Keep the inputs and history visible so recall of positions cannot win. Limit the active result, not the number of attempts.
+
+**Paper walkthrough.** Goal is to hand over the correct order faster. Sam proposes numbered pickup. Combine it with numbers on bags to discover a sorted shelf, or with matching customer tickets to discover a claim number. A sorted shelf alone still leaves staff asking each customer for a name. Carry the sorted shelf forward and add the matching tickets. The new result is a direct match. Accept the reverse order, too. Show six correct handovers in four minutes instead of six. Ask which benefit the evidence supports.
+
+**Change one fact.** Two stalls issue number 12 at the same counter. The player can replace the number rule with a stall prefix on both bag and ticket. A prefix on the bag alone leaves customers with ambiguous tickets. Another valid repair is one shared number sequence. If numbers were already unique, leave the match alone. Require the student to predict which part fails before showing the result. Later ask for an unaided explanation in another workplace. Credit a defensible reason, including that a faster process with more errors has yet to demonstrate improved efficiency.
+
+**Decision point.** Try the same cards with and without the space restriction. Compare voluntary replay, random swaps, first predictions and the fresh explanation the next lesson. Drop the constraint if it adds handling without improving reasoning. This is a design recommendation only. No theme, implementation or new visuals selected.
+
+### Game 1 · Concentration · recall
+
+[Review 201](concentration-201.html) covers the five behaviour phrases, three benefit phrases and separate Examples board. Match both halves of the exact terms. Finish every pair in a terminology round and win by taking the majority. Examples mixes the concept, behaviours and benefits with clues. Choose a sign to focus the final ticket. Matching earns bronze, first-try typed recall earns silver and a different cue after at least 24 hours can earn gold. The interval is a practice setting. Retain self-check and skip, the five existing shifts, prior medals and the independent Passport award. A sign is practice feedback, never a grade.
+
 ### Earlier Game 3 shortlist
 
 
