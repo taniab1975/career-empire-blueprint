@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-25T00:11:54.540Z",
+  "generatedAt": "2026-12-25T01:17:03.741Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "8846ab98783ff51bd7f6ee5bd0dbad1d70611f8db50fc4e047bc9651216520f0",
+  "recordSha256": "b9d90cc195ccaf0bb91df6fe2a4215b9058a0bb9fe70a5172d6ba728723701c1",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "8846ab98783ff51bd7f6ee5bd0dbad1d70611f8db50fc4e047bc9651216520f0"
+      "sha256": "b9d90cc195ccaf0bb91df6fe2a4215b9058a0bb9fe70a5172d6ba728723701c1"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2918,7 +2918,7 @@
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "31751bfcd22e963399e6d432b0c75479c8fbc7be41560b1de9f7b2e5b97a4993"
+      "sha256": "3b87bdc58c7383cbc31fd0a86f9129bb236623aaa11cdf095a053af73c36241e"
     },
     {
       "path": "production/markets-entrance-initiative-20261111.html",
@@ -3750,7 +3750,7 @@
     },
     {
       "path": "production/markets-design.html",
-      "sha256": "74d2593202a215d6ba52b7747f173c89d86e3f411c77c5bf6bc50b9bbc5c770f"
+      "sha256": "a1f39d35d497f714c648d10a620f69d1b1798dc0d65369edb61d3cbed5a305e6"
     },
     {
       "path": "production/framework-198.html",
@@ -3775,6 +3775,14 @@
     {
       "path": "production/concentration-201.html",
       "sha256": "ce4f78a363f39dd2479a17dc081865129aefec55f91fb2d84d325e9af671a170"
+    },
+    {
+      "path": "production/arcade-202.md",
+      "sha256": "ebd71bf19e35c1fd9ec4e9fdbc27eb4ebad67e1921dbaba24d2ff799b90048d2"
+    },
+    {
+      "path": "production/arcade-202.html",
+      "sha256": "f2d4192c2e47a1cbe689384e9ecd9e4851146b027c75b045e5ba1bf31d5e05a6"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",

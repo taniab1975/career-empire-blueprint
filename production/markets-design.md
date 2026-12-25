@@ -128,6 +128,17 @@ Keep one working result between moves. Swaps and undo are free. A move cap penal
 
 [Review 201](concentration-201.html) covers the five behaviour phrases, three benefit phrases and separate Examples board. Match both halves of the exact terms. Finish every pair in a terminology round and win by taking the majority. Examples mixes the concept, behaviours and benefits with clues. Choose a sign to focus the final ticket. Matching earns bronze, first-try typed recall earns silver and a different cue after at least 24 hours can earn gold. The interval is a practice setting. Retain self-check and skip, the five existing shifts, prior medals and the independent Passport award. A sign is practice feedback, never a grade.
 
+### Arcade 202 · Passport and progression
+
+[Combined review](arcade-202.html) follows the separate Concentration release. Passport counts three playable main games. Connect stays visible as the fourth role, in development. Extra games & medal rules keeps Dinner Rush, Market Invaders and Counter Rush accessible. Previous six-game rewards and progress remain available.
+
+- **Remember · Concentration** — Match all five behaviour phrases or all three benefits. Examples uses Kitchen crew and its silver medal. A win earns a stamp. Follow the highlighted next step or expand the other actions. The nine recall signs track separate practice.
+- **Recognise · Wok Catch** — Distinguish behaviours from benefits and spot examples. Silver or better in each of the first three rounds earns the stamp. Gold in all three earns Passport gold. Equip the illustrated prize, revisit the first missing round or retry. After the core rounds, return to Passport or try Festival rush. Keep the existing practice bonus.
+- **Connect** — Explain how an action led to a benefit. The combination rules above remain a proposal.
+- **Defend · Careers Archon** — Finish a match or three solo verdicts for a stamp. Defend choices with evidence.
+
+Passport uses the Cherry glaze render from Wok Catch and separate Archon artwork. The prize controls fit narrow screens and keep the selected finish legible. There is no new currency or learner record.
+
 ### Earlier Game 3 shortlist
 
 
