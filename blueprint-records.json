@@ -40511,11 +40511,11 @@
           "date": "2026-12-25",
           "owner": "Codex Festival implementation reviewer",
           "source": "Tania authorised the combined Arcade release after the separate Concentration update.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "The Passport counted six titles and the follow-up actions competed for attention.",
           "implementation": "Three playable main games count towards Passport progress. Connect stays in development. The three extra games and previous six-game rewards remain available. Finish each Concentration board, follow Examples to Kitchen crew and use the next step or open more actions. Wok Catch guides players to the next missing medal, equipment, a retry or optional Festival rush.",
           "testing": "Chrome checked the three boards, nine signs, simulated delayed recall, retained progress, Passport and older routes at 390, 1280 and 1366 pixels. The host journey passed at 320, 390 and 1280. All four untimed Wok Catch rounds, equipment, stamp and reload passed at 390 and 1280. Prize spacing and retry checked at 320, 390, 844 and 1280. Eight Passport tests passed. Phone sizes are emulated. No student outcomes claimed.",
-          "deployment": "Publish and verify the exact Arcade review.",
+          "deployment": "Verified public review bytes and both layouts at d791244fb6dbf52f9b0732fd5577367ee164bb6e",
           "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport.",
           "evidence": [
             "docs/production/arcade-202.md"
@@ -126302,7 +126302,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Three playable main games count towards Passport progress. Connect stays in development. The three extra games and previous six-game rewards remain available. Finish each Concentration board, follow Examples to Kitchen crew and use the next step or open more actions. Wok Catch guides players to the next missing medal, equipment, a retry or optional Festival rush.",
         "before": "The Passport counted six titles and the follow-up actions competed for attention.",
         "after": "Three playable main games count towards Passport progress. Connect stays in development. The three extra games and previous six-game rewards remain available. Finish each Concentration board, follow Examples to Kitchen crew and use the next step or open more actions. Wok Catch guides players to the next missing medal, equipment, a retry or optional Festival rush.",
@@ -126507,8 +126507,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact Arcade review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at d791244fb6dbf52f9b0732fd5577367ee164bb6e",
             "records": [
               "CE-CHANGE-20261225-202"
             ],
@@ -126518,9 +126518,9 @@
               "docs/production/arcade-202.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-25",
-              "method": "Publish and verify the exact Arcade review."
+              "method": "Verified public review bytes and both layouts at d791244fb6dbf52f9b0732fd5577367ee164bb6e"
             },
             "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
           },
