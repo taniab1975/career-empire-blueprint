@@ -40534,11 +40534,11 @@
           "date": "2026-12-25",
           "owner": "Codex Festival implementation reviewer",
           "source": "Tania approved the four Connect puzzles for publication after playing the local trial.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "Connect was disabled in the three-game Passport.",
           "implementation": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
           "testing": "Chrome opened Connect through the market, earned a stamp and returned to Passport at 390, 1280 and 1366 pixels. At 390 and 1280 the puzzles, both large layouts, blocks, rewind, reload and wins passed. Nine Passport tests passed. Phone sizes are emulated. A clear does not establish independent explanation or classroom learning.",
-          "deployment": "Publish and verify the exact Arcade review.",
+          "deployment": "Verified public review bytes and both layouts at 753e91ede854454709bd8172e25bd206708f6f4d",
           "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport.",
           "evidence": [
             "docs/production/arcade-203.md"
@@ -126822,7 +126822,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
         "before": "Connect was disabled in the three-game Passport.",
         "after": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
@@ -127023,8 +127023,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact Arcade review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at 753e91ede854454709bd8172e25bd206708f6f4d",
             "records": [
               "CE-CHANGE-20261225-203"
             ],
@@ -127034,9 +127034,9 @@
               "docs/production/arcade-203.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-25",
-              "method": "Publish and verify the exact Arcade review."
+              "method": "Verified public review bytes and both layouts at 753e91ede854454709bd8172e25bd206708f6f4d"
             },
             "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
           },
