@@ -4,6 +4,22 @@ Every module takes place in the same world. Give students a reason to act, let t
 
 [Educational philosophy](learning-philosophy.html) · [Master game-design checklist](#checklist) · [Make a module](module-template.html) · [First application](markets-design.html)
 
+## Which part needs work?
+
+**Design from the [purpose](learning-philosophy.html). Review from what the student does.** In a game, a confusing queue creates a reason to act. Choosing where to put a sign is the mechanic. Explaining why it helped is the learning task. A later example tells us what lasted.
+
+Start with one moment that puzzled you. Follow the relevant link and record the change in the existing [review record](module-template.html#evidence). Keep the [full criteria](#checklist) for sign-off.
+
+| What you see | What it means | Where to look |
+| --- | --- | --- |
+| ♥ Why would I care? | Game psychology explains motivation. A customer who might miss an order gives me a reason to help. | [Motivation](#motivation) |
+| ▶ What do I actually do? | Game strategy is the player's approach. A mechanic is the rule that makes it work. If matching colours wins, I can ignore the words. | [Check the mechanic](#A07) |
+| ◉ Did I get involved? | Engagement is attention and effort now. Player retention means returning later. A satisfying finish can be enough. | [Endings](#endings) |
+| ↻ What will I remember? | Learning strategies are ways to practise. Learning retention is what I can still recall or explain after time away. | [Learning Retention Map](module-template.html#retention) |
+| ↗ Can I use it elsewhere? | Self-efficacy is my belief that I can do it. Transfer is using it in a new situation. Ask about confidence and observe performance separately. | [Initiative example](markets-design.html#retention) |
+
+**Refining the Night Markets?** [Start with the shift review](markets-design.html#review). Designing a new topic? Use the [five questions](#questions) to choose the experience.
+
 ## What belongs here
 
 The shared framework owns the rules for motivation, evidence, access, progression, money and the world. A module owns its syllabus mapping, challenge, teaching, setting, art direction and examples. A game owns the decisions a player can make and their immediate consequences.
@@ -116,6 +132,12 @@ Use the existing character, place and visual registers. Keep one recognisable wo
 
 Check a whole play area at school laptop size, narrow portrait, landscape and zoom. Require readable contrast, focus order, keyboard and touch, text alongside colour, mute, reduced motion and a stable exit. Test loading, success, correction, recovery and completed states. A player must be able to see what changed without relying on motion, colour or sound alone.
 
+### Where should attention go?
+
+Invite exploration with light, movement and sound. When a clue matters, let that change stand out. During a difficult choice, quiet competing effects and keep the facts together. Pair a short explanation with the part of the scene it explains. Let the student attempt an answer, give specific feedback, then celebrate. Keep the consequence visible with motion and sound off.
+
+See the [queue example](markets-design.html#review), [AERO on varying practice](https://www.edresearch.edu.au/sites/default/files/2024-11/AERO-practice-guide-vary-practice-aa.pdf) and [NSW classroom examples](https://education.nsw.gov.au/content/dam/main-education/about-us/educational-data/cese/2017-cognitive-load-theory-practice-guide.pdf).
+
 ## Master game-design checklist
 
 Use the stable IDs below for every topic. Record the answers once in the [module brief and evidence record](module-template.html). Design approval, classroom learning and deployment can each have a different status.
@@ -165,6 +187,10 @@ Use this single checklist in every topic and design change; the detailed topic d
 - Release gate | No design or learning feature is marked aligned or complete unless all applicable design and release requirements have evidence or are explicitly recorded as unresolved; blocking failures or missing essential evidence prevent a ready/complete claim. Scope-only prototypes may proceed under an explicit review label. Separate source check, live deployment, teacher acceptance and learning evaluation; no promise of pedagogical efficacy before learner evidence. Record deviations and seek Tania's decision on material compromises.
 - Close and continue | Post a concise alignment receipt with the relevant IDs, actual evidence, gaps and next action in the existing project change/workflow record or PR. Link the topic delivery checklist and update only the supported statuses. For a repair, rerun the impacted tests and document why unaffected criteria remain unchanged. Unresolved items are carried forward, not lost between chats.
 - Sources retained | Game design criteria - all curriculum areas (15 December 2026), Career-Empire-Topic-Planner (15 December 2026), syllabus-first learning principles (21 October 2026), existing curriculum, decision/visual registers and individual game strategies; Australian Government A Digital Detox adds D01–D05. Use the original documents and decisions, not just this summary.
+
+### Evidence before expansion
+
+Before polishing a feature, predict what would persuade you to change or drop it. For example, compare a playable queue with a spoken case using the same later question. Notice who chooses to persist, then check who can explain a fresh case without help. If students enjoy the game but rely on a cue, change the cue and retest. If they reason equally well with the simpler activity, identify what extra value the game earns. Preserve the curriculum goal whichever approach survives. Use the existing record above.
 
 ## When to review
 

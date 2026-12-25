@@ -32,5 +32,5 @@ function draw(){const [title,quote,action,why,[x,y],count]=scenes[step];frame.in
 bar.children[0].disabled=!step;bar.children[1].textContent=(step+1)+' of 7';bar.children[2].textContent=step===6?'Start again':'Next'}
 bar.children[0].onclick=()=>{step=Math.max(0,step-1);draw()};bar.children[2].onclick=()=>{step=(step+1)%7;draw()};draw();panel.before(story);
 };new MutationObserver(mount).observe(document.getElementById('root'),{childList:true,subtree:true});mount();
-})();</script><script src="./production/market-foundations-20261214.js?v=reader-199"></script><script src="./production/blueprint-entry.js?v=reader-199"></script></body>
+})();</script><script src="./production/market-foundations-20261214.js?v=reader-199"></script><script src="./production/blueprint-entry.js?v=reader-204"></script></body>
 </html>

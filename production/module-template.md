@@ -11,16 +11,19 @@ Make a working copy for one curriculum topic. Replace the bracketed prompts. Kee
 - Starting point | [What can a student already do without prompts? What support is required?]
 - Digital decision | [Use D01–D05 to justify the digital element. Name a practical alternative and the reason for choosing between them.]
 
-## 02 · Plan the learning journey
+## 02 · Plan the learning journey · Learning Retention Map
+
+Use this table once for the outcomes in 01. Link to prior knowledge and the independent task above. Share a row where outcomes follow the same path. Add a separate date or example only where they differ. [See Initiative](markets-design.html#retention) · [Why revisit?](game-framework.html#D05)
 
 | Moment | Fill in for this topic |
 | --- | --- |
 | Authentic first challenge | [Who needs something? What ordinary goal can students act on before the concept is named? Include role boundaries, competent routine work and an optional extra step.] |
 | Observe | [What will you see or hear? When would you model first for safety or readiness? How does a learner recover from an error?] |
 | Reflect | [What did you notice, what did you do, who was affected and what evidence tells you that?] |
-| Teach explicitly | [Name the exact concept. Model a worked response, contrast a near miss, give specific feedback and fade the help.] |
-| Rehearse | [Choose a changed example. What choice changes the outcome? How can the learner try again without guessing?] |
-| Transfer | [Fresh unaided task, later task and date, real experience the learner might undertake safely, and a route to individual reflection.] |
+| Teach explicitly | [Name the exact concept. Link a familiar example to a labelled visual. Model the reasoning, contrast a near miss, give specific feedback and fade the help.] |
+| Rehearse | [What must students retrieve with the example hidden? Change one detail. How can they explain the effect and try again without guessing?] |
+| Revisit | [When and where will the idea reappear? Mix in a familiar related concept. What evidence distinguishes them?] |
+| Transfer | [Date and setting for the fresh unaided task from 01. What counts as independent? Where can students safely apply it in life and reflect?] |
 | Finish | [What has changed, who recognises it and what can the learner now do? Include finish here, optional progression and a safe return.] |
 
 ## 03 · Choose entry modes

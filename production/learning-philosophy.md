@@ -1,6 +1,10 @@
 # Why Career Empire exists
 
+**Success nurtures hope.** Give students a chance to make a useful contribution, see what their action changed and name what they could now try for themselves. Ask whose contribution went unnoticed. A quiet suggestion can matter as much as leading the group.
+
 A young person should leave with a stronger sense of what they can contribute, how to learn and how to make a choice when work changes. A flourishing life includes purpose, health, relationships, belonging and agency alongside work and financial security.
+
+[Find a plain-English explanation](game-framework.html#guide) · [See how learning develops across Initiative](markets-design.html#retention)
 
 ## From theory to a decision
 
@@ -13,6 +17,8 @@ A young person should leave with a stronger sense of what they can contribute, h
 | Autonomy | Give real choices, including asking for help or deciding to stop. | The student can explain a chosen approach and its consequence. |
 | Competence | Let support fade as understanding grows. Preserve a route back to an example. | A student uses fewer cues on a fresh case and still succeeds. |
 | Relatedness | Show whose work, access or wellbeing changes. Allow private and cooperative participation. | A student can name who benefited and how they know. |
+
+**How these ideas fit together.** Social cognitive theory helps us design opportunities to watch others, act and see consequences. Self-efficacy asks “Can I do this particular thing?” A student who sees a classmate ask permission, then tries it and gets a useful response, has a reason to try again. Ask what helped. A willing second attempt and a better decision tell us different things.
 
 ## How learning develops
 

@@ -1,5 +1,46 @@
 # Initiative Markets · First application
 
+## Night Markets review · what needs refining?
+
+**For the teacher** · [Begin off-screen](#launch) before showing this page. **For the designer** · [See how the Arcade roles fit](#arcade).
+
+**Try one shift.** Can a student spot a problem, explain the outcome and use the idea later? Start with the first point where that breaks down. Keep the existing games and use the [shared review record](module-template.html#evidence) for findings.
+
+| ◉ Notice | → Act | ✓ Check the effect |
+| --- | --- | --- |
+| A prepaid customer waits in the ordering queue. | A worker suggests a collection sign and checks with the supervisor. | The customer finds the right place. |
+
+That shows clearer directions. To claim greater efficiency, compare the time taken to serve the same number of orders.
+
+| If you see this | Try this change first |
+| --- | --- |
+| The player misses the customer | Quiet nearby effects. Keep the order receipt visible. Check that the player understands the controls before giving a skill hint. |
+| The player wins by position or colour | Hide the choices. Ask what changed and why. Give feedback on the missing link, then change the example. |
+| The player collects a badge but cannot explain it | Show the consequence beside the action before celebrating. Ask who benefited. Accept an uncertain result. |
+| The player finishes and leaves | Let the shift stay complete. Bring the idea into a different workplace later. |
+
+[Learning Retention Map](#retention) · [Exact curriculum](#coverage) · [Current Arcade roles](#arcade) · [Delivery and proposals](#delivery) · [Design terms](game-framework.html#guide)
+
+## Learning Retention Map · Initiative
+
+**Goal** — Recognise initiative beyond an assigned duty, explain a justified benefit and decide when to act or seek permission. Use the [concept, five behaviours and three benefits](#coverage) across the sequence. These are suggested teaching intervals. Use the [teacher sequence](../?view=teacher&phase=1) for instructions. The first three rows belong to one discovery and teaching sequence. Later checks can take place elsewhere without reopening a completed shift. Students can enter any activity directly.
+
+| When | What the student does | What to listen for |
+| --- | --- | --- |
+| Discover · off-screen | Take the [Unclaimed Challenge](#launch). Make a space more useful for others within agreed boundaries. Keep the topic and Market hidden. | What did students notice and do before anyone suggested a solution? Include quiet contributions. |
+| Reflect and teach | Recall one change the group made. Who benefited? Name initiative. Model a familiar example with a sketch linking the action to its effect. | Use Proactive, Improve, Vocalise, Help and Seek more alongside the [full terms](#coverage). Contrast suggesting a change with following an instruction. |
+| Apply · Juniper | After orientation, refill napkin holders on three tables. Decide what else needs attention. Use the [queue example](#review) only after the attempt. | Did the student notice the need, act within their role and explain the result? Finishing the assigned task alone is competent work. |
+| Immediate check | Close Notes. Use the sports carnival case in the teacher sequence. | Record the first unaided explanation before offering a cue. Which detail links the action to a benefit? |
+| Next lesson · Make a Difference | Try a small, agreed improvement for another group at school. Ask them what changed. | Use Portfolio for the real response, including a failed trial. Ask what the student now feels able to try alone. |
+| Later practice · Remember | Before turning over Concentration cards, describe initiative and recall the five ways and three benefits. Check missed terms, then put the cards away. | Separate words retrieved independently from matches recognised with cues. |
+| Practice · Recognise, Connect, Defend | Spot a routine duty in Wok Catch. Explain an action and its effect aloud. Defend a competing claim in Archon. | Which detail supports the claim? Use discussion while Connect is in development. |
+| Week 2 · different workplace | Reuse the [theatre case from the earlier trial](#independent) without options. Remove the interview detail and reconsider the benefits. | Which benefit can no longer be claimed? If this case is familiar, change the occupation and evidence. |
+| Week 4 · mix familiar ideas | A new booking system arrives. Lee follows the new steps, then suggests a fix for duplicate bookings. Once both skills have been taught, compare adaptability and initiative. | Which detail supports each interpretation? Allow both when justified. |
+| Week 7 · unlabelled decision | At a sports club, two teams arrive for the same court. What would you do and why? Give no skill label or answer options. | Look for a safe action within authority, a reason and a way to check the effect. Distinguish a prediction from an observed result. |
+| Next term · independent explanation | Use a fresh EST-style scenario without Notes. Separately, invite a real experience in Portfolio if one occurred. | Can the learner use precise terms and justify the result? Keep simulated practice and lived evidence separate. |
+
+Compare the first attempt, immediate fresh response and delayed response using the [existing tracker](module-template.html#tracker). If a link is missing, model that link and try a different case later. A prompted correction is practice. Classroom results remain open.
+
 ## First application · entry and outcome map
 Year 12 Careers and Employability, Unit 3, Enterprising behaviours. Check the [module brief](module-template.html) and [master checklist](game-framework.html#checklist) when changing this application.
 
@@ -23,7 +64,7 @@ Apply the [four environments](game-framework.html#environments) to the concept, 
 
 **Portfolio across all rows.** Choose a real event at school, work or in the community. Use STAR plus review. Which of these behaviours did you actually use? Who benefited, if anyone? What evidence do you have? Describe a surprise, an uncertain result or a change you would try next. One honest example is enough for reflection. Never require every behaviour or benefit in a single story.
 
-The first task is to prepare three tables. Observe what the student notices without prompting. After the shift, ask who benefited and why. Teach the precise terms, then change the workplace. Use a real example in Portfolio only when it was actually experienced.
+At Juniper’s, the assigned task is to refill the napkin holders on all three tables. Observe what the student notices without prompting. After the shift, ask who benefited and why. Teach the precise terms, then change the workplace. Use a real example in Portfolio only when it was actually experienced.
 
 ## V2-D26 · Confirmed Initiative Arcade design · 24 December 2026
 
@@ -174,6 +215,8 @@ Festival 197 was verified as the pre-replacement baseline at game revision 23620
 
 ## V2-D24 · Original learning purposes · 24 December 2026
 
+Use this as a record of the original purposes. For current choices use the [four Arcade roles](#arcade). The four learning environments describe where students learn. The four Arcade roles describe practice inside just one of those environments.
+
 Tania approved these eight purposes for Initiative Markets. They guide the review of each experience against Year 12 Unit 3 Enterprising behaviours, CEM12-U3-EB-01 to 03. V2-D26 above now governs the Arcade line-up and review order. Earlier proposals and historical reviews remain evidence of the design process.
 
 | Experience | Primary learning purpose | What to look for |
@@ -310,7 +353,7 @@ Preliminary retrospective, not a sign-off. Reviewed the Blueprint and selected r
 
 ## Experience first, then name the learning
 Give students a reason to care before asking them to memorise the language. Begin away from the screen before showing the four Market choices. Start a new topic with a short, low-stakes experience when the student can act safely. Explain controls, responsibilities, boundaries and any safety requirements first. Offer help on demand. If the task requires unfamiliar knowledge to participate, model one example first.
-- Experience | Mara welcomes the new starter after orientation. The job is to fill three napkin holders to the left of the queue and check back. A customer who paid online joins the ordering line. Let the player notice.
+- Experience | Mara welcomes the new starter after orientation. The job is to refill the napkin holders on all three tables by the queue and check back. A customer who paid online joins the ordering line. Let the player notice.
 - Consequence | Show what changes in the queue, the workload and the customer’s experience. Let the player finish the assigned job, check in and earn the agreed wage without displaying initiative. Competent work deserves recognition.
 - Reflection | Before naming a skill, ask “What did you notice? What did you do without being asked? Who did it help?” Allow “I completed my assigned job” as an honest answer.
 - Curriculum | Pin the exact glossary and syllabus language to observed actions after reflection. Distinguish a prompted response from an independent one. Show a missed opportunity as something to try. Keep the record available after payday.
@@ -409,3 +452,4 @@ These are development checks. A working link confirms availability only. Classro
 - [ ] 5b · Test engagement and endings | Run E01–E05 separately for Juniper’s Kitchen and each of the six Passport modes. Record both successful and unsuccessful attempts. Check closure for finite shifts and voluntary return for repeatable practice.
 - [ ] 6 · Refine Notes and Portfolio | Check guest storage and clearing across Arcade and Notes, including persistent arcade scores. Test VTCS, glossary support, changes of person, constraint, stimulus and context, independent writing and real-life-only Portfolio evidence.
 - [ ] 7 · Playtest enjoyment and learning | Observe unprompted replay, confusion and guessing. Compare independent explanations before, immediately after and later in an unfamiliar setting. Separate engagement from learning outcomes.
+
