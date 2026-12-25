@@ -40488,11 +40488,11 @@
           "date": "2026-12-25",
           "owner": "Codex Festival implementation reviewer",
           "source": "Tania requested completion of Concentration before exploring Game 3 constraints.",
-          "status": "ready-for-publication",
+          "status": "complete",
           "rationale": "The original round did not separate behaviour and benefit terminology.",
           "implementation": "Match all five initiative behaviour phrases or all three benefit phrases. Use a separate Examples board and choose a sign for targeted practice. Keep the existing shifts, medals, Wok Catch and Passport. The single active combination for Connect is a discussion only.",
           "testing": "Chrome at 390 touch emulation, 1280 and 1366 completed both terminology rounds, opened Examples and tested recall signs, retained progress, a simulated delayed gold, earlier boards, Passport, Wok Catch and legacy routes. No physical phone or learner evidence.",
-          "deployment": "Publish and verify the exact Concentration review.",
+          "deployment": "Verified public review bytes and both layouts at a4938e95024698967e63d73d3c68340cbcd2ff3a",
           "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport.",
           "evidence": [
             "docs/production/concentration-201.md"
@@ -125787,7 +125787,7 @@
           "visual",
           "release"
         ],
-        "status": "ready-for-publication",
+        "status": "complete",
         "objective": "Match all five initiative behaviour phrases or all three benefit phrases. Use a separate Examples board and choose a sign for targeted practice. Keep the existing shifts, medals, Wok Catch and Passport. The single active combination for Connect is a discussion only.",
         "before": "The original round did not separate behaviour and benefit terminology.",
         "after": "Match all five initiative behaviour phrases or all three benefit phrases. Use a separate Examples board and choose a sign for targeted practice. Keep the existing shifts, medals, Wok Catch and Passport. The single active combination for Connect is a discussion only.",
@@ -125987,8 +125987,8 @@
           },
           {
             "surface": "publication",
-            "disposition": "pending",
-            "action": "Publish and verify the exact Concentration review.",
+            "disposition": "updated",
+            "action": "Verified public review bytes and both layouts at a4938e95024698967e63d73d3c68340cbcd2ff3a",
             "records": [
               "CE-CHANGE-20261225-201"
             ],
@@ -125998,9 +125998,9 @@
               "docs/production/concentration-201.md"
             ],
             "verification": {
-              "result": "pending",
+              "result": "passed",
               "date": "2026-12-25",
-              "method": "Publish and verify the exact Concentration review."
+              "method": "Verified public review bytes and both layouts at a4938e95024698967e63d73d3c68340cbcd2ff3a"
             },
             "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
           },
