@@ -33,7 +33,7 @@ Remember → Recognise → Connect → Defend. Students may enter anywhere. Use 
 | --- | --- | --- |
 | 1 · Remember · Concentration | Can I remember it? | Reproduce terms without cards after separate five-behaviour, three-benefit and example rounds. Include the concept of initiative. |
 | 2 · Recognise · Wok Catch | Can I spot it? | Detect initiative, reject plausible routine actions and distinguish similar behaviours or benefits in unfamiliar examples. Count misses and false alarms separately. |
-| 3 · Connect · mechanic open | Can I explain why? | Link action, change and benefit for a specific person or workplace. Reverse the question and explain a fresh outcome without supplied phrases. |
+| 3 · Connect · stacked tiles | Can I explain why? | Link action, change and benefit for a specific person or workplace. Reverse the question and explain a fresh outcome without supplied phrases. |
 | 4 · Defend · Careers Archon | Can I prove it? | Evaluate competing claims and justify a judgement using evidence and context. |
 
 Give immediate feedback, revisit mistakes in new examples and finish with what improved and what to practise next. Reward independent accuracy and recovery. Keep an untimed route. This decision reorganises the six arcade roles in V2-D24. Existing titles, stamps, assets and saves remain available. Any migration needs a separate decision.
@@ -63,7 +63,13 @@ The current thresholds are trial settings. Compare recognition with and without 
 
 Tania approved the complete Wok Catch Rewards Edition design under V2-D27, including the empty wok, collected ingredients and cooking handoff. Reference SHA-256 56606417d468683442225b8ee2ed1b46af0105aa8f417ae174a14f74caae762e. Publication was requested separately after design approval.
 
-### Game 3 · Connect · combination and causal reasoning review
+### Connect · review 203
+
+Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.
+
+[Release review](arcade-203.html)
+
+### Earlier Game 3 · Connect · combination and causal reasoning review
 
 Brief only under V2-D26 and V2-D27. The leading question is whether recombining evidence lets a student explain why an outcome changes. No theme, mechanic, assets, build or reward policy selected. Review against the [master checklist](game-framework.html#checklist) and [Initiative coverage](#coverage). All rows below are partial at brief stage. Student response, accessibility and implementation remain untested. Design review owner is the Initiative team. Teacher judgement is needed for independent explanations.
 
@@ -130,7 +136,7 @@ Keep one working result between moves. Swaps and undo are free. A move cap penal
 
 ### Arcade 202 · Passport and progression
 
-[Combined review](arcade-202.html) follows the separate Concentration release. Passport counts three playable main games. Connect stays visible as the fourth role, in development. Extra games & medal rules keeps Dinner Rush, Market Invaders and Counter Rush accessible. Previous six-game rewards and progress remain available.
+[Combined review](arcade-202.html) follows the separate Concentration release. Passport now counts four playable games. Connect awards a stamp for any clear and gold for The Big Shift. Extra games & medal rules keeps Dinner Rush, Market Invaders and Counter Rush accessible. Previous six-game rewards and progress remain available.
 
 - **Remember · Concentration** — Match all five behaviour phrases or all three benefits. Examples uses Kitchen crew and its silver medal. A win earns a stamp. Follow the highlighted next step or expand the other actions. The nine recall signs track separate practice.
 - **Recognise · Wok Catch** — Distinguish behaviours from benefits and spot examples. Silver or better in each of the first three rounds earns the stamp. Gold in all three earns Passport gold. Equip the illustrated prize, revisit the first missing round or retry. After the core rounds, return to Passport or try Festival rush. Keep the existing practice bonus.
@@ -184,7 +190,7 @@ Tania approved these eight purposes for Initiative Markets. They guide the revie
 The five behaviours are being proactive, identifying ways to improve current work practices, vocalising your opinions, helping fellow workers and seeking more responsibilities. The three benefits are increased empowerment and recognition, increased efficiency and creating work opportunities. A single behaviour can lead to several benefits. Ask what actually changed before assigning a benefit.
 
 ### Review sequence
-Work through one experience at a time. Game 2 design is confirmed. Start the Game 3 explanation review. Prior Wok Stack and other six-game reviews below are historical comparisons. Keep Juniper, Archon and Avatar Studio as reference points and verify their handoffs throughout. Students keep their choice of entry and can stop after a completed experience.
+Work through one experience at a time. Games 2 and 3 are selected. Check independent explanations after Connect. Prior Wok Stack and other six-game reviews below are historical comparisons. Keep Juniper, Archon and Avatar Studio as reference points and verify their handoffs throughout. Students keep their choice of entry and can stop after a completed experience.
 
 For each review, record the current mechanic, the easiest way to win without understanding, the proposed change and an independent check in a fresh context. Apply D01–D05, A01–A14 and E01–E05. Compare the result with the baseline before deciding to retain, redesign, replace or retire a mechanic. Preserve earned progress. Separate technical checks, observed student motivation and evidence of learning.
 

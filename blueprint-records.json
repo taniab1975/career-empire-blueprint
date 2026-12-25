@@ -40527,6 +40527,29 @@
           "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
           "supersededRecord": null,
           "designApproval": "Combined Arcade requested, Connect under discussion"
+        },
+        {
+          "id": "CE-CHANGE-20261225-203",
+          "title": "Connect · The Big Shift and the Night Markets Passport",
+          "date": "2026-12-25",
+          "owner": "Codex Festival implementation reviewer",
+          "source": "Tania approved the four Connect puzzles for publication after playing the local trial.",
+          "status": "ready-for-publication",
+          "rationale": "Connect was disabled in the three-game Passport.",
+          "implementation": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+          "testing": "Chrome opened Connect through the market, earned a stamp and returned to Passport at 390, 1280 and 1366 pixels. At 390 and 1280 the puzzles, both large layouts, blocks, rewind, reload and wins passed. Nine Passport tests passed. Phone sizes are emulated. A clear does not establish independent explanation or classroom learning.",
+          "deployment": "Publish and verify the exact Arcade review.",
+          "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport.",
+          "evidence": [
+            "docs/production/arcade-203.md"
+          ],
+          "domain": "Night Markets",
+          "dependencies": [
+            "CE-CHANGE-20261225-202"
+          ],
+          "taniaAcceptance": "Publication requested. Learning outcomes unverified.",
+          "supersededRecord": null,
+          "designApproval": "Connect release requested"
         }
       ],
       "sessionStart": [
@@ -51532,6 +51555,22 @@
         "validatedBy": "Codex technical applicability reviewer",
         "approvedBy": "Codex technical scope only. No institutional acceptance.",
         "naRationale": "Three playable main games count towards Passport progress. Connect stays in development. The three extra games and previous six-game rewards remain available. Finish each Concentration board, follow Examples to Kitchen crew and use the next step or open more actions. Wok Catch guides players to the next missing medal, equipment, a retry or optional Festival rush.",
+        "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
+      },
+      {
+        "id": "WA-EV-CONNECT-20261225",
+        "title": "Connect · The Big Shift and the Night Markets Passport",
+        "purpose": "applicability",
+        "status": "N-A",
+        "applicability": "not-applicable",
+        "owner": "Codex source reviewer",
+        "location": "docs/production/arcade-203.md",
+        "sha256": "a1dfb6d680251ae52fe9a2b869905f2c5b3f825bca3c65f3464a424181763773",
+        "validationDate": "2026-12-25",
+        "validUntil": "2027-01-20",
+        "validatedBy": "Codex technical applicability reviewer",
+        "approvedBy": "Codex technical scope only. No institutional acceptance.",
+        "naRationale": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
         "remediation": "Reassess changes to user data, permissions, assets, hosting or workflow safeguards."
       }
     ],
@@ -126768,6 +126807,483 @@
               "result": "passed",
               "date": "2026-12-25",
               "method": "Checked all nine paths for changes to world."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          }
+        ]
+      },
+      {
+        "changeId": "CE-CHANGE-20261225-203",
+        "title": "Connect · The Big Shift and the Night Markets Passport",
+        "types": [
+          "governance",
+          "security",
+          "implementation",
+          "visual",
+          "release"
+        ],
+        "status": "ready-for-publication",
+        "objective": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+        "before": "Connect was disabled in the three-game Passport.",
+        "after": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+        "source": "Tania approved the four Connect puzzles for publication after playing the local trial.",
+        "owner": "Codex Festival implementation reviewer",
+        "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport.",
+        "securityPrivacyImpact": {
+          "baseline": "WA-DOE-v4c",
+          "waQuestionIds": [],
+          "waControlChecks": [],
+          "waEvidenceIds": [],
+          "owner": "Codex Festival implementation reviewer",
+          "scope": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+          "rationale": "Local game progress stays within the existing Festival storage boundary.",
+          "status": "reviewed",
+          "triggers": {
+            "data-collection-processing": "no",
+            "authentication": "no",
+            "account-recovery": "no",
+            "roles-permissions": "no",
+            "school-tenancy": "no",
+            "hosting-region": "no",
+            "third-parties-subprocessors": "no",
+            "integrations-apis": "no",
+            "file-upload-download": "no",
+            "chat-social-discovery": "no",
+            "analytics": "no",
+            "ai": "no",
+            "payments": "no",
+            "mobile-browser-permissions": "no",
+            "retention-deletion": "no",
+            "logging": "no",
+            "student-safety": "no"
+          },
+          "answers": {
+            "data": "Move IDs, puzzle order, wins, stars and discoveries. No free text. No new identity fields.",
+            "locations": "Existing device state and room service are unchanged.",
+            "accessCountries": "No new cross-border access route is added.",
+            "providers": "Existing hosting and match service remain unchanged.",
+            "lifecycle": "Uses the existing profile store or standalone session. Standalone Passport remains session based.",
+            "encryption": "No changes to any storage or transport protection.",
+            "logging": "No new event logging, analytics or tracking.",
+            "identity": "The local choice does not create an account or authenticate a user.",
+            "isolation": "Existing player and room boundaries remain unchanged.",
+            "privacySafety": "Authored phrases and local practice only. No new communication.",
+            "applicability": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+            "verification": "Chrome opened Connect through the market, earned a stamp and returned to Passport at 390, 1280 and 1366 pixels. At 390 and 1280 the puzzles, both large layouts, blocks, rewind, reload and wins passed. Nine Passport tests passed. Phone sizes are emulated. A clear does not establish independent explanation or classroom learning."
+          },
+          "controlIds": [],
+          "evidenceIds": [],
+          "tests": [
+            {
+              "result": "passed",
+              "evidence": "docs/production/arcade-203.md Chrome opened Connect through the market, earned a stamp and returned to Passport at 390, 1280 and 1366 pixels. At 390 and 1280 the puzzles, both large layouts, blocks, rewind, reload and wins passed. Nine Passport tests passed. Phone sizes are emulated. A clear does not establish independent explanation or classroom learning."
+            }
+          ],
+          "reviewedBy": "Codex Festival implementation reviewer",
+          "reviewedAt": "2026-12-25",
+          "productionComplete": false,
+          "releasePurpose": "product-change",
+          "securityApproval": "Codex technical scope only. No institutional acceptance.",
+          "architectureApproval": null,
+          "sectorReviews": [
+            {
+              "sector": "WA public schools",
+              "scope": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-25",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-CONNECT-20261225",
+              "sources": [
+                "DET published StudentsOnlineprocedures3.5; existing assessment/school duties retained"
+              ],
+              "conclusion": "WA public schools retains existing consent and school review obligations. Additional practice counters use existing profile or session storage only.",
+              "schoolPermissionGranted": false
+            },
+            {
+              "sector": "CEWA Catholic schools",
+              "scope": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+              "status": "reviewed",
+              "reviewer": "Codex current-source applicability reviewer",
+              "validationDate": "2026-12-25",
+              "validUntil": "2027-01-20",
+              "evidenceId": "WA-EV-CONNECT-20261225",
+              "sources": [
+                "CEWA InformationStewardshipv2/Privacy1.7 and supplied AIFramework1.1; existing duties retained"
+              ],
+              "conclusion": "CEWA Catholic schools retains existing consent and school review obligations. Additional practice counters use existing profile or session storage only.",
+              "schoolPermissionGranted": false
+            }
+          ]
+        },
+        "projectChanges": {
+          "game-initiative-release-20261111": {
+            "playable-3d/noodle-arcade/connect.html": "100644:3ee6bcbd7b36f0b892d4cc1eba77659e1afaf04e",
+            "playable-3d/noodle-arcade/passport.js": "100644:9f64ace5d5f7343f1cff7a57329c58c3623007b5",
+            "playable-3d/release-manifest.json": "100644:952cb6ea1cf4de54e3a14d829ca9f31648f2bd22",
+            "tests/e2e/market-entry-flow.spec.js": "100644:a2abea34a053876058a2c99d2050e5bcfad5c077",
+            "tests/unit/festival-passport.test.mjs": "100644:65afb8c3f355cd361dd19a85e8d288261ff2c5be"
+          }
+        },
+        "targets": [
+          {
+            "surface": "start",
+            "disposition": "checked-unchanged",
+            "action": "Existing start remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to start."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "roadmap",
+            "disposition": "checked-unchanged",
+            "action": "Existing roadmap remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to roadmap."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "history",
+            "disposition": "updated",
+            "action": "Tania approved the four Connect puzzles for publication after playing the local trial.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Tania approved the four Connect puzzles for publication after playing the local trial."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "protocol",
+            "disposition": "checked-unchanged",
+            "action": "Existing protocol remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to protocol."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "exports",
+            "disposition": "updated",
+            "action": "Add this review and applicability evidence to the reader.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Add this review and applicability evidence to the reader."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "publication",
+            "disposition": "pending",
+            "action": "Publish and verify the exact Arcade review.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "pending",
+              "date": "2026-12-25",
+              "method": "Publish and verify the exact Arcade review."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "decisions",
+            "disposition": "checked-unchanged",
+            "action": "Existing decisions remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to decisions."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "sources",
+            "disposition": "updated",
+            "action": "Bound the five reviewed game paths to their staged versions.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Bound the five reviewed game paths to their staged versions."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "build",
+            "disposition": "updated",
+            "action": "Chrome opened Connect through the market, earned a stamp and returned to Passport at 390, 1280 and 1366 pixels. At 390 and 1280 the puzzles, both large layouts, blocks, rewind, reload and wins passed. Nine Passport tests passed. Phone sizes are emulated. A clear does not establish independent explanation or classroom learning.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Chrome opened Connect through the market, earned a stamp and returned to Passport at 390, 1280 and 1366 pixels. At 390 and 1280 the puzzles, both large layouts, blocks, rewind, reload and wins passed. Nine Passport tests passed. Phone sizes are emulated. A clear does not establish independent explanation or classroom learning."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "recovery",
+            "disposition": "updated",
+            "action": "Preserve the original Festival base 410f4eecb521b97a6333151857449ca4316beb5c",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Preserve the original Festival base 410f4eecb521b97a6333151857449ca4316beb5c"
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "security",
+            "disposition": "checked-unchanged",
+            "action": "Existing security remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to security."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "teacher",
+            "disposition": "checked-unchanged",
+            "action": "Existing teacher remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to teacher."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "flow",
+            "disposition": "updated",
+            "action": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Connect is Game 3. Link a workplace action to a change and a benefit. First shift uses three columns. Lantern Noodles mixes coloured tiles and introduces reusable ideas. Juniper’s Kitchen adds stacks. The Big Shift has eight matches across twelve stacks. Passport counts four games. Clear any Connect puzzle for a stamp and The Big Shift for gold. The original six rewards criteria remain intact."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "media",
+            "disposition": "checked-unchanged",
+            "action": "Existing media remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to media."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "assets",
+            "disposition": "checked-unchanged",
+            "action": "Existing assets remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to assets."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "visuals",
+            "disposition": "updated",
+            "action": "Review market art, readable stacked tiles and reusable gold ideas.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Review market art, readable stacked tiles and reusable gold ideas."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "buildings",
+            "disposition": "checked-unchanged",
+            "action": "Existing buildings remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to buildings."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "avatars",
+            "disposition": "checked-unchanged",
+            "action": "Existing avatars remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to avatars."
+            },
+            "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
+          },
+          {
+            "surface": "world",
+            "disposition": "checked-unchanged",
+            "action": "Existing world remains unchanged by the scoped game files.",
+            "records": [
+              "CE-CHANGE-20261225-203"
+            ],
+            "owner": "Codex Festival implementation reviewer",
+            "acceptance": "Preserve existing access, teaching and camera behaviour across the scoped changes.",
+            "evidence": [
+              "docs/production/arcade-203.md"
+            ],
+            "verification": {
+              "result": "passed",
+              "date": "2026-12-25",
+              "method": "Checked all five paths for changes to world."
             },
             "nextAction": "Verify the published review, source guard, hosted journeys and deployed Passport."
           }

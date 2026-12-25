@@ -1,8 +1,8 @@
 {
   "sourceCommit": "41bb83b204b3c5b67d006facfcb0f818b4ccbced",
-  "generatedAt": "2026-12-25T01:18:20.621Z",
+  "generatedAt": "2026-12-25T06:22:50.144Z",
   "revision": "V2.43 / 15 December 2026 · Markets and programme navigation",
-  "recordSha256": "d6206b0f803ef48cbfabaf3716a0b020dde15fc9f84ac0cc16140bf737fb926c",
+  "recordSha256": "df9612afb53816a5570c519658e21a5bc98c3838e701fddd3788483206a44a8d",
   "files": [
     {
       "path": "assets/curriculum-planner-BgQlo9-k.js",
@@ -102,7 +102,7 @@
     },
     {
       "path": "blueprint-records.json",
-      "sha256": "d6206b0f803ef48cbfabaf3716a0b020dde15fc9f84ac0cc16140bf737fb926c"
+      "sha256": "df9612afb53816a5570c519658e21a5bc98c3838e701fddd3788483206a44a8d"
     },
     {
       "path": "documents/tania-2026-cem-assessment-schedule.docx",
@@ -2918,7 +2918,7 @@
     },
     {
       "path": "production/markets-design.md",
-      "sha256": "3b87bdc58c7383cbc31fd0a86f9129bb236623aaa11cdf095a053af73c36241e"
+      "sha256": "2936b2495bd73df5c836eab7ba68e02a2885fc46e38c59a2076a261f7a005b8d"
     },
     {
       "path": "production/markets-entrance-initiative-20261111.html",
@@ -3750,7 +3750,7 @@
     },
     {
       "path": "production/markets-design.html",
-      "sha256": "a1f39d35d497f714c648d10a620f69d1b1798dc0d65369edb61d3cbed5a305e6"
+      "sha256": "5e187ef7e98023e32b205189edb374292731cbd3db286330049ce242dc47932f"
     },
     {
       "path": "production/framework-198.html",
@@ -3783,6 +3783,14 @@
     {
       "path": "production/arcade-202.html",
       "sha256": "f2d4192c2e47a1cbe689384e9ecd9e4851146b027c75b045e5ba1bf31d5e05a6"
+    },
+    {
+      "path": "production/arcade-203.md",
+      "sha256": "a1dfb6d680251ae52fe9a2b869905f2c5b3f825bca3c65f3464a424181763773"
+    },
+    {
+      "path": "production/arcade-203.html",
+      "sha256": "e7c5b6d004703b59041c364d129700be7d81737c36846999e61eda986e2bf5b6"
     }
   ],
   "recordPublicationScope": "180sanitisedArchonfree-lookdescription/qualifiedtests and6normalexactbindings only; no private media/logs/paths/approvalIDs or game push.",
